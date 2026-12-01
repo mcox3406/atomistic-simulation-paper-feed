@@ -1,0 +1,876 @@
+[
+  {
+    "id": "b3fbd6fe5f68",
+    "title": "El Agente en acci\\'on: Closed-loop prediction of longer molecular qubit lifetimes",
+    "authors": [
+      "Ignacio Gustin",
+      "Kahn Shah",
+      "Austin Cheng",
+      "Juan B. P\\'erez-S\\'anchez",
+      "Adem Chlyah",
+      "Al\\'an Aspuru-Guzik",
+      "Varinia Bernales"
+    ],
+    "abstract": "arXiv:2611.37922v1 Announce Type: cross \nAbstract: Energy transfer from an electron spin to vibrations of the surrounding crystal (phonons) limits how long a molecular qubit can retain quantum information. Over five weeks, a team of supervised agents tested ways to slow this loss at room temperature. A discovery agent proposed chemical changes and predicted how each would affect spin relaxation. Specialist agents calculated crystal and electronic structures and modeled spin relaxation times. The discovery agent used their results to choose the next test. The team tested a benchmark vanadyl qubit with a measured spin-lattice relaxation time of 3.37 microseconds at 293 K in a magnetically diluted crystal. A predicted gain from adding fluorine to a neighbouring ion prompted the team to try chlorine and bromine at the same site. The spin-bearing molecule folded more in the bromine salt than in the chlorine salt, and its spin relaxed faster when the model allowed vibrations farther apart in frequency to contribute. The discovery agent chose the iodine analogue to test whether this trend extended to a heavier halogen and predicted that, under the same model, iodine would relax faster than the parent. The calculation gave that faster relaxation and, when the model favoured vibrations close in frequency, a longer lifetime for iodine. At phonon-pair broadenings of 3, 5 and 7 inverse centimetres, substituting iodine or fluorine on the counterion extended the benchmark qubit's calculated room-temperature spin lifetime by 22-53% with iodine and 21-34% with fluorine. Molecular qubits are a first application of this infrastructure. By changing the specialist calculations, the same discovery agent could explore how substitutions tune the colour of light from molecular quantum emitters, which solvents promote ion transport in battery electrolytes, or how pore chemistry controls water uptake in porous frameworks.",
+    "url": "https://arxiv.org/abs/2611.37922",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "quant-ph",
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Al\\'an Aspuru-Guzik",
+    "key_authors": [
+      "Al\\'an Aspuru-Guzik"
+    ]
+  },
+  {
+    "id": "00adf13335a2",
+    "title": "GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration",
+    "authors": [
+      "Chengrui Xu",
+      "Shyue Ping Ong"
+    ],
+    "abstract": "arXiv:2611.37630v1 Announce Type: new \nAbstract: Ion migration mechanisms govern ionic conductivity in solid electrolytes and battery electrodes, yet nudged elastic band (NEB) calculations require prescribed endpoints and an initial path, precluding the discovery of multi-step and concerted mechanisms with unknown intermediates. Here, we present GeoSaddle, which uses periodic geometric accessibility and channel directions to initialize local saddle searches on a potential energy surface (PES). Verified saddle-minimum connections supply relaxed product states for subsequent searches, and periodic occupancy matching assembles events into migration networks beyond a single endpoint pair. Using a foundation potential (FP), GeoSaddle required 12.7% of the model evaluations of an ellipsoidal PES-grid control on ten long, curved events. On 100 LiTraj paths, GeoSaddle recovered 92 paths with a 38.9% lower mean path root-mean-square deviation than bond-valence site energy guesses (0.120 vs. 0.196 $\\mathring{\\mathrm{A}}$) and 28% fewer subsequent FP NEB steps. GeoSaddle also reconstructed periodic vacancy, split-interstitial and knock-out relays in LiTi$_2$(PO$_4$)$_3$, Li$_{1+x}$Al$_x$Ti$_{2-x}$(PO$_4$)$_3$ (LATP) and Li$_4$P$_2$S$_6$, with quenched ab initio molecular dynamics states in LATP matching GeoSaddle network branches. In Li$_{10}$GeP$_2$S$_{12}$, three-Li and four-Li periodic relays preserved connectivity under full-ion density functional theory refinement, with peaks of 0.346 and 0.116 eV above their shared initial state. In pyrochlore Li$_{2-x}$La$_{(1+x)/3}$Nb$_2$O$_6$F, sublattice exploration resolved a six-step, three-Li relay with a 0.218 eV full-ion FP NEB peak and isolated the barrier reduction from local fluoride relaxation. Requiring only energies and forces, open-source GeoSaddle provides a general route from a host structure to verified, periodic migration networks.",
+    "url": "https://arxiv.org/abs/2611.37630",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Shyue Ping Ong",
+    "key_authors": [
+      "Shyue Ping Ong"
+    ]
+  },
+  {
+    "id": "761965d1f9bc",
+    "title": "Symb-xMIL: Symbolic Explanations for Multiple Instance Learning in Digital Pathology",
+    "authors": [
+      "Yanqing Luo",
+      "Julius Hense",
+      "Niklas Preni{\\ss}l",
+      "Andreas Mock",
+      "Klaus-Robert M\\\"uller",
+      "Thomas Schnake",
+      "Mina Jamshidi Idaji"
+    ],
+    "abstract": "arXiv:2606.06224v3 Announce Type: replace-cross \nAbstract: Explanations of multiple instance learning (MIL) models are widely used for validation and discovery in digital histopathology. Existing methods primarily rely on heatmaps that highlight influential regions but do not explain how evidence from different tissue regions is combined to produce a prediction. This limits interpretability, especially when decisions depend on interactions between tissue features. We introduce Symbolic explainable MIL (Symb-xMIL), a post-hoc explanation framework that quantifies how a MIL model's behavior aligns with human-readable decision rules, expressed as logical relationships (e.g., AND, OR, NOT) between input features. These alignment scores reveal semantic patterns underlying the model's predictions. We evaluate Symb-xMIL on synthetic and real-world histopathology datasets. On synthetic MIL data, Symb-xMIL reliably recovers ground-truth logical rules. In a clinical tumor detection task, the best-aligned rules uncover heterogeneous decision patterns and expose hidden model errors. On an HPV-prediction task on TCGA-HNSCC, a cohort of head and neck cancer, our framework refines patient survival stratification beyond HPV status with potential clinical relevance. Overall, Symb-xMIL extends MIL explainability beyond visual attribution toward structured, rule-based reasoning, enabling more transparent and semantically grounded interpretation of model predictions. Code is available at https://github.com/bifold-pathomics/Symb-xMIL.",
+    "url": "https://arxiv.org/abs/2606.06224",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Klaus-Robert M\\\"uller",
+    "key_authors": [
+      "Klaus-Robert M\\\"uller"
+    ]
+  },
+  {
+    "id": "255b1b3ef9c2",
+    "title": "NEP-EM26: A Neuroevolution Potential for Accurate and Efficient Detonation Velocity Prediction in CHNO Energetic Materials",
+    "authors": [
+      "Zhenkun Qiu",
+      "Junwen Duan",
+      "Zifeng Liu",
+      "Zheyong Fan",
+      "Xuecheng Shao",
+      "Wenhui Mi"
+    ],
+    "abstract": "arXiv:2611.36837v1 Announce Type: cross \nAbstract: Accurate and efficient prediction of detonation velocities across diverse energetic materials requires an interatomic potential capable of describing thermodynamic states ranging from unreacted materials under ambient conditions to detonation products at high temperatures and pressures. Here, we develop NEP-EM26, a neuroevolution potential for calculating the detonation velocities of CHNO energetic materials, trained on density functional theory (DFT) data spanning diverse crystal structures and reactive configurations. Validation against DFT demonstrates that NEP-EM26 reproduces the static energy--volume curves of eight tested CHNO explosives and captures the local pair structures and pressure--volume behavior of reacting CL-20 and RDX. Across these eight explosives, including four without dedicated reactive molecular dynamics (MD) training configurations, NEP-EM26 predicts detonation velocities with a mean absolute percentage error of 2.4\\% relative to experiment, approximately one-third that of ReaxFF (7.4\\%). Moreover, NEP-EM26 maintains an absolute percentage error below 5\\% for every material. Computational benchmarks further show that NEP-EM26 in GPUMD runs more than ten times faster per MD step than ReaxFF in LAMMPS on the same GPU. NEP-EM26 thus bridges DFT-based atomistic modeling and accurate, efficient, and transferable detonation-velocity prediction for CHNO energetic materials.",
+    "url": "https://arxiv.org/abs/2611.36837",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph",
+      "physics.comp-ph",
+      "quant-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.95,
+    "relevance_reason": "The paper develops and validates NEP-EM26, a DFT-trained neuroevolution interatomic potential, and uses it in MD for CHNO energetic materials, satisfying (a) explicit atoms, (b) MLIP/MD development, and (c) application to detonation prediction.",
+    "key_authors": []
+  },
+  {
+    "id": "e0fb9e07888a",
+    "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+    "authors": [
+      "Xiaoyun Yu",
+      "Yicheng Chen",
+      "Peichen Zhong"
+    ],
+    "abstract": "arXiv:2611.37665v1 Announce Type: cross \nAbstract: Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one-layer MACE-ER accommodates 300 million water atoms on one NVIDIA B200 and 81 million on one RTX~5090, while eight GPUs achieve a 7.8-fold speed-up for a 2.1-million-atom solvated protein. Trained solely on energies and forces, these models reproduce SrTiO$_3$ phonon splitting and water-cluster infrared spectra. ERStream also runs explicit-solvent protein dynamics, a 10-million-atom isolated water droplet, and solid--liquid wetting. Removing this activation memory wall brings device-scale simulations of collective electrostatic, interfacial, and field-driven phenomena within reach of routine atomistic modeling.",
+    "url": "https://arxiv.org/abs/2611.37665",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.comp-ph",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.92,
+    "relevance_reason": "Develops a GPU engine for charge-aware equivariant MLIPs and demonstrates large-scale MLIP-driven molecular dynamics, clearly satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "85448c4f745f",
+    "title": "Bayesian reconstruction of quantum free energies from path-integral molecular dynamics",
+    "authors": [
+      "Alexander V. Shapeev",
+      "Ivan S. Novikov",
+      "Ekaterina Spirande",
+      "Andrei Kolmakov",
+      "Nikita Rybin"
+    ],
+    "abstract": "arXiv:2611.36489v1 Announce Type: new \nAbstract: Predicting the relative stability of molecular crystals requires free energies that account for nuclear quantum motion and anharmonicity. We present a Gaussian-process method that combines path-integral molecular dynamics, phonon calculations, and physical constraints to reconstruct Gibbs free-energy differences. The method enables extrapolation to the quantum and thermodynamic limits and to zero integration time step, quantifies uncertainty, and guides further simulations through active learning. We demonstrate the method for two benzene phases using a machine-learned interatomic potential. The reconstructed free-energy advantage of the orthorhombic phase decreases from $18.18\\pm0.60$ meV per molecule at zero temperature to $15.32\\pm0.67$ meV per molecule at 200 K ($1\\sigma$ uncertainties). Harmonic and quantum-corrected classical approximations underestimate the reconstructed gap, demonstrating the importance of treating anharmonicity and quantum motion together, including their coupling.",
+    "url": "https://arxiv.org/abs/2611.36489",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cond-mat.mtrl-sci",
+      "cond-mat.stat-mech",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Gaussian-process reconstruction of quantum free energies using path-integral MD, phonons, and an MLIP for benzene polymorphs; (a) explicit atoms, (b) PIMD/free-energy/MLIP methods, and (c) method advance are all satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "ecb41bd187d6",
+    "title": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+    "authors": [
+      "Abibat Adekoya-Olowofela",
+      "Sukriti Manna",
+      "Shola Folarin",
+      "Mikhail Trought",
+      "Benjamin Emley",
+      "Ann Straccia",
+      "Avinesh Ojha",
+      "Subramanian K. R. S. Sankaranarayanan",
+      "Xueping Qin"
+    ],
+    "abstract": "arXiv:2611.37847v1 Announce Type: new \nAbstract: Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born effective charges, or ion-pair labels. We find statistically robust, practically large, and structure-resolved differences between contact ion-pair and solvent-separated ion-pair environments in the latent Li charge, the coordinating-oxygen response, and the long-range LES energy, with effect sizes exceeding $|d| = 1$ and 95% bootstrap confidence intervals that exclude zero. Within the model's energy partition, the associated ensemble has an LES contribution approximately 0.5 eV lower and a short-range contribution approximately 0.9 eV higher than the dissociated ensemble, revealing compensating long- and short-range contributions that are obscured in the total energy alone. The coordinating-oxygen response remains distinct after accounting for O-Li distance, indicating sensitivity to the broader ion-pairing and solvation environment rather than to nearest-neighbor geometry alone. These findings establish that latent electrostatic variables learned solely from energies and forces can distinguish ion-pairing and solvation environments in a liquid electrolyte, providing a basis for evaluating the learned electrostatic representation of charge-aware MLIPs against independent structural observables.",
+    "url": "https://arxiv.org/abs/2611.37847",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "MTP-LES charge-aware MLIP trained on DFT energies/forces and analyzed for LiPF6/EC/EMC electrolyte ion pairing; (a) explicit atoms, (b) MLIP development/application, and (c) simulation-based insight are all satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "c45a7cea6933",
+    "title": "Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$",
+    "authors": [
+      "Stefan Sch\\\"{a}ren",
+      "Manuel Dillenz",
+      "Valentina Sanella",
+      "Iurii Timrov"
+    ],
+    "abstract": "arXiv:2611.37776v1 Announce Type: new \nAbstract: Na$_x$V$_2$(PO$_4$)$_3$ (N$_x$VP) is a promising NaSICON electrode material for sodium-ion batteries. Its cycling behavior is commonly described by two vanadium redox couples, yet the occurrence of intermediate phases shows that redox chemistry alone cannot explain its phase evolution. Here, we link Na/vacancy ordering to phase stability, electronic structure, and local geometry across $1 \\leq x \\leq 4$. We combine configurational screening with a machine-learned interatomic potential and first-principles calculations using self-consistent onsite ($U_\\mathrm{sc}$) and inter-site ($V_\\mathrm{sc}$) Hubbard corrections. The calculated voltage plateaus near 3.4 and 1.7 V agree with experimental values of 3.4 and 1.6 V for the V$^{4+}$/V$^{3+}$ and V$^{3+}$/V$^{2+}$ couples, respectively. Configurational entropy stabilizes N$_2$VP at finite temperature and stabilizes phases with high sodium content, including N$_{3.5}$VP and N$_{3.75}$VP. Thermodynamically, the predicted low-voltage regime therefore consists of a change from a two-phase reaction to a solid solution. The self-consistent calculations yield integer V oxidation states, correlated with distinct Hubbard parameters, VO$_6$ volumes, and Jahn--Teller distortions. The stable Na/vacancy orderings reflect a competition between preferred Na(1) occupancy and higher symmetry. PBEsol+$U_\\text{sc}$+$V_\\text{sc}$ predicts an insulating ground state throughout all sodiations in agreement with hybrid HSE06 calculations, although the band gap size and the character of band edges differs. Together, these results establish Na/vacancy ordering as an essential variable in the electrochemical response of N$_x$VP and provide a route to the design of NaSICON electrodes.",
+    "url": "https://arxiv.org/abs/2611.37776",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Combines configurational screening, a machine-learned interatomic potential, and DFT+U on explicit NaxV2(PO4)3 structures, satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "0058ece9dba1",
+    "title": "Fluctuation-driven multi-step charge density wave melting in monolayer TiSe$_2$",
+    "authors": [
+      "Luka Beni\\'c",
+      "Dino Novko",
+      "Ivor Lon\\v{c}ari\\'c"
+    ],
+    "abstract": "arXiv:2604.20355v3 Announce Type: replace \nAbstract: The exact microscopic origin, symmetry, and thermal melting mechanism of the charge density wave (CDW) phase in TiSe$_2$ remain intensely debated, particularly regarding chiral structural order and multi-step phase transitions. Using large-scale molecular dynamics driven by an accurate machine-learning interatomic potential, we resolve the finite-temperature structural dynamics of the monolayer TiSe$_2$. We demonstrate that CDW melting deviates from conventional mean-field second-order behavior, undergoing a two-step process characterized by an extended fluctuation region ($200-250$ K) with proliferating domain walls, phase decoherence, component-selective melting, and an overdamped soft optical phonon. Furthermore, anisotropic long-wavelength thermal fluctuations spontaneously stabilize an asymmetric $3Q$ CDW order with $P1$ symmetry. These findings provide a unified microscopic framework for fluctuation-driven transitions in 2D quantum materials, demonstrating that the complex CDW physics of TiSe$_2$ is captured entirely via non-perturbative electron-phonon and phonon-phonon interactions.",
+    "url": "https://arxiv.org/abs/2604.20355",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Uses large-scale machine-learning-interatomic-potential molecular dynamics to study charge density wave melting in monolayer TiSe2, satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "aff2f4a1ae27",
+    "title": "Oxygen transport and oxide prenucleation in liquid aluminum from <i>ab initio</i> and machine-learned molecular dynamics",
+    "authors": [
+      "H. Jabraoui",
+      "L. Carreira",
+      "N. Richard",
+      "M. Djafari Rouhani",
+      "C. Rossi",
+      "A. Esteve"
+    ],
+    "abstract": "Author(s): H. Jabraoui, L. Carreira, N. Richard, M. Djafari Rouhani, C. Rossi, and A. Esteve\nThe transport of oxygen in liquid aluminum governs high-temperature metallurgy and aluminum combustion, yet its atomistic mechanism remains poorly characterized. Combining ab initio molecular dynamics (AIMD) with classical molecular dynamics, we quantify oxygen diffusion and evidence oxide prenuclea…\n[Phys. Rev. Materials 10, 113606] Published Mon Nov 30, 2026",
+    "url": "http://link.aps.org/doi/10.1103/bsq2-r7xp",
+    "pdf_url": null,
+    "source": "Phys. Rev. Materials",
+    "categories": [],
+    "published": "2026-11-30T10:00:00+00:00",
+    "version": null,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Combines ab initio and machine-learned molecular dynamics to quantify oxygen diffusion and oxide prenucleation in liquid aluminum, satisfying (a) explicit atoms, (b) AIMD/MLIP-driven MD, and (c) application to a materials system.",
+    "key_authors": []
+  },
+  {
+    "id": "af103b9081de",
+    "title": "Plastic Relaxation without Dislocations in $\\beta$-Ga$_2$O$_3$ Heteroepitaxy: A Structural Peculiarity of Ga$_2$O$_3$ Polymorphs",
+    "authors": [
+      "I. Bertoni",
+      "A. Marzegalli",
+      "A. Ugolotti",
+      "R. He",
+      "F. Djurabekova",
+      "L. Miglio"
+    ],
+    "abstract": "arXiv:2608.24465v2 Announce Type: replace \nAbstract: $\\beta$-Ga$_2$O$_3$ grows as three-dimensional islands on mismatched c-plane sapphire, often on a thin $\\alpha$-Ga$_2$O$_3$ wetting layer, and eventually forms a continuous film by island coalescence. Experiments reveal the $\\beta$ film to be relaxed. Surprisingly no dislocations are observed, suggesting an unusual plastic relaxation path. We reveal the key mechanisms underlying this process by combining density functional theory, continuum nucleation theory, and molecular dynamics simulations. Plastic relaxation occurs through rearrangement of the Ga atoms beneath the oxygen plane shared by both the wetting layer and the (-201) $\\beta$-Ga$_2$O$_3$ structures. A local $\\alpha$ to $\\beta$-relaxed phase transition is thus realized within a single plane, allowing full relaxation of the $\\beta$-Ga$_2$O$_3$ island.",
+    "url": "https://arxiv.org/abs/2608.24465",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Combines DFT with molecular dynamics simulations to reveal the atomic-scale plastic relaxation mechanism in β-Ga2O3 heteroepitaxy, satisfying (a) explicit atoms, (b) DFT and MD, and (c) application to a materials system.",
+    "key_authors": []
+  },
+  {
+    "id": "43fc59c148b7",
+    "title": "Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles",
+    "authors": [
+      "Jiajun He",
+      "Denis Blessing",
+      "Yuanqi Du",
+      "Carles Domingo-Enrich"
+    ],
+    "abstract": "arXiv:2611.35022v1 Announce Type: new \nAbstract: Sampling equilibrium ensembles is central to predicting molecular behavior and thermodynamic properties, yet becomes increasingly difficult as systems grow. Generative models offer a promising route to accelerating these calculations, but scaling them while retaining reliable statistical estimates remains a major challenge. Here we introduce Archimedes, a multiscale diffusion framework that uses physical hierarchies to generate molecular configurations from coarse to fine while retaining evaluable path probabilities for statistical correction. The framework enables physically realistic all-atom protein generation beyond 1,000 atoms and supports highly accurate free energy calculations for solvent dielectric change, host-guest binding and protein mutation. Archimedes also enables establishing transferable neural samplers that train primarily from molecular energies and transfer to unseen peptide sequences. Beyond biomolecules, the spatial hierarchy transfers to CO$_2$ boxes containing eight times as many molecules as in training and reproduces both the local structure of molten and glassy Cu-Zr and the reduced free energy difference between them. Together, these results establish physical hierarchies as a route to scaling generative sampling while preserving access to molecular thermodynamics.",
+    "url": "https://arxiv.org/abs/2611.35022",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.86,
+    "relevance_reason": "Multiscale diffusion generative sampler produces all-atom molecular configurations and free energies validated against thermodynamic targets; (a) explicit atoms, (b) generative sampling tied to energetics, and (c) method advance are all satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "55e9665bda11",
+    "title": "Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry",
+    "authors": [
+      "Chikashi Shinagawa",
+      "Kohei Shinohara",
+      "Jun Oshiki",
+      "Tomoya Shiota",
+      "So Takamoto",
+      "Ju Li"
+    ],
+    "abstract": "arXiv:2611.35542v1 Announce Type: new \nAbstract: Density functional theory guides materials discovery by predicting reaction energies, including battery voltages. High-throughput calculations now use the r$^2$SCAN functional, to which a Hubbard $U$ can be added for transition metals. Accurate formation and reaction enthalpies of their oxides further require empirical energy corrections. However, such corrections are fitted at a $U$ chosen beforehand, and existing r$^2$SCAN+$U$ fits omit them or cover only 3d metals. Here we infer $U$ and an energy correction for each metal by Bayesian inference from experimental enthalpies and cathode voltages. The data determine $U$ for twelve 3d, 4d and 5d metals, each with its posterior distribution. The correction scheme lowers the mean absolute error of 145 fitted enthalpies from 0.084 to 0.027 eV/atom. For seven cathode voltages outside the fit, it cuts the error fourfold, from 0.48 to 0.11 V. The scheme can thus make high-throughput r$^2$SCAN+$U$ materials discovery more reliable for oxides of these metals.",
+    "url": "https://arxiv.org/abs/2611.35542",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.86,
+    "relevance_reason": "Bayesian inference of Hubbard U and energy corrections within r2SCAN+U DFT calculations satisfies (a) explicit oxide atoms, (b) DFT+U method development, and (c) advances DFT thermochemistry.",
+    "key_authors": []
+  },
+  {
+    "id": "8cc1825e6566",
+    "title": "High-Throughput First-Principles Screening of Unexplored $\\beta$-MPnX Monolayers for Photocatalysis and Carrier Transport",
+    "authors": [
+      "Md. Tanvir Ahmed",
+      "Saleh Hasan Naqib",
+      "Md. Shahajan Ali"
+    ],
+    "abstract": "arXiv:2611.35976v1 Announce Type: new \nAbstract: The $\\beta$-MPnX transition-metal pnictide halides remain a largely unexplored family of two-dimensional materials. Here, high-throughput first-principles calculations are employed to investigate 48 $\\beta$-MPnX monolayers (M = Ti, Zr, Hf; Pn = P, As, Sb, Bi; X = F, Cl, Br, I), systematically assessing their stability, electronic properties, photocatalytic potential, and carrier-transport characteristics. All 48 compounds exhibit negative formation energies and positive cohesive energies. Combined energetic, mechanical, and dynamical stability assessments identify 12 monolayers for further investigation, of which 10 retain their structural integrity during 5 ps ab initio molecular dynamics simulations at 300 K. Hybrid-functional band-structure calculations predict semiconducting behaviour for 11 of the 12 compounds, with band gaps ranging from 0.895 to 1.887 eV, while ZrBiBr remains metallic. Band-edge alignment identifies TiPI, ZrPBr, ZrAsBr, and HfPBr as candidates satisfying the calculated thermodynamic requirements for overall water splitting and the four investigated CO$_2$-reduction pathways. Carrier-transport calculations reveal pronounced compositional and directional dependence, with ZrPCl exhibiting an acoustic-phonon-limited electron mobility of 907.25 cm$^2$ V$^{-1}$ s$^{-1}$ along the $x$-direction and TiAsI showing comparatively high hole mobilities along both in-plane directions. These findings establish composition-property relationships across the $\\beta$-MPnX family and identify candidates for further investigation of photocatalytic and charge-transport properties.",
+    "url": "https://arxiv.org/abs/2611.35976",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.86,
+    "relevance_reason": "High-throughput DFT and AIMD screening of 48 monolayers satisfies (a) explicit atoms, (b) DFT/AIMD, and (c) applies these simulations to materials discovery.",
+    "key_authors": []
+  },
+  {
+    "id": "80d6933a450c",
+    "title": "Charge-transfer state formation in Y6 (BTP-4F) dimers from TD-DFTB surface hopping",
+    "authors": [
+      "Isabel Creed",
+      "Gonzalo D\\'iaz Mir\\'on",
+      "Emily Wentworth",
+      "Wenbo Sun",
+      "Carlos R. Lien-Medrano",
+      "Jarvist Moore Frost"
+    ],
+    "abstract": "arXiv:2611.36342v1 Announce Type: cross \nAbstract: Neat films of the non-fullerene acceptor Y6 (BTP-4F) separate charge with remarkably low energetic loss, a behaviour widely attributed to intermolecular charge-transfer (CT) states whose ultrafast formation depends sensitively on local molecular packing. To resolve this packing dependence with atomistic detail, we perform hybrid time-dependent density functional tight binding (TD-DFTB) fewest-switches surface hopping on the six Y6 crystal contact-pair dimers during the first 100~fs following photoexcitation. Analysing the evolving transition density matrices across the donor and acceptor moieties shows that every dimer rapidly relaxes toward $S_1$, but that the specific dimer packing dictates the nature of the generated charge-transfer state. Donor--acceptor overlap structures directly generate intermolecular CT states, whereas acceptor--acceptor overlapping structures generate states trapped in a mix of intra- and intermolecular excitation. Capturing this non-equilibrium partitioning requires explicit atomistic dynamics beyond static calculations or effective models, though we find that analysing a thermal ensemble of structures (without nonadiabatic dynamics) provides some of the key information. We suggest the different location of these states as providing a microscopic rationale for morphology-controlled charge separation in Y6 solids.",
+    "url": "https://arxiv.org/abs/2611.36342",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "The paper performs TD-DFTB fewest-switches surface hopping nonadiabatic dynamics on explicit Y6 dimers, satisfying (a) explicit atoms, (b) semi-empirical/tight-binding dynamics, and (c) application to charge-transfer state formation.",
+    "key_authors": []
+  },
+  {
+    "id": "aa0ecd0e54e0",
+    "title": "Nonlinear phononics through molecular dynamics simulations",
+    "authors": [
+      "Mike Pols",
+      "Nicola A. Spaldin"
+    ],
+    "abstract": "arXiv:2611.35171v1 Announce Type: new \nAbstract: We present a general method for calculating the dynamics of insulating materials that are driven by THz laser pulses. Our method is based on molecular dynamics (MD) simulations in which, in addition to the usual interatomic interactions, the atoms experience and effective force representing their interaction with the laser pulse. As examples, we demonstrate strong infrared (IR) driving in LiNbO$_{3}$, Raman driving in diamond, and circularly polarized driving in SrTiO$_{3}$. We show that the resulting material dynamics capture the nonlinear responses of these systems under strong THz excitation, as well as the influence that temperature has on these processes. Our findings demonstrate that the presented MD-based method is a viable and convenient way to study nonlinear phononics in materials.",
+    "url": "https://arxiv.org/abs/2611.35171",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "The work develops and applies molecular dynamics simulations with laser-induced effective forces to study nonlinear phononics in real materials, directly satisfying (a)-(c) as an MD method/application.",
+    "key_authors": []
+  },
+  {
+    "id": "1ae7e0c2de9d",
+    "title": "Band edges and d levels approaching GW accuracy at semilocal cost",
+    "authors": [
+      "Ryo Nagai",
+      "Shigeru Iwase",
+      "Chikashi Shinagawa"
+    ],
+    "abstract": "arXiv:2611.35958v1 Announce Type: new \nAbstract: Band gaps and band-edge positions determine how a material absorbs light and exchanges charge, but accurate methods are prohibitively expensive for large, disordered or finite-temperature systems. We introduce a band correction from a simple physical model with few global parameters, none fitted to measured gaps. A screened spectral term, evaluated once after a self-consistent calculation with a semilocal exchange-correlation functional at integer occupation, shifts only one-electron levels and typically adds 20-40% to the cost of our meta-generalized-gradient base functional; a shell term corrects localized d levels. On several hundred solids excluded from the fits, corrected gaps are more accurate than those of the HSE06 hybrid, markedly so for wide gaps, and approach GW accuracy; surface ionization potentials are placed correctly on the vacuum scale. Applied directly to molecular-dynamics snapshots, our correction reproduces the measured room-temperature gaps of halide perovskites with a single protocol, extending this accuracy to large, disordered systems.",
+    "url": "https://arxiv.org/abs/2611.35958",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Semilocal DFT band-correction method validated on solids and MD snapshots satisfies (a) explicit atoms, (b) DFT method development, and (c) advances electronic-structure methodology.",
+    "key_authors": []
+  },
+  {
+    "id": "cdddc4f87549",
+    "title": "Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory",
+    "authors": [
+      "Guglielmo Marchese",
+      "Cyrus E. Dreyer",
+      "Massimiliano Stengel"
+    ],
+    "abstract": "arXiv:2611.36308v1 Announce Type: new \nAbstract: While doped semiconductors are a pillar of modern technology, their\n  theoretical characterization remains challenging. Standing between the\n  insulating and metallic asymptotic regimes, the intermediate doping regime--whose manipulation underlies applications ranging from transistors and solar\n  cells to light-emitting diodes--lies beyond the reach\n  of standard approximations. In particular, the electronic density and the\n  lattice cannot be regarded as uncoupled systems, and hybrid excitations\n  characterize the low-doping spectrum where the plasma frequency is on the order of the lattice vibration frequencies. In this scenario, the response functions of the doped crystal and their frequency dependence must in general be retained, or their neglect justified, to capture the interplay of coupled excitations.\n  We present an efficient first-principles procedure to describe plasmon-phonon\n  coupling at long wavelength ($\\mathbf q\\to0$) based on Legendre transformations, which recasts the interaction as a\n  frequency-dependent eigenvalue problem. Exploiting recent advances in\n  Time-Dependent Density Functional Perturbation Theory (TD-DFPT) methods,\n  we verify the generalized acoustic sum rule, which expresses momentum conservation, achieving its verification in metals at\n  finite complex frequency with the recently developed traveling\n  pseudopotential correction. We further present a fast interpolation procedure\n  to calculate entire spectra at arbitrary doping with benchmarked accuracy.\n  We validate our approach against experimental data for BaSnO$_3$,\n  a perovskite transparent conductor, finding good agreement with the infrared dielectric function and with the plasma frequency measured at known carrier density.",
+    "url": "https://arxiv.org/abs/2611.36308",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Frequency-dependent TD-DFPT method development for plasmon-phonon coupling satisfies (a) explicit lattice atoms, (b) DFT perturbation theory, and (c) advances a first-principles method.",
+    "key_authors": []
+  },
+  {
+    "id": "912ae8574eb1",
+    "title": "Decoupling Bias Position and Timing in Metadynamics",
+    "authors": [
+      "Konstantin Stracke",
+      "David M. Huang",
+      "Jack D. Evans"
+    ],
+    "abstract": "arXiv:2611.36887v1 Announce Type: new \nAbstract: Metadynamics deposits biases at the instantaneous collective variable (CV) position at fixed intervals, so the bias tracks the dynamics rather than the underlying landscape. We decouple bias position and timing using two approaches: Mean-CV deposits at the interval-averaged position and Arc-Length per unit path length in CV space. For a water bend that oscillates faster than it thermalizes, conventional metadynamics overweights turning points, whereas Arc-Length removes this residence-time weighting and Mean-CV fills the well center early. More broadly, decoupling where and when hills are added opens a new avenue for discrete biasing.",
+    "url": "https://arxiv.org/abs/2611.36887",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Develops and tests new metadynamics bias-deposition schemes (Mean-CV, Arc-Length) in enhanced-sampling simulations, clearly satisfying (a) explicit atomic degrees of freedom, (b) free-energy/enhanced-sampling methodology, and (c) a methodological advance.",
+    "key_authors": []
+  },
+  {
+    "id": "34e7e0b59eac",
+    "title": "Combined two-temperature model molecular dynamics simulations of Al-Cu alloys",
+    "authors": [
+      "Simon K\\\"ummel",
+      "Johannes Roth"
+    ],
+    "abstract": "arXiv:2611.37326v1 Announce Type: new \nAbstract: Large-scale simulations of the laser ablation of various aluminium-copper alloys are performed in combined Two-Temperature Model Molecular Dynamics simulations. These simulations enable the study of materials under strong laser excitation by coupled heat equations that describe the electronic and lattice system as well as the heat transfer between the two systems. Systematically, the influence of the orientation, location and kind of precipitate structures on the melting and ablation depth are investigated and explained by complementary Molecular Dynamics simulations. In order to understand the findings of these simulations, the melting dynamics of these alloys is investigated and compared to pure aluminium and copper. More insights on the melting and ablation behaviour are gained via close-up looks at the solid-liquid interface, remaining surface and ablated material.",
+    "url": "https://arxiv.org/abs/2611.37326",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Large-scale two-temperature-model molecular dynamics simulations of laser ablation in Al-Cu alloys with complementary classical MD analysis of melting and solid-liquid interfaces, clearly satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "44abf3de3e56",
+    "title": "From atomic events to material degradation across metre and year scales",
+    "authors": [
+      "Kun Li",
+      "Tian Luo",
+      "Haozhi Han",
+      "Ruge Zhang",
+      "Yifeng Chen",
+      "Xinfu He",
+      "Yunquan Zhang",
+      "Ting Cao",
+      "Yunxin Liu"
+    ],
+    "abstract": "arXiv:2611.28559v2 Announce Type: replace-cross \nAbstract: Material degradation emerges from microscopic events whose consequences accumulate over years, yet mechanism-resolved simulations remain confined below engineering timescales. The challenge is not just the sheer number of events: atomistic evolution is dominated by recurrent local motion, with only a tiny fraction driving lasting structural change. This distinction is not encoded in an instantaneous atomic configuration. Locally indistinguishable states can exhibit different event competition, escape times, and long-horizon outcomes, revealing missing kinetic context as a critical information bottleneck. This context spans space and time: the future consequence of a local transition depends on its surrounding defect environment and the kinetic history leading to its current state. To solve this, AtomWorld reconstructs a predictive kinetic state from multiscale structural observations and trajectory history, distinguishing transient fluctuations from microscopic pathways that drive persistent structural evolution. Learning operates only over transitions admitted by the underlying kinetic Monte Carlo (KMC) process, preserving event legality, state evolution, and physical time. Across BCC Fe-Cu precipitation, FCC Ni-Cr-Al ordering, and HCP Zr-H interstitial transport, restoring kinetic context consistently advances persistent evolution while maintaining physical fidelity and transferring to unseen conditions. In irradiated reactor-pressure-vessel steel, this approach achieves up to 420-fold greater persistent evolution under matched event budgets. Combined with scalable execution, it successfully extends mechanism-resolved trajectories to service-year timescales across metre-scale heterogeneous domains.",
+    "url": "https://arxiv.org/abs/2611.28559",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.AI",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "AtomWorld learns over kinetic Monte Carlo transitions on explicit atomic configurations for Fe-Cu, Ni-Cr-Al, and Zr-H systems, so (a) explicit atoms and (b) atomistic Monte Carlo are satisfied, and (c) it advances multiscale atomistic simulation of material degradation.",
+    "key_authors": []
+  },
+  {
+    "id": "68000d51767f",
+    "title": "Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations",
+    "authors": [
+      "Christian Venturella",
+      "Daniel S. King",
+      "Ke Liao",
+      "Jiachen Li",
+      "Tianyu Zhu"
+    ],
+    "abstract": "arXiv:2611.35224v1 Announce Type: new \nAbstract: Predicting electronic excitations in molecules and materials requires an accurate description of electron-hole interactions, whose computational cost grows steeply with system size. Here we present neural adaptive response functions (NARF), a machine learning framework that learns compact, atom-centered bases for electron-hole interactions, enabling excited-state calculations at much lower cost. By predicting these bases from local atomic environments, a model trained on only 706 small molecules reproduces the lowest singlet and triplet excitation energies with root-mean-square errors of 16-35 meV, while accelerating range-separated hybrid time-dependent density functional theory calculations by up to 100-fold. The same model transfers to larger systems and different density functionals without retraining, and to transition-metal complexes with fine-tuning. Furthermore, a model trained on mean-field data for small nanoclusters remains accurate in many-body $GW$ and Bethe-Salpeter calculations of unseen nanoclusters and periodic solids. This work opens up opportunities for efficient large-scale excited-state simulations, as illustrated by the absorption spectrum of a 2,520-atom pigment ring of a bacterial light-harvesting complex.",
+    "url": "https://arxiv.org/abs/2611.35224",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "ML framework learns atom-centered electron-hole bases to accelerate TDDFT/GW/BSE excited-state calculations; (a) explicit atoms, (b) electronic-structure method development, and (c) method advance are satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "caa2d1e3364e",
+    "title": "GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning",
+    "authors": [
+      "Shauryaraj Jilkar",
+      "Shoubhanik Nath",
+      "Ali Mesbah"
+    ],
+    "abstract": "arXiv:2611.35567v1 Announce Type: new \nAbstract: Generative modeling offers a promising route to discovering crystalline materials beyond known databases, yet existing models often sample densely populated regions of composition-structure space, limiting novelty of the generated candidates. Here, we introduce GEM-x, a Gaussian mixture flow-matching framework that operates in a learned latent space and models the denoising velocity as a Gaussian mixture parametrized by a sparsely gated mixture-of-experts network, enabling multimodal, exploration-oriented sampling. We benchmark GEM-x against six leading generative models, including the All-atom Diffusion Transformer (ADiT), and assess the energetic plausibility of 1,000 generated candidates using r2SCAN density functional theory calculations. GEM-x generates stable or metastable, unique, and novel structures at a rate of 12.3%, compared with 9.6% for ADiT, representing a 28% relative improvement. This advantage is driven primarily by the generation of metastable, unique, and novel structures, for which GEM-x achieves a rate of 10.4% versus 7.1% for ADiT, a 46% relative improvement. Metastable phases are particularly attractive targets for materials discovery, as they can be experimentally realizable while offering functional properties superior to those of their thermodynamically stable counterparts. The findings suggest that exploration-driven generative modeling can expand the accessible materials landscape.",
+    "url": "https://arxiv.org/abs/2611.35567",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "GEM-x is a flow-matching generative model producing explicit 3D crystal structures whose energetic plausibility is validated by r2SCAN DFT, satisfying (a) atomistic representation, (b) DFT-based energetic evaluation, and (c) materials discovery.",
+    "key_authors": []
+  },
+  {
+    "id": "0620e407c7e8",
+    "title": "ForSCF: Portable Multicore and Multi-GPU Fock Builds for Electronic Structure Calculations",
+    "authors": [
+      "Miguel Alonso Mediavilla",
+      "Mark Nicholas Jones",
+      "Stephan P. A. Sauer"
+    ],
+    "abstract": "arXiv:2611.36062v1 Announce Type: cross \nAbstract: The construction of the Fock matrix from electron repulsion integrals dominates the cost of Hartree--Fock calculations and limits the performance of the self-consistent field (SCF) step of density functional and post-Hartree--Fock methods. This work discusses opt-UM and opt-Brc, two integral schemes of Palethorpe et al.\\ for graphics processing units (GPUs), based on the McMurchie--Davidson and Head-Gordon--Pople algorithms and defined from recurrence graphs. Whereas the original implementation uses CUDA, the schemes are expressed here in Fortran with compiler directives, so that one source builds with OpenACC for NVIDIA and AMD GPUs and with OpenMP for multicore CPUs. They are adapted to the directive model and to GPUs with smaller caches, and a mixed scheme is introduced that builds the Coulomb matrix with opt-UM and the exchange matrix with opt-Brc. The resulting code, ForSCF, can also serve as the Fock-build engine of other quantum chemistry programs. At a matched per-build error below $10^{-5} E_h$, for polyglycine chains and water clusters on one V100 GPU, ForSCF builds the Fock matrix on average 2.4-3.3 times as fast as GPU4PySCF with STO-3G and the Pople basis sets and 1.2-1-6 times as fast with cc-pVDZ and cc-pVTZ, although GPU4PySCF is faster for the larger water clusters with the latter two. At the largest systems that NWChem completed, ForSCF on one GPU converges RHF calculations 22-207 times as fast as NWChem, PySCF and ORCA on all 32 CPU cores of the same node, and as the Fock-build engine of NWChem it makes direct SCF calculations 13-35 times faster.",
+    "url": "https://arxiv.org/abs/2611.36062",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.comp-ph",
+      "physics.chem-ph",
+      "quant-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "ForSCF develops and benchmarks Fock-matrix build implementations for Hartree-Fock/DFT on explicit water clusters and polyglycine, satisfying (a) explicit atoms, (b) DFT/HF electronic-structure methods, and (c) method/implementation advance.",
+    "key_authors": []
+  },
+  {
+    "id": "41bf71f3c52f",
+    "title": "Quantum impurity solver for DFT+DMFT: real-frequency spectral function of Fe-heme on a trapped-ion quantum processor",
+    "authors": [
+      "Juan W. Pedersen",
+      "Evgeny Plekhanov",
+      "Kazuhiro Seki",
+      "Kentaro Yamamoto",
+      "David Mu\\~noz Ramo",
+      "Seiji Yunoki"
+    ],
+    "abstract": "arXiv:2611.36816v1 Announce Type: cross \nAbstract: We apply quantum-selected configuration interaction (QSCI), closely related to sample-based quantum diagonalization (SQD), to an ab initio multiorbital quantum impurity problem and compute its real-frequency spectral function and self-energy. The target system is the heme b cofactor of hemoglobin, an iron-porphyrin complex for which density functional approximations yield inconsistent spin-state orderings. The impurity model comprises the full iron 3d shell and five bath sites and is encoded onto 20 qubits of Quantinuum Reimei, a 56-qubit trapped-ion quantum computer. Quantum sampling, followed by postselection and augmentation under time reversal, yields a subspace of 444 determinants, representing approximately 1% of the target particle-number sector. Classical diagonalization within this subspace recovers the ground state with a fidelity of 0.982 relative to exact diagonalization. Using the resulting ground state and classically constructed particle-addition and particle-removal subspaces, we obtain the spectral function both on the real and imaginary frequency axis, without analytic continuation, in good quantitative agreement with exact diagonalization. We also compute the impurity self-energy, a key quantity required for incorporating this solver into a self-consistent dynamical mean-field theory calculation. Applying the Dyson equation to the impurity and bath orbitals together makes this self-energy causal by construction. By using DFT+DMFT, we identify heme as a charge-transfer insulator.",
+    "url": "https://arxiv.org/abs/2611.36816",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "quant-ph",
+      "cond-mat.str-el",
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "The paper applies a quantum impurity solver to a DFT+DMFT Fe-heme impurity problem with explicit iron-porphyrin atomistic detail, satisfying (a) explicit atoms, (b) DFT+DMFT embedding theory, and (c) method/application advance.",
+    "key_authors": []
+  },
+  {
+    "id": "e8dc21843f1d",
+    "title": "Interplay of Electronic Correlations and Magnetism in Two-Dimensional Lanthanides",
+    "authors": [
+      "Alireza Shabani",
+      "Kristian S. Thygesen",
+      "Thomas Olsen"
+    ],
+    "abstract": "arXiv:2611.37449v1 Announce Type: new \nAbstract: We present a high-throughput computational study of two-dimensional lanthanide compounds. Starting from 89 experimentally known van der Waals-bonded compounds, we perform chemically guided combinatorial lattice decoration and generate 1105 distinct atomically thin lanthanide compounds. The vast majority of these are thermodynamically stable, and we study their properties with and without Hubbard corrections applied to the $4f$ orbitals. Most of the compounds have a partially filled $4f$ band, which renders them metallic in the absence of Hubbard corrections. Including Hubbard corrections tends to split the $4f$ band and opens a band gap in almost half of the materials. We also investigate the magnetic properties and find that ferromagnetic exchange interactions dominate without Hubbard corrections, whereas antiferromagnetic exchange becomes more frequent when they are included. Finally, we show that fully unquenched orbital moments are common in these materials and that the orbital magnetization often exceeds the spin magnetization. This leads to strong magnetic anisotropy, and we show that the anisotropy landscape is typically rich and defies the commonly assumed spin-model description in terms of quadratic single-ion anisotropy.",
+    "url": "https://arxiv.org/abs/2611.37449",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.str-el"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "High-throughput DFT+U calculations on explicit atomically thin lanthanide structures study stability and magnetism, satisfying (a)-(c) as a DFT application.",
+    "key_authors": []
+  },
+  {
+    "id": "0c2587313c74",
+    "title": "Orbital-competition mediated interlayer coupling in bilayer altermagnetic ${\\mathrm{V}}_{2}{\\mathrm{S}}_{2}\\mathrm{O}$",
+    "authors": [
+      "Siqi Xu",
+      "Shaowen Xu",
+      "Qilong Cui",
+      "Xianbo Chenwei",
+      "Jiahao Zhang",
+      "Ruixue Li",
+      "Yuan Li",
+      "Gaofeng Xu",
+      "Fanhao Jia"
+    ],
+    "abstract": "Author(s): Siqi Xu, Shaowen Xu, Qilong Cui, Xianbo Chenwei, Jiahao Zhang, Ruixue Li, Yuan Li, Gaofeng Xu, and Fanhao Jia\nLayered altermagnets show great promise for low-power spintronics owing to nonrelativistic spin splitting and vanishing net magnetization. Using density functional theory and nonequilibrium Green's functions, we systematically study how interlayer interactions affect the electronic and spin-polarize…\n[Phys. Rev. B 114, 305422] Published Mon Nov 23, 2026",
+    "url": "http://link.aps.org/doi/10.1103/t64v-c4w1",
+    "pdf_url": null,
+    "source": "Phys. Rev. B",
+    "categories": [],
+    "published": "2026-11-23T10:00:00+00:00",
+    "version": null,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Uses DFT and nonequilibrium Green's functions on an explicit bilayer V2S2O atomic structure to study interlayer coupling, satisfying (a) explicit atoms, (b) DFT, and (c) material application.",
+    "key_authors": []
+  },
+  {
+    "id": "364ca559eb06",
+    "title": "Scalable Berry-Phase Polarization Calculations with Numeric Atomic Orbitals",
+    "authors": [
+      "Elia Stocco",
+      "James A. Green",
+      "Mariana Rossi",
+      "Christian Carbogno"
+    ],
+    "abstract": "arXiv:2611.36357v1 Announce Type: cross \nAbstract: Obtaining the polarization of crystalline materials from first-principles electronic structure calculations requires evaluating the geometric Berry phase, as formalized by the modern theory of polarization. Existing implementations of this formalism are predominantly based on plane-wave architectures, which can limit scalability both to large core counts and to large systems featuring many atoms. Here, we present a density-functional theory implementation of the polarization using the Berry-phase formalism in the all-electron FHI-aims code. We discuss formal and algorithmic adaptations that enable highly parallel calculations for large systems within this implementation based on numeric atom-centered orbitals. In particular, this is enabled by expressing the Berry connection through a translationally invariant real-space dipole matrix, evaluated with the same integration routines used for the Hamiltonian and overlap matrices, and a finite-difference term that requires only the Kohn-Sham coefficients at neighboring $\\mathbf{k}$-points and the overlap matrix. This avoids $\\mathbf{k}$-dependent phase-operator integrals and is not restricted to $\\Gamma$-point sampling. Distributing the matrices of each $\\mathbf{k}$-point over groups of cores with ScaLAPACK removes the memory and parallelization bottlenecks of a $\\mathbf{k}$-point-only distribution, which is decisive for large systems. We demonstrate the validity of the implementation for several test systems and show that it achieves near-ideal parallel scalability and excellent scaling for systems containing more than 1,000 atoms.",
+    "url": "https://arxiv.org/abs/2611.36357",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "The paper implements DFT Berry-phase polarization calculations with numeric atomic orbitals for explicit crystalline systems, satisfying (a) explicit atoms, (b) DFT electronic-structure method development, and (c) method implementation advance.",
+    "key_authors": []
+  },
+  {
+    "id": "17b32a50fcac",
+    "title": "DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model",
+    "authors": [
+      "Andrei Nazarov",
+      "Maksim Nakhodnov",
+      "Nikita Morozov",
+      "Karina Kuchma",
+      "Nikita Kazeev",
+      "Andrey Ustyuzhanin",
+      "Mikhail Lazarev",
+      "Dmitry Vetrov",
+      "Andrey Okhotin"
+    ],
+    "abstract": "arXiv:2611.36383v1 Announce Type: cross \nAbstract: Crystal discovery requires a generator to produce stable structures while continuing to sample distinct candidates. We introduce DAMi, a reinforcement learning approach to fine-tuning the pretrained MiAD crystal diffusion model with a stability reward derived from CHGNet energies. We adapt diffusion policy optimization with KL regularization (DPOK) and relative trajectory balance (RTB) to MiAD by evaluating denoising transitions for the lattice, periodic fractional coordinates, and atom types. Because the fraction of stable, unique, and novel (SUN) crystals depends on the generation budget, we evaluate checkpoints at multiple finite budgets rather than a single draw count. RTB fine-tuned MIAD achieves the highest SUN rates in this comparison at 10k and 100k draws, reaching 15.55% and 10.32%, respectively, compared with 15.05% and 7.70% for Chemeleon2-GRPO.",
+    "url": "https://arxiv.org/abs/2611.36383",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Fine-tunes a crystal diffusion model to generate 3D atomic structures using CHGNet MLIP energies as stability reward, satisfying (a)-(c) as a potential-tied generative atomistic model.",
+    "key_authors": []
+  },
+  {
+    "id": "5c29dee627f2",
+    "title": "Frozen Phonons on Dense $\\mathbf{q}$-Grids Using Minimal Sets of Non-Diagonal Supercells",
+    "authors": [
+      "Sebastian Riis Thomsen"
+    ],
+    "abstract": "arXiv:2611.34638v2 Announce Type: replace \nAbstract: Phonon dynamics determine a vast number of properties in the solid state, such as the heat capacity, thermal expansion, and thermal conductivity. Phonons are obtained through the dynamical matrix, which, in the frozen phonon approach, is calculated as a finite difference derivative of the analytical Hellmann-Feynman force. This approach unfortunately typically suffers from requiring very large supercells, even for modest $\\mathbf{q}$-grids. The non-diagonal supercell method remedies this issue by determining the smallest supercell commensurate with a given $\\mathbf{q}$-point, drastically reducing the supercell size, but in turn requiring a new supercell for each $\\mathbf{q}$-point on the grid. This introduces redundancy, however, since a single non-diagonal supercell may be commensurate with several $\\mathbf{q}$-points. In this work I present a method to determine a minimal set of supercells, such that every $\\mathbf{q}$-point on the grid is commensurate with at least one supercell. I present an algorithm to solve the problem and prove that it yields the optimal solution, before summarizing the algorithm using pseudocode. The scaling of the number of supercells with the density of the grid is discussed. Numerical results on a variety of systems show the significant computational advantage of the method, which increases with the density of the grid.",
+    "url": "https://arxiv.org/abs/2611.34638",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Develops an optimal non-diagonal supercell selection algorithm for frozen-phonon DFT force calculations, satisfying (a) explicit atoms, (b) DFT force/finite-difference methodology, and (c) a genuine method advance.",
+    "key_authors": []
+  },
+  {
+    "id": "119332ef4b78",
+    "title": "A Rule That's Made to be Broken? Reframing the Arrhenius Law for Ionic Transport",
+    "authors": [
+      "Vanessa K. Ward",
+      "Karen E. Johnston"
+    ],
+    "abstract": "arXiv:2611.11302v2 Announce Type: replace-cross \nAbstract: The Arrhenius law is ubiquitous in the physical sciences. It describes how an observable property scales with temperature, $T$, as $\\exp(\\pm E_A/k_BT)$ for a constant $E_A$, the 'activation energy'. Fitting to the Arrhenius law is a common procedure for both experimental and computational data. However, the physical significance of any 'activation energy' calculated is unclear. Here we focus on self-diffusion coefficients for potential solid electrolytes, and by identifying the individual 'diffusive steps' within the system, show how a physically significant activation energy can be extracted. There are also many examples of non-Arrhenius behaviour including `super-Arrhenius' curvature, where the effective activation energy appears to increase with decreasing temperature. We demonstrate how it is still possible to extract the underlying Arrhenius law, by quantifying self-correlations such as back-and-forth motion. The methodology described here is material-agnostic and can be utilised to analyse the molecular dynamics trajectories of both ordered and disordered materials.",
+    "url": "https://arxiv.org/abs/2611.11302",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Presents a trajectory-analysis methodology extracting diffusive steps and self-correlations from molecular dynamics simulations of solid electrolytes, satisfying (a) explicit atoms, (b) MD, and (c) method advance for MD analysis.",
+    "key_authors": []
+  },
+  {
+    "id": "eeb04d968dec",
+    "title": "Foundation Neural-Network Quantum States for Molecular Potential Energy Surfaces in Second Quantization",
+    "authors": [
+      "Lizhong Fu",
+      "Jianan Wei",
+      "Wenguan Wang",
+      "Honghui Shang"
+    ],
+    "abstract": "arXiv:2609.37733v2 Announce Type: replace \nAbstract: Second-quantized neural-network quantum states have achieved accurate molecular energies, but extending them across molecular geometries requires a shared representation of the geometry-dependent wavefunction coefficients. We introduce geometry-conditioned foundation neural-network quantum states for molecular electronic structure in second quantization. A single autoregressive model learns a family of ground states from sparse anchor geometries and provides wavefunctions at untrained geometries without further optimization. Orbital alignment matches orbital identities and transports their phases, establishing an aligned orbital basis across geometries. Frozen energies reach chemical accuracy at every query in the primary N$_2$, CO, H$_4$, and Li$_2$Se benchmarks. On additional molecular paths, the energy-trained wavefunctions yield dipoles, quadrupoles, and natural occupations without property labels. Across three paired N$_2$ training seeds, orbital alignment lowers the mean absolute energy error over all untrained query geometries from 34--37 mHa to 0.049--0.085 mHa. At approximately 1 mHa mean absolute error, frozen evaluation reduces the per-geometry cost by $986\\times$ relative to independent optimization, yielding an estimated $25.8\\times$ end-to-end GPU-cost reduction on a 161-point N$_2$ grid.",
+    "url": "https://arxiv.org/abs/2609.37733",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cs.LG",
+      "quant-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "Geometry-conditioned neural-network quantum states are developed to represent molecular potential energy surfaces from explicit atomic geometries, advancing an electronic-structure method and satisfying (a)-(c), though the work is wavefunction-focused rather than MD/force-field simulation.",
+    "key_authors": []
+  },
+  {
+    "id": "deeccec98b5e",
+    "title": "MANDALA: An E(3)-Equivariant Graph Neural Network Framework for Learning Electronic-Structure Operators with Observable Guidance",
+    "authors": [
+      "Bartosz Brzoza",
+      "Wiktoria Szopa",
+      "Zakaria Elabid",
+      "Vincent Martinetto",
+      "Varadarajan Rengaraj",
+      "Mani Lokamani",
+      "Thomas D. K\\\"uhne",
+      "Attila Cangi"
+    ],
+    "abstract": "arXiv:2607.24997v2 Announce Type: replace-cross \nAbstract: Electronic-structure calculations based on Kohn-Sham density functional theory remain indispensable in computational materials science and chemistry. Their computational cost, however, limits accessible system sizes and simulation times. At the same time, conventional machine-learning interatomic potentials (MLIPs), which are becoming the workhorse of large-scale materials modeling, usually target only energies and forces. They therefore leave out the quantum-operator-level information required to reconstruct band structures, densities of states, spatial charge distributions, and other electronic observables. \\texttt{Mandala} fills this methodological gap. It is a modular software framework for learning block-sparse electronic-structure matrices with E(3)-equivariant graph neural networks. The framework is built around a unified representation of atom-resolved Hamiltonian, overlap, and density matrices, together with reusable abstractions for basis conversion, sparse block handling, irreducible representation mapping, graph construction, model definition, and training. This design allows \\texttt{Mandala} to support heterogeneous chemical compositions, a wide range of neural architecture variants within one workflow, and multiple electronic-structure backends. \\texttt{Mandala} evaluates selected observables directly from the predicted operators, including band energy, electron count, density of states, and band structure. This connects electronic-structure learning and observable-guided modeling while retaining a representation tied to quantum-mechanical operators rather than only scalar or vector targets as in MLIPs. In this form, \\texttt{Mandala} is intended to complement atomistic interatomic potential workflows by resolving electronic structure and operator-derived observables within one scalable implementation.",
+    "url": "https://arxiv.org/abs/2607.24997",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "MANDALA is an E(3)-equivariant graph neural network framework that learns DFT-derived electronic-structure operators from explicit atomistic structures and validates observables, satisfying (a)-(c) as an atomistic electronic-structure ML method.",
+    "key_authors": []
+  },
+  {
+    "id": "ce43824476ad",
+    "title": "High-accuracy reconstruction of machine-learning Hamiltonians in a fixed atomic-orbital representation from plane-wave projector augmented-wave calculations",
+    "authors": [
+      "Qinghong Wu",
+      "Jun Kang",
+      "Minru Wen",
+      "Huafeng Dong",
+      "Le Huang",
+      "Zhongming Wei"
+    ],
+    "abstract": "arXiv:2611.35420v1 Announce Type: new \nAbstract: Machine-learning Hamiltonian (MLH) methods enable large-scale first-principles electronic-structure simulations, yet their equivariant models require sparse real-space matrices in a fixed localized atomic-orbital (AO) representation, creating a substantial gap with the widely used plane-wave projector augmented-wave (PW-PAW) formalism. Existing conversion schemes in compact fixed AO spaces suffer from metric mismatch, high-energy complement aliasing, and variational bias, and lack a unified treatment spanning magnetism, strong correlation, spin-orbit coupling, and hybrid functionals. Here we establish a unified framework for reconstructing accurate, sparse effective AO Hamiltonians directly from PW-PAW calculations. By decoupling the PAW projection metric from the purely geometric two-center AO overlap and combining spectral-filtered direct operator projection, window-protected smooth complement completion, and energy-origin-covariant Fourier interpolation, our approach preserves strict orbital-gauge consistency while faithfully recovering low-energy spectra and wavefunctions. Systematic VASP benchmarks across moir\\'e superlattices, ferromagnetic metals, strongly correlated oxides, noncollinear frustrated magnets, and hybrid functionals generally achieve millielectronvolt-scale off-grid band accuracy while substantially reducing wavefunction action residuals. End-to-end equivariant graph neural network training on semilocal and hybrid-functional perturbed structures further confirms smooth cross-configuration learnability, converging to the direct reconstruction limit on unseen geometries from atomic coordinates alone and bridging PW-PAW calculations with cross-functional MLH modeling.",
+    "url": "https://arxiv.org/abs/2611.35420",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "The paper reconstructs sparse atomic-orbital Hamiltonians from plane-wave PAW DFT calculations and trains equivariant GNNs on them, satisfying (a) explicit atomistic structures and (b) DFT-based electronic-structure methodology, with (c) a method advance for first-principles simulation.",
+    "key_authors": []
+  }
+]
