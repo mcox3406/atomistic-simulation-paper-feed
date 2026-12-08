@@ -1,0 +1,523 @@
+[
+  {
+    "id": "5a91686576e2",
+    "title": "The structure factor: a bridge between theory and experiments to study crystal nucleation",
+    "authors": [
+      "Timoth\\'ee Devergne",
+      "Vladimir Kostic",
+      "Massimiliano Pontil",
+      "Michele Parrinello"
+    ],
+    "abstract": "arXiv:2612.07867v1 Announce Type: new \nAbstract: Crystal nucleation is a phenomenon of fundamental importance, yet very little atomically detailed experi- mental information is available. However, recent experiments on homogeneous crystal nucleation have been able to measure the time evolution of the structure factor of the system as it goes from the supercooled liquid to the equilibrium crystal structure. In these experiments, the evolution of the structure factor is a measure of the nucleation process. On the other hand, simulations are limited by the timescale at which nucleation occurs, and little comparison has been made with time-resolved experiments. Here, we combine enhanced sampling with an infinitesimal-generator approach based on a linear projection on a basis set to predict the evolution of the structure factor and connect it to microscopic structural changes. We underline that the peaks of the structure factor are good order parameters of the transitions and constitute a bridge between simulations and experiments. The strength of our method is rooted in the fact that it only requires static averages to recover the time evolution of experimental observables.",
+    "url": "https://arxiv.org/abs/2612.07867",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Michele Parrinello",
+    "key_authors": [
+      "Michele Parrinello"
+    ]
+  },
+  {
+    "id": "4fb79df4188c",
+    "title": "High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database",
+    "authors": [
+      "Biswas Rijal",
+      "Josiah Roberts",
+      "Simon Divilov",
+      "Jon-Paul Maria",
+      "William G. Fahrenholz",
+      "Douglas E. Wolfe",
+      "Donald W. Brenner",
+      "Stefano Curtarolo",
+      "Eva Zurek"
+    ],
+    "abstract": "arXiv:2612.06655v1 Announce Type: new \nAbstract: Machine learned interatomic potentials (MLIAPs) enable atomistic simulations at a fraction of the computational cost of DFT, but developing system-specific potentials has typically required curating dedicated training data. Here, we present a high-throughput workflow that trains MTPs directly from energy, force, and stress data obtained from the AFLOW database. Applying this approach to 276 binary inorganic compounds spanning cubic and hexagonal structures, we trained MTPs and used them to predict elastic constants, bulk and shear moduli, and Poisson's ratios, benchmarking against the AFLOW Automatic Elastic Library (AEL). The predicted bulk and shear moduli agree with AEL reference values with root-mean-squared errors below 34~GPa across all crystal classes, and Pearson and Spearman correlation coefficients between 0.75 and 0.95. To assess transferability beyond mechanical properties, the trained MTPs were refined via active learning and used to construct convex hulls for representative binary systems, reproducing AFLOW thermodynamic stability trends with mean absolute errors in formation energy below 75~meV/atom for low energy structures. Our study provides another example of how existing DFT databases can be repurposed to train MLIAPs for mechanical and thermodynamic property prediction at essentially no additional computational cost, with the trained potentials made publicly available as starting points for further active or continual learning.",
+    "url": "https://arxiv.org/abs/2612.06655",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Stefano Curtarolo",
+    "key_authors": [
+      "Stefano Curtarolo"
+    ]
+  },
+  {
+    "id": "a31b3782e38d",
+    "title": "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards",
+    "authors": [
+      "Pengfei Cai",
+      "Utkarsh Utkarsh",
+      "Alan Edelman",
+      "Christopher Vincent Rackauckas",
+      "Rafael Gomez-Bombarelli"
+    ],
+    "abstract": "arXiv:2607.10474v2 Announce Type: replace \nAbstract: Partial differential equations (PDEs) are foundational to modeling in science and engineering, but constructing reliable numerical solvers remains labor-intensive, demanding expert knowledge of discretization schemes, stability conditions, and boundary treatments. Recent work frames PDE solving as a code-generation task for large language models (LLMs), yet existing approaches operate primarily at inference time: relying on prompting, debugging, self-refinement, and test-time scaling rather than adapting the model itself. In parallel, reinforcement learning with verifiable rewards has emerged as a powerful post-training paradigm for code and math reasoning, but its verifiers are typically binary: a compiler runs, or a test passes. Such signals discard the graded structure of scientific correctness, where two solvers may both execute and yet differ in solution accuracy by orders of magnitude. We introduce RLVP: Reinforcement Learning with Verifiable Physics, an RL post-training framework for multi-PDE solver code generation. RLVP addresses this verifiability gap with a hybrid verifier: hard program-validity checks ensure executability, while continuous physics rewards score function-space physical accuracy, with optional PDE-residual consistency. A single policy is post-trained across diverse PDE families spanning hyperbolic, parabolic, elliptic, and incompressible-flow systems. RLVP improves over both pre-trained and supervised-only baselines on the trained PDE families, and shows selective zero-shot transfer to held-out PDEs. Under direct generation, compact RLVP-trained models outperform the evaluated frontier models on the trained PDE families. The trained policy shows evidence of compositionality in numerical motifs: it recombines stencils, time-stepping schemes, and boundary-handling primitives learned from the PDEs used in training into generated solvers for unseen PDE problems.",
+    "url": "https://arxiv.org/abs/2607.10474",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CE"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Rafael Gomez-Bombarelli",
+    "key_authors": [
+      "Rafael Gomez-Bombarelli"
+    ]
+  },
+  {
+    "id": "bc347ca65b32",
+    "title": "Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite",
+    "authors": [
+      "Hossein Vahid",
+      "Ismaeil Abdolhosseini Sarsari",
+      "Abhinav Sharma",
+      "Mikko Karttunen",
+      "Tapio Ala-Nissila",
+      "Arsalan Hashemi"
+    ],
+    "abstract": "arXiv:2612.07846v1 Announce Type: new \nAbstract: Graphite is the standard anode of Li-ion batteries, and its potential against Li metal helps determine the energy that a cell delivers per unit charge. Quantum-mechanical predictions of this potential mostly rest on static energies of pristine, rigidly stacked crystals. Here, we go beyond these three restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected density functional theory data. To make these calculations affordable, we interface MACE with the GPUMD code and accelerate its calculator in the Atomic Simulation Environment. At 300~K, the quantum vibrational correction raises the average voltage between graphite and LiC$_6$ by 36~mV. Anharmonicity changes the harmonic estimate by only 3~mV. The resulting voltage of 116~mV is about 40~mV below measured averages, and the Li-metal reference energy is the largest source of uncertainty in this comparison. Independent of this reference, each additional carbon monovacancy per 1000 carbon sites raises the average voltage by about 16~mV, whereas the same fraction of carbon sites in divacancies or Stone--Wales defects shifts it by less than half. When Li is distributed uniformly among the interlayer galleries, the crossover from AB to AA stacking occurs between $x=6/36$ and $7/36$ in Li$_x$C$_6$ at 300~K and shifts to higher Li content as temperature increases. For a Li atom, the migration barrier is 0.49~eV between AA-stacked sheets and 0.14~eV between AB-stacked sheets, so Li stabilizes the stacking with the higher barrier.",
+    "url": "https://arxiv.org/abs/2612.07846",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.92,
+    "relevance_reason": "MLIP-driven molecular dynamics and free-energy calculations using a MACE potential trained on DFT data for Li in graphite, satisfying (a)-(c) as an applied MLIP simulation.",
+    "key_authors": []
+  },
+  {
+    "id": "562c3de36aaa",
+    "title": "HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+    "authors": [
+      "Zihan Wang"
+    ],
+    "abstract": "arXiv:2612.07616v1 Announce Type: cross \nAbstract: HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy mean absolute errors of 4.57 meV/angstrom and 0.357 meV/atom at 15 times the speed of DPA4-Pro. As of 3 December 2026, Mat-Pro-V1.5 ranks first overall on Matbench Discovery with a combined performance score of 0.938, and Mat-Flash-V1.5 has the shortest DynaMat runtime. HyFF also runs a 100 ns simulation of a 58,560-atom membrane protein system and follows bond rearrangement in an enzyme. Code and model weights are available at https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff.",
+    "url": "https://arxiv.org/abs/2612.07616",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "q-bio.QM"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.92,
+    "relevance_reason": "Development and benchmarking of HyFF machine-learned interatomic potentials with OMol25 and MD benchmarks plus a 58,560-atom MD simulation satisfies (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "624cc0366b7a",
+    "title": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+    "authors": [
+      "Taoyong Cui",
+      "Zihan Wang",
+      "Zhengyang Wang",
+      "Xin Sun",
+      "Tong Wang"
+    ],
+    "abstract": "Nature Machine Intelligence, Published online: 07 December 2026; doi:10.1038/s42256-026-01367-w\nCui et al. introduce ViSNet-PIMA, an AI model that improves biomolecular simulations by learning long-range interactions between atoms, allowing it to predict molecular energies and forces more accurately than existing approaches. When integrated into an advanced simulation framework, it cuts energy and force prediction errors by more than 50% across diverse protein structures, bringing highly accurate quantum-level simulations closer to routine use in biochemical research.",
+    "url": "https://www.nature.com/articles/s42256-026-01367-w",
+    "pdf_url": null,
+    "source": "Nature Machine Intelligence",
+    "categories": [],
+    "published": "2026-12-07",
+    "version": null,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.92,
+    "relevance_reason": "Develops ViSNet-PIMA, a machine-learned interatomic potential for biomolecular energy/force prediction and simulation, clearly satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "203bbbee108a",
+    "title": "Encoding molecular shape and symmetry in rigid-body coarse-grained machine-learned potentials",
+    "authors": [
+      "Arthur Y. Lin",
+      "Tejas Dahiya",
+      "Jigyasa Nigam",
+      "Rose K. Cersonsky"
+    ],
+    "abstract": "arXiv:2609.01911v2 Announce Type: replace \nAbstract: Machine-learned interatomic potentials have enabled highly accurate atomistic simulations, but extending these capabilities to coarse-grained systems remains challenging due to the loss of geometric and orientational information during coarse-graining. In this work, we present a generalized framework for incorporating molecular geometry and directionality into coarse-grained machine-learned potentials through two complementary approaches: anisotropic density-based descriptors (AniSOAP) and symmetry-adapted equivariant message-passing neural networks (MACE-CG). Using Gay-Berne particles and coarse-grained representations of benzene, formamide, and water, we demonstrate that explicitly retaining molecular anisotropy substantially improves the prediction of energies, forces, and torques relative to isotropic representations. AniSOAP provides an effective linear baseline when molecular shape is well approximated by ellipsoidal symmetry, while symmetry-adapted MACE-CG enables the incorporation of arbitrary molecular point-group symmetries. For water, whose orientational degrees of freedom are poorly represented by ellipsoidal descriptors alone, symmetry-adapted rigid-body features improve energy, force, and torque prediction by resolving orientational degeneracies inherent to isotropic and moment-of-inertia-based representations. These results show that information loss in coarse-grained modeling is governed not only by mapping resolution but also by the symmetry and geometric information retained in the representation, providing a systematic route toward more expressive and transferable coarse-grained machine-learned potentials.",
+    "url": "https://arxiv.org/abs/2609.01911",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Development of coarse-grained machine-learned interatomic potentials (AniSOAP, MACE-CG) with anisotropic rigid-body descriptors, benchmarked on energies, forces and torques for water, benzene, formamide and Gay-Berne particles, directly satisfying (a)-(c) for MLIP development.",
+    "key_authors": []
+  },
+  {
+    "id": "dcf5231c986e",
+    "title": "Spin Dynamics from Atomistic Quantum Simulations",
+    "authors": [
+      "Enrico Drigo",
+      "Marquis M. McMillan",
+      "Benjamin Pingault",
+      "Yinan Dong",
+      "F. Joseph Heremans",
+      "David D. Awschalom",
+      "Giulia Galli"
+    ],
+    "abstract": "arXiv:2605.04294v2 Announce Type: replace \nAbstract: Optically active solid-state spin defects are promising candidates for quantum applications, however a unified theoretical framework to predict their spin dynamics at high temperatures is not yet available. Here, using Kubo linear--response theory, we derive expressions of spin-lattice and decoherence times \\(T_1\\) and \\(T_2\\) in terms of correlation functions of spin--lattice couplings. We then evaluate \\(T_1\\) and \\(T_2\\) from molecular dynamics and spin--lattice interaction time--series generated by state--of--the--art machine learning models trained on {\\it ab--initio} data. Finally we measure \\(T_1\\) times for the NV center in diamond and compare experimental and theoretical results, showing excellent agreement.",
+    "url": "https://arxiv.org/abs/2605.04294",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Computes spin-lattice relaxation from molecular dynamics and ab-initio-trained machine-learning models; satisfies (a)-(c) through explicit atomistic MD and ML potential/application.",
+    "key_authors": []
+  },
+  {
+    "id": "de1b033da79b",
+    "title": "Predicting molecular crystal stability to experimental accuracy",
+    "authors": [
+      "Benjamin X. Shi",
+      "Kristina M. Herman",
+      "Flaviano Della Pia",
+      "Venkat Kapil",
+      "Andrea Zen",
+      "Peter R. Nagy",
+      "Sotiris Xantheas",
+      "Angelos Michaelides"
+    ],
+    "abstract": "arXiv:2603.02180v2 Announce Type: replace-cross \nAbstract: The crystal structure adopted by a molecule determines its performance across applications from pharmaceuticals to organic electronics. Predicting this structure remains a formidable challenge, requiring sub-kilojoule-per-mole accuracy that necessitates gold standard wavefunction methods from quantum chemistry. However, their high cost --- orders of magnitude higher than density functional theory --- has limited these methods to crystals of small model molecules, far from the large ($>$20-heavy-atom) molecules typical of pharmaceuticals. Here, we introduce LNO-MBE-CCSD(T), making high-accuracy wavefunction theory routinely applicable to technologically relevant molecular crystals. This is enabled by new developments to local correlation and many-body expansion techniques that reduce the equivalent CPU cost to a level comparable with periodic hybrid density functional theory using plane-waves. These advances allow us to predict crystal stability within experimental uncertainty across diverse molecular crystals, including the X23 organic crystals and ICE13 ice polymorphs as well as seven polymorphs of ROY, five of axitinib, and two of rotigotine. Axitinib and rotigotine are both marketed pharmaceuticals exemplifying extensive conjugation and conformational flexibility, respectively, whose late-emerging polymorphs caused costly disruptions that reliable computational screening could help prevent. This diverse set of high-quality reference data also enabled us to optimize a new density functional (B86bPBE50-revXDM) that overcomes quantitative and qualitative failures of established workhorse functionals. More broadly, our work provides a practical, open-source route to high-accuracy electronic-structure modeling of previously inaccessible large, flexible molecules for organic crystal structure prediction.",
+    "url": "https://arxiv.org/abs/2603.02180",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Local-correlation many-body-expansion CCSD(T) method development (LNO-MBE-CCSD(T)) applied to molecular crystal stability and polymorph prediction at experimental accuracy, satisfying (a)-(c) as post-HF development plus DFT/wavefunction-driven crystal structure prediction.",
+    "key_authors": []
+  },
+  {
+    "id": "0349272b2fd5",
+    "title": "High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics",
+    "authors": [
+      "Qi-Dong Hao",
+      "Hao Wang",
+      "Hong-Xing Song",
+      "Xiang-Rong Chen",
+      "Hua Y. Geng"
+    ],
+    "abstract": "arXiv:2612.07473v1 Announce Type: cross \nAbstract: Beryllium (Be) are essential materials in advanced technologies due to their low density, high specific stiffness, and excellent thermal properties. As a common impurity and alloying element in Be, iron (Fe) not only forms a variety of intermetallics with Be but also significantly influences the physical properties of Be-based materials. In this work, crystal structure prediction combined with first-principles calculations was employed to systematically investigate the structural stability, thermodynamic properties, and mechanical behavior of Be-Fe intermetallics over the pressure range of 0-300 GPa. The results reveal a rich pressure-dependent phase diagram. Thermodynamic calculations show that Fe incorporation preserves the favorable thermal characteristics of Be while suppressing thermal expansion and improving high-temperature stability. In addition, Fe incorporation significantly enhances the mechanical rigidity and incompressibility of Be-based intermetallics, with Fe-rich phases exhibiting superior resistance to volume compression under extreme pressure conditions. These findings provide important theoretical guidance for the design of Be-based materials, deepen the understanding of the structure-property relationships of Be-Fe intermetallics, and highlight their potential applications under extreme conditions.",
+    "url": "https://arxiv.org/abs/2612.07473",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.other",
+      "physics.app-ph",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Crystal structure prediction combined with first-principles DFT calculations to map the pressure-dependent Be-Fe phase diagram, thermodynamics and mechanics, satisfying (a)-(c) as DFT-driven CSP and property study.",
+    "key_authors": []
+  },
+  {
+    "id": "4212475f4aa3",
+    "title": "Discontinuous vs system-spanning models: assessing load-transfer in PEEK/PEKK nanocomposite simulations",
+    "authors": [
+      "Kyle I Williamson",
+      "William A Pisani",
+      "Travis L Thornell",
+      "Manoj K Shukla"
+    ],
+    "abstract": "Periodic boundary conditions are heavily utilized in molecular dynamics (MD) simulations to model polymer nanocomposites, yet the physical consequences of the chosen filler topology remain poorly quantified. In this study, all-atom MD simulations are used to evaluate the mechanical response and load-transfer efficiency of discontinuous and system-spanning (bonded periodically) carbon nanotube and graphene reinforcements in polyether ether ketone (PEEK) and polyether ketone ketone (PEKK) matrices. While the discontinuous models exhibit negligible stiffness enhancement, the system-spanning models show artificial, order-of-magnitude stiffness increases. To elucidate this discrepancy, a load partitioning analysis was conducted utilizing a per-atom Voronoi volume partition. The statistical variance of the load partitioning factor (LPF), represented by the coefficient of variation (CV), reveals that discontinuous fillers are mechanically decoupled from the matrix (CV > 1). During deformation, these sub-critical inclusions experience interfacial slip, unconstrained rotation, and transverse Poisson compression rather than sustained axial tension. The exceptionally low, non-covalent interaction energies between the polymer and carbon lattices (−0.45 to −0.55 kcal mol−1 atom−1) corroborate a weak interfacial shear strength, theoretically requiring a critical stress-transfer length substantially larger than the 1–5 nm fillers simulated here. Conversely, the system-spanning fillers act as unphysical continuous networks that directly carry macroscopic load (LPF ≈90%, CV ≈0.03 in system-spanning directions), bypassing the polymer matrix entirely. These results demonstrate that while discontinuous models accurately reflect the shear-lag limits of nanoscale load transfer, system-spanning models introduce severe topological artifacts, highlighting the need for caution when modeling high-aspect-ratio nanocomposites. Ultimately, these scale limitations highlight the necessity of hierarchical multiscale frameworks that utilize local interfacial parameters derived from all-atom MD to inform higher-scale coarse-grained or continuum micromechanical models.",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-651X/aec61b",
+    "pdf_url": null,
+    "source": "Modelling Simul. Mater. Sci. Eng.",
+    "categories": [],
+    "published": "2026-12-07T00:00:00Z",
+    "version": null,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "The work uses all-atom molecular dynamics simulations of PEEK/PEKK nanocomposites with load-transfer analysis, satisfying (a) explicit atoms, (b) MD, and (c) application to a materials system.",
+    "key_authors": []
+  },
+  {
+    "id": "16c0332f1261",
+    "title": "SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design",
+    "authors": [
+      "Yang Zhang",
+      "Jiale Han"
+    ],
+    "abstract": "arXiv:2612.07165v1 Announce Type: new \nAbstract: Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become available. Here we present SiliCatrix, a closed-loop computational framework integrating conditional crystal generation, machine-learning force-field relaxation, density functional theory (DFT) feedback, and a scientific agent to connect phase discovery in calcium silicates and calcium aluminosilicates with targeted doping design. During iteration, first-principles feedback updates the generative distribution and refines the force field; after exploration, formation energies are collected to construct a unified final reference convex hull. Ten rounds of exploration in Ca-Si-O enrich low-energy candidates at later stages, improve the DFT screening hit rate, and extend sampling into oxygen-deficient compositions and local environments sparsely represented in the reference data. Extension to quaternary Ca-Al-Si-O identifies five generated structures on the joint first-principles convex hull, while cumulative fine-tuning reduces the energy and force root-mean-square errors on a fixed evaluation set by 39.5% and 24.6%, respectively. The agent further orchestrates reusable atomistic computational skills to screen eight dopant species across five cement clinker hosts, revealing host-dependent exchange energies, site preferences, and local structural accommodation.",
+    "url": "https://arxiv.org/abs/2612.07165",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Closed-loop crystal structure prediction combining conditional generative models, ML force-field relaxation, and DFT feedback on explicit atomic structures, satisfying (a), (b) and (c) as MLIP/DFT-driven CSP (agent is only an orchestrator on top).",
+    "key_authors": []
+  },
+  {
+    "id": "54f0012f4693",
+    "title": "Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $\\Gamma$ and $F$ and the origin of the Raman anomalies",
+    "authors": [
+      "Zahra Raeisdanaei",
+      "Mohammad Hossein Amirkhani",
+      "Amirhossein Ahmadkhan Kordbacheh"
+    ],
+    "abstract": "arXiv:2612.07942v1 Announce Type: new \nAbstract: We determine the bulk topological phase diagram of rhombohedral TlBi(S$_{1-x}$Se$_x$)$_2$ as a function of Se content $x$ and hydrostatic pressure from relativistic density-functional theory with all lattice degrees of freedom relaxed, and we place it on the experimental pressure axis. In PBE the strong-topological-insulator (STI) phase occupies a window of about 4 GPa bounded by the loss of the $\\Gamma$ inversion and by the simultaneous inversion of the three $F$ points; leave-one-out tests fix both boundaries to within 0.04-0.7 GPa. PBE nevertheless classifies every composition as an STI at its equilibrium and at its measured lattice, in conflict with photoemission (ARPES), which finds a transition near $x=0.5$. We resolve this conflict with a single gap correction $\\Delta$ that opens the inverted gap at $\\Gamma$ and the normal gap at $F$ by the same amount and that is evaluated at the measured lattices. Anchoring $\\Delta$ to the ARPES critical composition alone gives $\\Delta=0.38\\pm0.02$ eV. Without further adjustment, the calibrated phase diagram reproduces the bulk gaps of TlBiS$_2$ (0.19 eV) and TlBiSe$_2$ (0.19 eV at $\\Gamma$, with the band edges at $\\Gamma$), and it predicts the $\\Gamma$ inversion of TlBiS$_2$ at $1.8_{-0.2}^{+0.3}$ GPa and the $F$ inversion of TlBiSe$_2$ at $2.5_{-0.3}^{+0.3}$ GPa, coinciding with the two Raman anomalies at 1.8 and 2.5 GPa. TlBiS$_2$ therefore turns from trivial into an STI under pressure and reaches the $\\Gamma+3F$ phase only above its structural transition, whereas the 0.5 GPa Raman feature lies below every band inversion. The $\\Gamma+3F$ phase has $Z_4=0$ and an even mirror Chern number, and it is the cation-ordered descendant of the SnTe-class topological crystalline insulator, with in-gap surface states on the mirror line.",
+    "url": "https://arxiv.org/abs/2612.07942",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.mes-hall"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Relativistic DFT with full lattice relaxation for the TlBi(S,Se)2 phase diagram satisfies (a)-(c) via DFT structure optimization and electronic-structure application.",
+    "key_authors": []
+  },
+  {
+    "id": "4bd6d46ac668",
+    "title": "A Machine-Learned Symbolic Committor for a Chemical Reaction: Isomerization in Retinal and p-Coumaric Acid",
+    "authors": [
+      "Kai T\\\"opfer",
+      "Gianmarco Lazzeri",
+      "Vittoria Ossanna",
+      "Christopher J. I. Bl\\\"a\\ss",
+      "Florian Renner",
+      "Gianluca Lattanzi",
+      "Roberto Covino",
+      "Bettina G. Keller"
+    ],
+    "abstract": "arXiv:2604.24245v2 Announce Type: replace \nAbstract: The thermal cis-trans isomerization of C=C double bonds in chromophores is a prototypical high-barrier reaction whose mechanism hinges on subtle out-of-plane bending motions. Combining machine-learning-guided path sampling (AIMMD) with symbolic regression, we learn an interpretable committor for two chemically distinct chromophores, N-retinylidene-lysine and p-coumaric acid anion, in vacuum from unbiased molecular dynamics trajectories generated by two-way shooting. Parametrizing the committor with a neural network and sampling it uniformly across the full range allows the model to resolve the reaction coordinate across the full transition region, not only at the isocommittor surface $p_B(\\mathbf{x})=0.5$. A feature-attribution analysis identifies four proper dihedrals around the reactive bond as the informative coordinates, while the improper dihedrals at the sp$^2$-hybridized carbon atoms prove unsuitable because reactant, transition, and product states share the same values. Symbolic regression then distills the committor into compact analytical expressions - to our knowledge the first committor both learned and distilled into closed form for a chemical reaction - and shows that a coupling of all four dihedrals is required to reproduce the S-shaped, stepwise pathway seen in the transition-path ensemble. This S-shape is absent from the minimum free-energy path: it arises from the dynamics of the short transition events combined with the mass asymmetry between heavy-atom and hydrogen-bearing dihedrals, and the larger asymmetry of \\textsl{p}-coumaric acid yields the more pronounced S-shape this picture predicts. An interpretable, machine-learned committor, though a function of configuration alone, thus exposes dynamical features of the mechanism to which the free-energy surface is blind.",
+    "url": "https://arxiv.org/abs/2604.24245",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Machine-learning-guided path sampling (AIMMD) with neural-network and symbolic-regression committors learned from unbiased MD trajectories of retinal and p-coumaric acid isomerization, satisfying (a)-(c) via MD-based reaction-coordinate/enhanced-sampling methodology.",
+    "key_authors": []
+  },
+  {
+    "id": "7ce52e2fcf3e",
+    "title": "Helium Trapping in Mg-Silicates at Multi-Megabar Pressures",
+    "authors": [
+      "Kang Yang",
+      "Tianheng Huang",
+      "Wenwen Cui",
+      "Jian Hao",
+      "Jingming Shi",
+      "Jian Sun",
+      "Yinwei Li"
+    ],
+    "abstract": "arXiv:2612.07763v1 Announce Type: new \nAbstract: Mg-silicates are among the most abundant minerals in planetary interiors and may represent potential hosts for helium incorporation. However, how helium interacts with dense silicate frameworks and the mechanisms enabling its incorporation remain largely unknown. Here, combining machine learning-accelerated crystal structure searches with first-principles calculations, we investigate helium-silicate system to explore material physics underlying this problem and finally identify two remarkable stable helium silicates, Mg$_2$SiO$_4$He and Mg$_2$SiO$_4$He$_2$, at 250-930 GPa and 0 K. Quasi-harmonic free-energy calculations further show that the stability window can be substantially lowered toward pressures near 135 GPa under thermal conditions. These phases stabilize via pressure-induced reorganization of post-perovskite-derived Mg-Si-O frameworks, generating interstitial cavities that trap helium without direct chemical bonding. Quantitative analysis suggests that favorable volume reduction plays a dominant role in their stabilization as pressure increases. These results establish a new class of He-bearing dense silicates, provide a microscopic perspective on how inert helium may be accommodated in chemically realistic silicate frameworks under extreme conditions. The overlap between the predicted stability fields and extreme pressure-temperature conditions relevant to planetary interiors suggests that Mg-silicate frameworks may represent previously unrecognized hosts for helium.",
+    "url": "https://arxiv.org/abs/2612.07763",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "ML-accelerated crystal structure searching combined with first-principles and quasi-harmonic free-energy calculations on explicit Mg-silicate-He structures, satisfying (a), (b) and (c) as DFT-driven CSP.",
+    "key_authors": []
+  },
+  {
+    "id": "5d50c610d3e3",
+    "title": "Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites",
+    "authors": [
+      "Ke Ji",
+      "Yu Xie",
+      "Xiaofan Shen",
+      "Junting Zhang",
+      "Milorad V. Milo\\v{s}evi\\'c"
+    ],
+    "abstract": "arXiv:2612.07963v1 Announce Type: new \nAbstract: Altermagnetism combines compensated magnetization with momentum-dependent spin splitting. We here establish a symmetry rule for monolayer perovskites - octahedral rotation supports g-wave altermagnetism, while coupling rotation to a tilt can produce d-wave order. \\textit{Ab initio} calculations validate this rule in candidate oxide and fluoride compounds and predict strain-driven phase transitions. We show that biaxial strain switches Ca$_2$MnO$_4$ between g- and d-wave states, while larger tensile strain favors stripe antiferromagnetic and ferromagnetic order. For the multilayer stacking and magnetic configurations studied, we derive the conditions under which altermagnetic splitting persists. Together, these results establish lattice-distortion symmetry as a design principle for controlling altermagnetic spin splitting in two-dimensional materials.",
+    "url": "https://arxiv.org/abs/2612.07963",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Ab initio DFT calculations for 2D perovskite altermagnetic symmetry and strain-driven phase transitions satisfy (a)-(c) as DFT-based atomistic materials calculations.",
+    "key_authors": []
+  },
+  {
+    "id": "8b4cbcffd7a8",
+    "title": "Estrogen receptor evolution reveals structural determinants of functional preservation and disease variants",
+    "authors": [
+      "McDougal, D. P.",
+      "Pederick, J. L.",
+      "Shearwin-Whyatt, L. M.",
+      "Roennfeldt, A. E.",
+      "Woolman, J. C.",
+      "Pan, J.",
+      "Peet, D. J.",
+      "Grutzner, F.",
+      "Bruning, J. B."
+    ],
+    "abstract": "Estrogen receptors (ERs) are ligand-dependent transcription factors whose ligand binding domains (LBDs) have maintained a conserved set of regulatory functions across hundreds of millions of years of vertebrate evolution. The molecular constraints that preserve functions and the architecture of residue networks that facilitate allostery are poorly understood. Defining these mechanisms is critical for understanding how these transcription factors evolved and how disease-causing mutations derive their phenotypic effects, such as constitutive activation in breast cancer. Here, we determine the X-ray crystal structures of divergent ER homologs, including the first reported structure of an ERgamma; LBD, complemented with cell-based transactivation studies and in vitro coactivator binding assays, revealing intrinsic structural mechanisms of evolutionary tolerance to sequence change. Combined with all-atom molecular dynamics simulations and Markov state modelling, these analyses decipher conserved residue interaction networks that underpin allosteric regulation. Integration of structural and functional data with sequence analyses defines a hierarchy of evolutionary constraints that preserve regulatory function across vertebrate divergence. Finally, mapping human genetic variation onto this framework reveals molecular mechanisms and evolutionary basis by which mutations drive disease.",
+    "url": "https://www.biorxiv.org/content/10.1101/2024.12.18.629305v2",
+    "pdf_url": null,
+    "source": "bioRxiv",
+    "categories": [
+      "biochemistry"
+    ],
+    "published": "2026-12-07",
+    "version": null,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Uses all-atom molecular dynamics simulations combined with Markov state modelling on explicit ER homolog structures to dissect allosteric residue networks, satisfying (a), (b), and (c) as an MD application study.",
+    "key_authors": []
+  },
+  {
+    "id": "102e81366537",
+    "title": "Ultrafast optical suppression of midgap states in deep-learning chalcogenide glasses",
+    "authors": [
+      "Li Chen (陈立)",
+      "Jianrong Qiu (邱建荣)"
+    ],
+    "abstract": "Author(s): Li Chen (陈立) and Jianrong Qiu (邱建荣)\nTime-dependent density functional theory is employed to observe ultrafast midgap electronic annihilation driven by interband optical excitation from 1.55 eV pump photons in the chalcogenide glass ${\\mathrm{Ge}}_{2}{\\mathrm{Sb}}_{2}{\\mathrm{Se}}_{4}\\mathrm{Te}$. We propose an automated framework empl…\n[Phys. Rev. B 114, 334101] Published Tue Dec 01, 2026",
+    "url": "http://link.aps.org/doi/10.1103/mtpb-zns2",
+    "pdf_url": null,
+    "source": "Phys. Rev. B",
+    "categories": [],
+    "published": "2026-12-01T10:00:00+00:00",
+    "version": null,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Time-dependent DFT on an explicit chalcogenide glass structure satisfies (a) and (b), and its application to ultrafast midgap-state dynamics satisfies (c).",
+    "key_authors": []
+  },
+  {
+    "id": "31437e3cba9d",
+    "title": "EPW-VASP interface for first-principles calculations of electron-phonon interactions",
+    "authors": [
+      "Danylo Radevych",
+      "Aidan Thorn",
+      "Manuel Engel",
+      "Aleksey N. Kolmogorov",
+      "Sabyasachi Tiwari",
+      "Georg Kresse",
+      "Feliciano Giustino",
+      "Elena R. Margine"
+    ],
+    "abstract": "npj Computational Materials, Published online: 07 December 2026; doi:10.1038/s41524-026-02305-5\nEPW-VASP interface for first-principles calculations of electron-phonon interactions",
+    "url": "https://www.nature.com/articles/s41524-026-02305-5",
+    "pdf_url": null,
+    "source": "npj Computational Materials",
+    "categories": [],
+    "published": "2026-12-07",
+    "version": null,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "DFT-based EPW-VASP electron-phonon method development uses explicit crystal atoms, so (a) is satisfied, (b) is satisfied via DFT method development, and (c) is satisfied by advancing first-principles simulation capability.",
+    "key_authors": []
+  },
+  {
+    "id": "f4117f5d00bf",
+    "title": "Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks",
+    "authors": [
+      "Sumea Klokic",
+      "Peter E. Hartmann",
+      "Eleonora Afanasenko",
+      "Benedetta Marmiroli",
+      "Philipp Materna",
+      "Benedikt E. H\\\"orfarter",
+      "Thomas Hofer",
+      "Alexandr Petrov",
+      "Johannes Hoja",
+      "Heinz Amenitsch"
+    ],
+    "abstract": "arXiv:2612.07433v1 Announce Type: new \nAbstract: Flexible metal-organic frameworks (MOFs) exhibit adsorption-induced structural transformations central to applications in separation, sensing, and energy storage. While phase behaviour in MOFs loaded with small gases is relatively well understood, it remains unpredictable for large, stimuli-responsive guest molecules, where strong host-guest and guest-guest interactions dominate. Here we combine in situ X-ray scattering and diffraction with density functional theory and molecular dynamics simulations to resolve phase selection in such systems. Using azobenzene-infiltrated Zn2(BDC)2(DABCO) as a model, we uncover a two-step pathway: adsorption drives an open-pore to large-pore transition, followed by a thermally activated, vacuum-assisted contraction to a narrow-pore phase. This transition is governed by cooperative reorganization of confined azobenzene, establishing collective molecular ordering as the key determinant of phase selection. These findings enable prediction and control of stimulus-dependent phases in flexible MOFs.",
+    "url": "https://arxiv.org/abs/2612.07433",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-08",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "Combines in situ diffraction with DFT and molecular dynamics simulations of guest ordering in a flexible MOF, satisfying (a), (b) and (c) as an MD/DFT application to a materials system.",
+    "key_authors": []
+  }
+]
