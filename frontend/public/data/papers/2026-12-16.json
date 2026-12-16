@@ -59,6 +59,148 @@
     ]
   },
   {
+    "id": "2b5bcd366d81",
+    "title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+    "authors": [
+      "Julian Schmid",
+      "Aaditya Rau",
+      "Teddy Koker",
+      "Spencer Wyant",
+      "Ra\\'ul Radovitzky",
+      "Tess Smidt",
+      "Ryley McConkey"
+    ],
+    "abstract": "arXiv:2612.23354v1 Announce Type: cross \nAbstract: Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existing GNN approaches do not exploit the symmetry of the constituent crystals, which must therefore be learned from the data at the expense of data efficiency. Further, there is no guarantee of invariance under the appropriate symmetry group. In this work, we propose and compare strategies for incorporating relevant symmetries into GNN surrogates of polycrystals through several inductive and observation biases. Using the variational principles of elasticity and heat conduction, we decompose the polycrystal response into contributions of the individual grains and grain boundaries, and use these as the predictive targets. We demonstrate our approach on cubic and hexagonal polycrystalline silicon carbide, a standard high-temperature ceramic. Models with symmetry as an inductive bias outperform those that learn it from data augmentation, particularly in the low-data regime. Though they are trained only on the local contributions, the surrogates recover the effective stiffness and conductivity tensors to within 1.5% of direct simulation on average. Our framework makes it feasible to explore various tasks that would be prohibitively expensive with direct simulation.",
+    "url": "https://arxiv.org/abs/2612.23354",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.comp-ph",
+      "cond-mat.mtrl-sci",
+      "cs.LG"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Tess Smidt",
+    "key_authors": [
+      "Tess Smidt"
+    ]
+  },
+  {
+    "id": "9adfc855a354",
+    "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+    "authors": [
+      "Shenyang Huang",
+      "Aissatou Diallo",
+      "Gael Gendron",
+      "Alessandro Palmas",
+      "Pierre-Luc St-Charles",
+      "Yoshua Bengio",
+      "Joumana Ghosn"
+    ],
+    "abstract": "arXiv:2612.23293v1 Announce Type: new \nAbstract: LLMs are pre-trained on third-party data collected from sources that are difficult and costly to filter. This creates opportunities for malicious actors to influence model behavior. Prior work has shown that web-scale training datasets can be poisoned and that poisoning-induced behaviors often survive subsequent alignment training stages. Existing defenses include detecting and filtering suspicious data prior to training, or repairing compromised models through a dedicated training stage. Here, we investigate whether resilience to poisoning can instead be built directly into the pre-training process.\n  We introduce SCoRe (Source-Conditioned Recovery), which tags pre-training documents with a source quality label, and adds a small set of benign question-answering examples where a dedicated recovery token precedes the correct answer. During pre-training, the source labels provide a signal that distinguishes high quality corpora (unlikely to be contaminated) from lower quality ones. The recovery examples demonstrate correct continuations and teach the model the desired behavior. At inference, conditioning on the high quality source label and then supplying the recovery token when producing a response steers the model to mitigate the poison effect even when a poison trigger is present. SCoRe is a poison-agnostic method, requiring no knowledge of the specific poisoning mechanism; it only requires a small identified subset of trusted data. We evaluate SCoRe against two types of trigger-based poison attacks, denial-of-service (DoS) and language switching, on OLMo-2 models of 190M, 1B and 7B parameters, trained from scratch. Across all model sizes, SCoRe demonstrates poison mitigation effect for both types of poison by increasing the answer F1 when compared to no defense.",
+    "url": "https://arxiv.org/abs/2612.23293",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Yoshua Bengio",
+    "key_authors": [
+      "Yoshua Bengio"
+    ]
+  },
+  {
+    "id": "9b5e36c7f9f5",
+    "title": "Cumulative agentic skill creation through autonomous development and evolution",
+    "authors": [
+      "Xu Huang",
+      "Junwu Chen",
+      "Yuxing Fei",
+      "Zhuohan Li",
+      "Philippe Schwaller",
+      "Gerbrand Ceder"
+    ],
+    "abstract": "Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01350-5\nHuang et al. present CASCADE, a self-evolving multi-agent system for scientific research that builds and consolidates skills through continuous learning and self-reflection. The system outperforms Claude Code, Codex and OpenClaw on a materials science and chemistry benchmark.",
+    "url": "https://www.nature.com/articles/s42256-026-01350-5",
+    "pdf_url": null,
+    "source": "Nature Machine Intelligence",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": null,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Gerbrand Ceder",
+    "key_authors": [
+      "Gerbrand Ceder"
+    ]
+  },
+  {
+    "id": "04a4008048bf",
+    "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+    "authors": [
+      "Taiping Hu",
+      "Runze Liu",
+      "Li Fu",
+      "Chang Han",
+      "Siyuan Liu",
+      "Tianze Zheng",
+      "Sheng Gong",
+      "Bin Jin",
+      "Xinyan Wang",
+      "Wen Yan",
+      "Kuang Yu",
+      "Shenzhen Xu"
+    ],
+    "abstract": "arXiv:2612.23832v1 Announce Type: new \nAbstract: Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core-valence Atom-Condensed Kohn-Sham DFT Approximated to Second Order (ACKS2) nonlocal self-consistent electrostatic module. The framework is trained end-to-end against smeared reciprocal-space charge densities together with total energies and atomic forces, without requiring partition-derived atomic charge labels. We further construct a dataset containing more than 124 thousand interfacial configurations for metallic Li, lithiated graphite, and lithiated silicon anodes, paired with electrolyte formulations covering 3 common lithium salts, 20 primary electrolyte solvents, and 20 additives. Extensive evaluations demonstrate that FACTO-ACKS2 not only achieves high accuracy within explored formulation spaces, but also generalizes robustly across long-timescale reactive trajectories, large-size interfacial systems, and even solvent and additive molecules unseen in our training set. Overall, by integrating reciprocal-space charge density, energy, and force supervision, FACTO-ACKS2 enables predictive, first-principles-accurate simulations of complex electrochemical interfaces while maintaining explicit electronic fidelity.",
+    "url": "https://arxiv.org/abs/2612.23832",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.94,
+    "relevance_reason": "Development and end-to-end training of a charge-equilibration-enabled equivariant MLIP (FACTO-ACKS2) against DFT energies, forces, and charge densities for electrode-electrolyte interfaces — satisfies (a), (b), and (c) directly.",
+    "key_authors": []
+  },
+  {
+    "id": "bcc4ef35ec42",
+    "title": "Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements",
+    "authors": [
+      "Shiladitya Karmakar",
+      "Miroslav Ilia\\v{s}",
+      "Dipayan Sen"
+    ],
+    "abstract": "arXiv:2612.24245v1 Announce Type: new \nAbstract: Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce. This motivates the development of targeted, narrowly scoped MLIPs trained from scratch on small, carefully curated datasets. As a first step, we construct and validate an MLIP workflow from scratch for Hg, the lighter group-12 homologue of copernicium, using a single Hg adatom on graphene as the test system. Reference data are computed with Quantum ESPRESSO at the PBE+D4 level, which reproduce the site ordering of all-electron results. Seven representative architectures, namely GAP, DeePMD-kit, ALIGNN-FF, NequIP, Allegro, MACE and SevenNet, are trained from scratch on a narrow 81-frame dataset and evaluated with comparable protocols. All potentials reproduce the adsorption geometries to within 0.05 {\\AA}, whereas adsorption energies deviate by up to 55 meV. The spread is traced to sparse sampling of the dissociation limit rather than to the architectures. For weakly bound heavy-element adsorbates, coverage of the desorption coordinate in the reference data therefore matters more than the choice of model. The openly available workflow provides a validated starting point for developing targeted MLIPs for SHEs.",
+    "url": "https://arxiv.org/abs/2612.24245",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.92,
+    "relevance_reason": "Develops and benchmarks seven MLIP architectures (GAP, DeePMD, NequIP, MACE, Allegro, etc.) trained on DFT reference data for Hg on graphene, directly satisfying (a) explicit atomic configurations, (b) MLIP development/training/benchmarking, and (c) method advancement.",
+    "key_authors": []
+  },
+  {
     "id": "f6cb91fb8ec0",
     "title": "Differences in thermodynamic and kinetic properties of single GC base pair among A-RNA, DNA–RNA hybrids, and B-DNA",
     "authors": [],
@@ -73,6 +215,96 @@
     "category": "Atomistic Applications",
     "relevance_score": 0.9,
     "relevance_reason": "All-atom MD simulations with free-energy/kinetic analysis of GC base-pair opening in RNA/DNA/hybrid duplexes; (a), (b), and (c) are all clearly satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "43d3a7787214",
+    "title": "Symmetry-Breaking Polar Phonons for Low-Electric-Field Control of Magnetic Domains in Monolayer NiI$_2$",
+    "authors": [
+      "Maoqiang Dong",
+      "Haiyan Zhu",
+      "Hongyu Yu",
+      "Zhi-Xin Guo",
+      "Hongjun Xiang",
+      "Xingao Gong"
+    ],
+    "abstract": "arXiv:2612.24185v1 Announce Type: new \nAbstract: Picosecond control of magnetic domains with low electric fields is a central goal of spintronics, but an electric field, being even under time reversal, cannot couple linearly to a time-reversal-odd magnetic order parameter. In multiferroics, it acts through spin-induced polarization, and proposed switching protocols require fields of order $10$~MV/cm. Here we propose using a symmetry-breaking polar phonon, an infrared-active mode whose anisotropic squared displacement transforms like the domain order parameter. Under resonant, linearly polarized driving, the displacement reverses every half cycle, but its square does not. Through the bond-direction dependence of exchange, this cycle-averaged square breaks the symmetry relating the domains without requiring spin-induced polarization. To test this mechanism, we develop an equivariant machine-learning potential that jointly predicts spin-lattice energies and spin-dependent Born effective charges. In monolayer $\\mathrm{NiI_2}$, simulations predict that driving the $4.19$-THz phonon lowers the $40$-ps selection threshold from $6$--$8$~MV/cm for static fields to $0.3$--$0.4$~MV/cm. At exact resonance, the mean-square displacement is enhanced by $(\\omega_0/\\gamma)^2/2$ relative to a static field of equal strength, with $\\omega_0$ the phonon frequency and $\\gamma$ the damping rate. As the bias follows the vibration axis, a field along a stripe axis selects the domain whose stripes lie parallel to it. Spatially patterned fields write domain walls at selected sites. These walls carry bound charge and topological spin textures and could serve as channels for electronic transport. We derive a symmetry criterion for suitable modes, which in-plane polar doublets meet in crystals with a threefold or higher principal rotation axis. The mechanism should extend beyond multiferroics to orientational domains in many magnetic insulators.",
+    "url": "https://arxiv.org/abs/2612.24185",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Development of an equivariant spin-lattice ML potential with spin-dependent Born effective charges and its use in MD simulations of phonon-driven magnetic domain selection in monolayer NiI2 — satisfies (a), (b), and (c).",
+    "key_authors": []
+  },
+  {
+    "id": "50ebefeed82d",
+    "title": "Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models",
+    "authors": [
+      "Xin Chen"
+    ],
+    "abstract": "arXiv:2612.24987v1 Announce Type: cross \nAbstract: Conventional atomistic simulations repeatedly \"open the box\": each femtosecond projects matter onto real-space coordinates, rebuilds graphs, and recomputes ground-state electrons or static descriptors. Here we evolve matter continuously in symmetry- and conservation-preserving latent manifolds, decoding coordinates, densities, bands, or vortices only on demand. At the electronic core, variational self-consistent electro-atomic descriptors minimize a strictly convex $O(3)$-equivariant multipole energy at inference--enforcing Hellmann-Feynman forces, Sternheimer adjoints, and phonon-softening Hessians--while a supply-demand loss prevents polar rank collapse. On deformed megabar hydrides, test-time relaxation cuts deformation-density error nearly fourfold (to $0.55\\%$) and lowers fixed-density near-Fermi band error from 52 to 8 meV. Across four regimes, device-resident adiabatic dynamics on $C^2$-blended charts removes switching jumps and accelerates crystal MD by 53--60$\\times$; electronic-bath coupling conserves non-adiabatic energy to 0.02 meV/atom and matches the ultrafast electron-diffraction plateau in laser-heated fcc Al; one-pass bidirectional inference proposes ion-migration and catalytic paths with 13--50$\\times$ fewer force calls than climbing-image NEB; and a $U(1)$ complex-symplectic field models superfluid $^4$He, conserving particle number to machine precision, recovering the roton minimum without dispersion labels, accelerating 3D dynamics by 68$\\times$, and capturing Ag dopants in quantized vortex cores. Decoupling symmetry-preserving evolution representations from on-demand real-space observation--while pairing internal invariants with external readouts to pinpoint physical boundaries--establishes a general blueprint for microscopic world models across condensed matter, chemical kinetics, and quantum fluids.",
+    "url": "https://arxiv.org/abs/2612.24987",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.comp-ph",
+      "cond-mat.mtrl-sci",
+      "cond-mat.supr-con"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "A symmetry-preserving latent electro-atomic model with equivariant descriptors, Hellmann-Feynman forces, crystal MD, and NEB-like path proposals is an atomistic simulation method with explicit energetic validation, satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "cf497d8d6ae4",
+    "title": "DeepScaleMD: A scalable molecular dynamics engine with machine-learned interatomic potentials",
+    "authors": [
+      "Sangjae Seo"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014096/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Scalable molecular dynamics engine with machine-learned interatomic potentials directly satisfies (a)-(c) through MLIP development and atomistic MD.",
+    "key_authors": []
+  },
+  {
+    "id": "496db1bc8562",
+    "title": "Learning charges without a global solver",
+    "authors": [
+      "Shenzhen Xu",
+      "Kuang Yu",
+      "Wen Yan",
+      "Sheng Gong"
+    ],
+    "abstract": "Nature Computational Science, Published online: 16 December 2026; doi:10.1038/s43588-026-01083-w\nA new machine learning potential assigns charges to atoms in materials without solving a global system of equations. Its efficient treatment of charge-dependent interactions enables simulations of systems such as molten salts and battery interfaces, where charge redistribution can substantially shape structure and reactivity.",
+    "url": "https://www.nature.com/articles/s43588-026-01083-w",
+    "pdf_url": null,
+    "source": "Nature Computational Science",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": null,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Development of a machine-learned interatomic potential that predicts charge-dependent interactions and enables atomistic simulations of molten salts and battery interfaces, clearly satisfying (a)-(c).",
     "key_authors": []
   },
   {
@@ -141,6 +373,48 @@
     "key_authors": []
   },
   {
+    "id": "bc7481dc9a2c",
+    "title": "Phonon-mediated thermal transport in nanocrystalline silicon using machine-learning interatomic potentials",
+    "authors": [],
+    "abstract": "Publication date: 20 January 2027\nSource: Computational Materials Science, Volume 278\nAuthor(s): Houssem Rezgui, Catalina Coll Benejam, Clivia M. Sotomayor Torres, Miguel Pruneda",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008335?dgcid=rss_sd_all",
+    "pdf_url": null,
+    "source": "Comp. Mat. Sci.",
+    "categories": [],
+    "published": null,
+    "version": null,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Phonon-mediated thermal transport in nanocrystalline silicon using machine-learning interatomic potentials is an explicit-atom MLIP-driven simulation study, satisfying (a), (b), and (c).",
+    "key_authors": []
+  },
+  {
+    "id": "df1619b9fc8b",
+    "title": "Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites",
+    "authors": [
+      "Olivier Couture",
+      "Argyrios Karatrantos",
+      "Daniel F. Schmidt",
+      "Matthias Rupp"
+    ],
+    "abstract": "arXiv:2612.23497v1 Announce Type: cross \nAbstract: Vitrimer nanocomposites as a class of polymeric materials have gained significant attention of late for their dynamic crosslinks and tunable mechanical properties. However, an atomistic explanation of how nanofillers impact the dynamics of vitrimers has not yet been reached. To investigate the atomistic impact of grafted and ungrafted nanofillers on vitrimers, we performed molecular dynamics simulations. We compare the structure and dynamics of a vitrimer and its nanocomposites with both grafted and ungrafted polyoctahedral silsesquioxane (POSS) nanofillers with a thermoset control. Our results for the unfilled vitrimer and thermoset systems match experimental observations. We also find that the impact of POSS functionalization on the structure and thermomechanical properties of the nanocomposites may be rationalized by considering the changes in free volume and the crosslink density. Our results show that bond exchange reactions (BERs) and segmental dynamics are slowed by the inclusion of both ungrafted and grafted POSS, with more significant effects in the latter case. Finally, comparisons with the vitrimer system without bond exchanges reveal that the bond exchange reactions (BERs) have a major impact on the material's properties, along with the rigidity of its constituents. These results have implications for the design of vitrimer nanocomposites more broadly.",
+    "url": "https://arxiv.org/abs/2612.23497",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.87,
+    "relevance_reason": "Atomistic molecular dynamics of vitrimer/POSS nanocomposites with explicit atoms, crosslink bond-exchange reactions, and thermomechanical analysis satisfies (a)-(c).",
+    "key_authors": []
+  },
+  {
     "id": "fb2f04038755",
     "title": "Generative Molecular Dynamics for Liquids, Interfaces, and Non-Isothermal Processes",
     "authors": [
@@ -184,6 +458,58 @@
     "key_authors": []
   },
   {
+    "id": "baee2b27b5fa",
+    "title": "Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends",
+    "authors": [
+      "Sri Maddukuri",
+      "Christopher Mbonu",
+      "Arman Moussavi",
+      "Pinar Akcora",
+      "Sinan Keten"
+    ],
+    "abstract": "arXiv:2612.24743v1 Announce Type: cross \nAbstract: Grafting polymers covalently to spherical nanoparticles (-gNPs) enables simultaneous control of dispersion, packing, and interfacial energy. Despite extensive studies on linear-grafted composites, the role of graft chain topology on graft brush conformation and interfacial miscibility with surrounding matrix remains poorly understood. To address this gap, poly(methyl methacrylate) (PMMA) loop-grafted nanoparticles are synthesized using the thiol-ene click reaction that connects thiol ends of linear PMMA grafts with the alkene groups of divinylbenzene. The reaction occurring at low particle solution concentrations converts only a fraction of linears into non-concatenated loops, leaving the quantification of fraction of loops and linears a challenging task for experiments. The mixture of loop and linear grafts on the same particle is instead explored computationally as a new strategy to control the interfacial properties by varying loop graft fraction (lambda_loop = 0, 0.5, and 1). Chemistry-specific coarse-grained molecular dynamics (MD) simulations are employed to investigate this effect of loop graft fraction on properties. Results show that loop grafts swell via threading with both linear grafts and matrix chains in lambda_loop = 0.5 composite, which topology-resolved entanglement analysis quantifies as loop-matrix and loop-linear primitive-path kinks. This swelling enhances the relative viscosity of loop-grafted nanocomposites as shown in both experiments and simulations. Ultimately, this work resolves how linear chains influence the conformation of loops, and establishes the loop graft fraction, lambda_loop, as a new control parameter for tuning graft conformation and interfacial mixing in grafted nanoparticle composites.",
+    "url": "https://arxiv.org/abs/2612.24743",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Chemistry-specific coarse-grained molecular dynamics of loop- and linear-grafted polymer nanoparticles with topology-resolved entanglement analysis satisfies (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "38bbdc215c97",
+    "title": "Molecular dynamics and holography: quasinormal spectra and transport",
+    "authors": [
+      "Gianluca Gregori",
+      "Pavel K. Kovtun",
+      "Andrei O. Starinets",
+      "Petar Tadi\\'{c}"
+    ],
+    "abstract": "arXiv:2612.23134v1 Announce Type: cross \nAbstract: We study the complex-frequency structure of thermal correlation functions and its relation to transport using molecular dynamics (MD), kinetic theory and holography. We simulate the dynamics of 5000 particles in a classical Lennard-Jones (LJ) fluid and resolve the shear-stress autocorrelation function into a finite sum of modes over the measured time intervals. The inferred spectrum contains both purely decaying and damped oscillatory modes and is qualitatively similar to holographic quasinormal spectra at finite density. Following the motion of these modes in the complex frequency plane along isotherms in the LJ phase diagram reveals a rearrangement consistent with a pole collision near the minimum of the kinematic viscosity. The dominant contribution to the shear viscosity shifts between modes as the density increases. Both the mode dynamics and their individual contributions to transport are compared with kinetic theory and holography. We also derive analytic expressions for the time-domain symmetrised current autocorrelation functions of ${\\cal N}=4$ supersymmetric Yang-Mills theory at zero and infinite coupling and of the M2-brane theory at infinite coupling, and discuss a possible frequency-domain interpolation between the two coupling limits of the ${\\cal N}=4$ theory. These results support the use of MD as a laboratory for investigating quasinormal spectra and their contributions to transport beyond systems admitting a classical gravitational description.",
+    "url": "https://arxiv.org/abs/2612.23134",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "hep-th",
+      "cond-mat.stat-mech",
+      "physics.comp-ph"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.83,
+    "relevance_reason": "Classical molecular dynamics of 5000 Lennard-Jones particles is used to resolve correlation functions and transport, satisfying (a) explicit particle representation, (b) MD, and (c) application to a model fluid.",
+    "key_authors": []
+  },
+  {
     "id": "c59de1e52d62",
     "title": "<b>Computational Methods for Solvation Free Energy: From Classical and Quantum Chemistry Approaches to Machine Learning and Neural Quantum States</b>",
     "authors": [
@@ -217,6 +543,28 @@
     "category": "Atomistic Applications",
     "relevance_score": 0.82,
     "relevance_reason": "An analytic PES fitted to composite coupled-cluster points via an ML-type package (Robosurfer) plus quasi-classical trajectory simulations of a multi-channel reaction; (a), (b), and (c) are satisfied as potential development plus dynamics application.",
+    "key_authors": []
+  },
+  {
+    "id": "8f2e1671857f",
+    "title": "Vacancy Diffusion Across FeCrAl Alloy Composition Space for Accident-Tolerant Fuel Cladding",
+    "authors": [
+      "Mihai Pitigoi",
+      "Peter Hatton"
+    ],
+    "abstract": "arXiv:2607.18472v2 Announce Type: replace \nAbstract: Iron-chromium-aluminium (FeCrAl) alloys are leading candidates for accident-tolerant fuel cladding in light-water reactors, where their superior high-temperature oxidation resistance promises to extend coping times during loss-of-coolant accidents. The in-reactor lifetime of cladding is ultimately governed by radiation-induced microstructural evolution of which point defect transport is the dominant mechanism, however, this remains poorly understood. Here, we use a species-resolved kinetic Monte Carlo (KMC) model for vacancy diffusion in FeCrAl, parameterised by linear surrogate models trained on a database of migration barriers generated through the Hop-Decorate workflow. By sampling compositions spanning the Fe-rich to Cr-rich range of the Fe-Cr-Al system, we map how the local chemical environment controls vacancy hopping and hence macroscopic diffusivity. We find that increasing the Cr content in the alloy progressively decreases global diffusivity of vacancies even though activation energies stay relatively constant. This implies that the higher the Fe content in the alloy, the faster vacancies diffuse, thereby increasing annihilation events with fast-moving interstitials, potentially reducing irradiation induced defects and increasing radiation tolerance. Conversely, we find that Cr-rich alloy compositions stand out with a markedly elevated activation energy and significantly slower diffusion, orders of magnitude lower at accident-relevant temperatures. This indicates suppressed vacancy mobility in Cr-rich $\\alpha'$ phases which are known to form under irradiation.",
+    "url": "https://arxiv.org/abs/2607.18472",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "A species-resolved kinetic Monte Carlo model for vacancy diffusion in FeCrAl parameterized by atomistic migration barriers satisfies (a)-(c).",
     "key_authors": []
   },
   {
@@ -273,6 +621,134 @@
     "category": "Electronic Structure",
     "relevance_score": 0.8,
     "relevance_reason": "Large-scale parallel implementation of quasi-four-component relativistic DFT with numeric atom-centered orbitals, benchmarked on a 3383-atom perovskite cell; this is explicit-atom electronic structure method development satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "ecf46088a300",
+    "title": "Artefacts in binding energy curves of conjugated molecules adsorbed at metal surfaces: Balancing exchange repulsion and long-range dispersion",
+    "authors": [
+      "Henry Thake",
+      "Lukas H\\\"ormann",
+      "Matthew Stoodley",
+      "Reinhard J. Maurer"
+    ],
+    "abstract": "arXiv:2612.23511v1 Announce Type: new \nAbstract: The interplay of dispersion, charge transfer, and exchange repulsion defines the equilibrium adsorption structure, the formation energy curve, and the electrostatic properties of molecular adsorbates at surfaces. Many combinations of density functional approximations and dispersion corrections are available for modelling hybrid inorganic/organic interfaces with density functional theory. Here, we investigate a range of such combinations and their ability to predict consistent formation energy curves and electrostatic properties for conjugated polyaromatic molecules at metal surfaces. We identify characteristic features of charge-transfer processes, notably in the form of kinks in the formation energy curve and non-monotonic regions in the work function change. Some functional combinations provide unbalanced descriptions, leading to artificial adsorption wells for weakly bonded adsorbates. For adsorbates bound close to the substrate surface, unbalanced descriptions can lead to inconsistent representations of charge transfer and the pillow effect. While these effects do not necessarily materialise in errors in adsorption height, they lead to incorrect electrostatic properties, such as the change in work function. We find that the HSE06 functional with the MBD-NL dispersion correction provides the most consistent description for the tested systems and functionals. Clearly, further high-level validation and new density-consistent long-range corrected functionals are needed in the future.",
+    "url": "https://arxiv.org/abs/2612.23511",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "DFT benchmarking of functional + dispersion combinations (HSE06, MBD-NL) for adsorption energy curves of polyaromatic molecules on metals, using explicit atomic slabs — satisfies (a), (b) via DFT, and (c) as DFT method assessment.",
+    "key_authors": []
+  },
+  {
+    "id": "853ff4ecf959",
+    "title": "DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates",
+    "authors": [
+      "Sejin Na",
+      "Wooyeol Lee",
+      "Kyungsu Kim"
+    ],
+    "abstract": "arXiv:2612.23629v1 Announce Type: new \nAbstract: Protein dynamics is central to understanding biological function, while atomistic molecular dynamics simulation is too costly to observe rare transitions across high free-energy barriers. Recent MD surrogates accelerate trajectory generation by learning ps-to-ns finite-lag transitions, but faster propagation alone does not solve rare-event sampling: their default rollouts remain dominated by common transitions, making rare conformational transitions difficult to observe. We introduce DuET-MD, a training-free inference-time framework for steering frozen iterative MD surrogates. DuET-MD couples two particle processes along distinct inference axes: the internal decoder steps of next-frame generation and the physical-time steps of trajectory evolution. Within each next-frame generation, inner particles use guidance and intermediate resampling to discover promising transitions before frame completion. Across physical time, an outer particle process uses the selected frame together with an estimated local normalizer to properly weight and resample competing trajectory prefixes. This enables path conditioning without retraining the surrogate. Across protein-folding and cryptic-pocket-opening tasks, DuET-MD increases the recovery of rare-transition candidates over default surrogate rollouts under matched decoder-sampling budgets. We further evaluate geometric validity and mechanistic ordering not encoded in the steering objective. DuET-MD thus extends accelerated MD surrogates from fast rollout to training-free rare-transition sampling.",
+    "url": "https://arxiv.org/abs/2612.23629",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Training-free particle-process steering of frozen atomistic MD surrogates to sample rare protein conformational transitions, coupling inner decoder resampling with outer trajectory resampling; (a) explicit-atom protein systems, (b) enhanced/rare-event sampling on learned MD surrogates, (c) advances a sampling method, so all three hold.",
+    "key_authors": []
+  },
+  {
+    "id": "89210b0cfb96",
+    "title": "Certified Convergence Stopping for Free Energy Perturbation: Bounds, Impossibility, and Benchmarks",
+    "authors": [
+      "Juan Liu",
+      "Chuang Li"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014097/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Certified convergence stopping for free-energy perturbation advances free-energy methodology satisfying (b) and (c), though the title does not name a specific atomistic system.",
+    "key_authors": []
+  },
+  {
+    "id": "112854e61c44",
+    "title": "From Single-Molecule Recognition to Supramolecular Avidity: Concentration-and Copy-Number-Resolved Molecular Dynamics of FF Dipeptide Binding to the Intrinsically Disordered PHLDA1 Protein",
+    "authors": [
+      "Wei Fu",
+      "Xu Wu"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014101/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Explicit-atom molecular dynamics study of dipeptide binding to an intrinsically disordered protein, satisfying (a)-(c) via all-atom MD simulation of a real biomolecular system.",
+    "key_authors": []
+  },
+  {
+    "id": "0dd10b2edf82",
+    "title": "Guiding enhanced sampling with local predictions from generative models",
+    "authors": [
+      "Lian Duan",
+      "Kowit Hengphasatporn",
+      "Yasuteru Shigeta"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014108/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Enhanced-sampling methodology guided by generative-model local predictions, satisfying (a)-(c) as an in-scope learned/enhanced sampler tied to atomistic potentials and configurations.",
+    "key_authors": []
+  },
+  {
+    "id": "2623e3208436",
+    "title": "Conformational Softness, Ligand Access and State Selectivity: A Hierarchical Free-Energy Description of Allosteric Coupling",
+    "authors": [
+      "Shubin Liu"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014084/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-16",
+    "version": 1,
+    "added_date": "2026-12-16",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "Hierarchical free-energy description of allosteric coupling implies free-energy/MD calculations on explicit atomistic protein systems, satisfying (a)-(c).",
     "key_authors": []
   }
 ]
