@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "a82b251a30d6",
+    "title": "Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields",
+    "authors": [
+      "Joshua Futterer",
+      "Johannes Mae{\\ss}",
+      "J. Thorben Frank",
+      "Klaus-Robert M\\\"uller",
+      "Wolfgang Wenzel",
+      "Stefan Chmiela"
+    ],
+    "abstract": "arXiv:2612.37931v1 Announce Type: new \nAbstract: Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations. Learning from increasingly diverse chemical environments requires greater model capacity. The resulting increase in inference cost, however, limits the system sizes and simulation times accessible to molecular dynamics. We address the architectural origin of this trade-off and reconsider how model capacity is allocated within equivariant architectures. Our analysis identifies atom-wise transformations as a particularly effective target for scaling, leading us to develop the tensor-attention stack (TAS) as a general mechanism for efficiently increasing the representational capacity of equivariant architectures. Across four representative state-of-the-art MLFFs, TAS substantially shifts the accuracy--cost frontier, enabling 2--10 times faster force evaluations than conventional message-width scaling at equal or better accuracy. These gains extend beyond the molecular environments encountered during training and translate into improved predictions of vibrational frequencies and intermolecular interaction energies. Models incorporating TAS further reproduce emergent condensed-phase properties and enable nanosecond-scale simulations of water transport in an aquaporin membrane system.",
+    "url": "https://arxiv.org/abs/2612.37931",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Klaus-Robert M\\\"uller",
+    "key_authors": [
+      "Klaus-Robert M\\\"uller"
+    ]
+  },
+  {
+    "id": "075f3edd9680",
+    "title": "High-quality, high-information datasets for universal atomistic machine learning",
+    "authors": [
+      "Cesare Malosso",
+      "Filippo Bigi",
+      "Paolo Pegolo",
+      "Joseph W. Abbott",
+      "Philip Loche",
+      "Mariana Rossi",
+      "Tiago J. Goncalves",
+      "Sandip De",
+      "Michele Ceriotti",
+      "Arslan Mazitov"
+    ],
+    "abstract": "arXiv:2603.02089v4 Announce Type: replace-cross \nAbstract: The quality, consistency, and information content of training data is often what determines the practical value of machine-learning models for atomistic simulations. Yet, many widely used electronic-structure databases still reflect choices tied to other goals than robust, transferable forcefield learning. Here we introduce MAD-2, a highly curated dataset of about 1M structures designed explicitly for training atomistic models that are broadly applicable across the periodic table at high levels of theory. MAD-2 applies targeted enrichment strategies to cover a chemical space including molecules, clusters, surfaces, adsorbates and bulk configurations spanning 102 elements while keeping the total number of structures compact. All structures are computed with a single, standardized all-electron DFT workflow using the r2SCAN meta-GGA functional and consistent convergence settings, ensuring uniformity across chemically heterogeneous systems. The quality and consistency of the dataset are further enhanced by outlier removal using uncertainty quantification. We demonstrate the high accuracy that can be achieved with the MAD-2 by training PET-MAD-2, a generally applicable r2SCAN interatomic potential that covers all elements with a radioactive lifetime longer than a day and achieves exceptional levels of benchmark accuracy and stability in challenging simulation protocols.",
+    "url": "https://arxiv.org/abs/2603.02089",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 4,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Michele Ceriotti",
+    "key_authors": [
+      "Michele Ceriotti"
+    ]
+  },
+  {
+    "id": "dbe04d0fc93e",
+    "title": "AFLOW-EMERALD: ElectroMagnetic modes EngineeRing in Advanced LayereD materials",
+    "authors": [
+      "Stefano Campanaro",
+      "Luca Bursi",
+      "Nicholas H. Anderson",
+      "Stefano Curtarolo",
+      "Arrigo Calzolari"
+    ],
+    "abstract": "arXiv:2608.03759v3 Announce Type: replace-cross \nAbstract: Layered and periodically patterned heterostructures underpin advanced optical, photonic, and plasmonic (meta)materials, whose rational design demands electromagnetic solvers that are both numerically robust and tightly linked to the underlying material properties. Here, we present AFLOW-EMERALD (ElectroMagnetic modes EngineeRing in Advanced LayereD materials), an open-source, modular, Python-based computational framework for simulating electromagnetic wave propagation in finite and periodic layered (meta)materials. Built around a unified object-oriented architecture, AFLOW-EMERALD combines a numerically stable scattering-matrix method with plane-wave expansion and extends to rigorous coupled-wave analysis for laterally patterned structures such as gratings. The software computes optical spectra, spatial field distributions, and photonic band structures, including complex-k dispersion in lossy, dispersive media. A streamlined YAML workflow allows users to seamlessly import dielectric function datasets from experimental, literature, or first-principles sources. Owing to its modular design, AFLOW-EMERALD is readily extensible and suitable for integration into computational materials-design pipelines, providing a practical platform for the coupled material-geometry engineering of dielectric photonic crystals, plasmonic multilayers, hyperbolic metamaterials, and more complex architectures supporting, e.g., surface and volume plasmon-polariton modes.",
+    "url": "https://arxiv.org/abs/2608.03759",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.optics",
+      "physics.comp-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Stefano Curtarolo",
+    "key_authors": [
+      "Stefano Curtarolo"
+    ]
+  },
+  {
+    "id": "76388a8caa11",
+    "title": "Powder to the People: democratizing solid dosing with the Powder Ranger",
+    "authors": [
+      "Alán Aspuru-Guzik",
+      "Rui Zhang",
+      "Yang Cao",
+      "Ishrath Mohamed Irshadeen",
+      "Nasim Abdollahi",
+      "Agustinus Kristiadi",
+      "Stephan Koehler",
+      "Miriam Mathea",
+      "Jochen Sieg",
+      "Philipp Eiden",
+      "Frank Gu",
+      "Varinia Bernales"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014848/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Alán Aspuru-Guzik",
+    "key_authors": [
+      "Alán Aspuru-Guzik"
+    ]
+  },
+  {
+    "id": "2715a46525fb",
+    "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
+    "authors": [
+      "Kareem Abdelmaqsoud",
+      "Karim Gadelrab"
+    ],
+    "abstract": "arXiv:2612.38088v1 Announce Type: new \nAbstract: Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of both phase diagrams. PBE-trained potentials underestimate the melting points of Al, Ge and Si and the binary eutectic temperatures. Direct DFT calculations on configurations from the simulations show that most of the Ge and Si error comes from PBE itself, with a smaller but non-negligible contribution from the potentials. Switching the training functional to r$^{2}$SCAN substantially reduces the errors for Ge and Si and brings the binary eutectic temperatures close to experiment, partly through cancellation of errors. Furthermore, uMLIPs qualitatively capture the trend describing the effect of increasing the Si concentration on the ternary eutectic valley. Because of the combined errors of the reference functional, the training-set coverage and the fit quality of the potential, the accuracy of a uMLIP-computed phase diagram cannot be inferred from static benchmarks such as energy and force errors. Phase diagrams therefore provide a demanding, engineering-relevant thermodynamic benchmark that is useful for the development of uMLIPs.",
+    "url": "https://arxiv.org/abs/2612.38088",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.93,
+    "relevance_reason": "Universal MLIPs are benchmarked by computing Al–Ge, Al–Si, and Al–Ge–Si phase diagrams with thermodynamic integration and direct DFT validation, clearly satisfying (a)–(c) as MLIP-driven atomistic simulation.",
+    "key_authors": []
+  },
+  {
+    "id": "e21c4f7bd1e2",
+    "title": "Assessment of Long-Range Machine Learning Interatomic Potentials for Defect Energetics in SrTiO$_3$",
+    "authors": [
+      "Yee Chit Wong",
+      "Marcel F. Langer",
+      "Reinhard J. Maurer",
+      "Nicholas D. M. Hine"
+    ],
+    "abstract": "arXiv:2610.00794v2 Announce Type: replace \nAbstract: Machine learning interatomic potentials (MLIPs) have advanced rapidly in recent years, yet the majority of models remain semilocal in nature and neglect long-range electrostatic interactions. A growing number of long-range models have emerged to address this limitation, but systematic benchmarks comparing their performance on physically realistic systems remain scarce. In this work, we assess three long-range MLIPs -- MACE-POLAR, MACE-LES, and LOREM, against a short-range baseline MACE model, on their ability to capture long-range Coulombic interactions, progressing from idealised synthetic point-charge systems to first-principles data on realistic crystal structures. This progression allows us to isolate model's capability to learn electrostatic interactions from the many competing energy contributions, such as dielectric screening and exchange-correlation, that are present in DFT total energies. As a physically motivated benchmark system, we focus on strontium titanate SrTiO$_3$ with Sr--O Schottky vacancy pairs, a material in which long-range charge interactions play a central role and which serves as a natural stepping stone towards the study of charged polarons and other electronic and optical properties. Building on this benchmark, we further examine oxygen vacancy migration in the presence of the Sr--O Schottky pair, using climbing-image nudged elastic band calculations and molecular dynamics to obtain activation barriers as a function of the vacancy pair separation, providing further extrapolation test of each model's ability to capture the electrostatic effects that govern defect transport.",
+    "url": "https://arxiv.org/abs/2610.00794",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.92,
+    "relevance_reason": "Systematic benchmark of long-range MLIPs (MACE-POLAR, MACE-LES, LOREM) against a short-range MACE baseline on SrTiO3 defects using DFT data, CI-NEB and MD — a clear MLIP benchmarking/application paper satisfying (a), (b) and (c).",
+    "key_authors": []
+  },
+  {
+    "id": "56a977259da5",
+    "title": "Beyond the Grid: FK-eABF across Dimensions and Coordinates",
+    "authors": [
+      "Christopher Kang",
+      "Alyson Shoji",
+      "Corey E. Febo",
+      "Marlo Zorman",
+      "Radu A. Talmazan",
+      "Christophe Chipot",
+      "Carol K. Hall",
+      "Jim Pfaendtner"
+    ],
+    "abstract": "arXiv:2612.38060v1 Announce Type: new \nAbstract: In extended-system adaptive biasing force (eABF) calculations, the mean-force histogram grows exponentially with the number of collective variables (CVs). The force-kernel reformulation, FK-eABF, stores local running-average forces in a sparse set of kernels, but its original bias grid limited calculations to three CVs in practice. Our GROMACS/PLUMED and NAMD/Colvars implementations eliminate this grid by evaluating the bias directly from neighboring kernels. For an analytical model, a neural network fitted to free-energy gradients at kernel centers reconstructed the six-dimensional surface with a root-mean-square error of 1.48 kJ/mol. For alanine tripeptide, biasing all six backbone dihedrals reproduced the three-dimensional phi landscape from independent simulations with a root-mean-square deviation below kBT . After 250 ns, six-dimensional FK-eABF used approximately 1 GB of memory,whereas even coarse grids for well-tempered metadynamics-eABF (WTM-eABF) would require 295 GB. Jointly biasing an alchemical parameter and a slow torsion yielded an ibuprofen hydration free energy in agreement with WTM-e/lambdaABF and experiment. For pentaleucine (Leu5), pooling kernels across overlapping strata recovered the free energy of bilayer permeation as a function of insertion depth and backbone radius of gyration. FK-eABF also resolved the argon nucleation barrier as a function of droplet size and free-energy profiles along two distinct chignolin folding paths. Under the conditions tested, FK-eABF converged in less simulation time than the comparison methods for alanine tripeptide, ibuprofen hydration and argon nucleation, whereas relative performance for chignolin depended on the path. These benchmarks establish FK-eABF as a practical method for multidimensional free-energy calculations across geometrical, path and alchemical coordinates.",
+    "url": "https://arxiv.org/abs/2612.38060",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "cond-mat.stat-mech",
+      "physics.app-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "FK-eABF is a new grid-free enhanced-sampling/free-energy method implemented in GROMACS/PLUMED and NAMD/Colvars and validated on explicit-atom systems (alanine tripeptide, Leu5 bilayer permeation, argon nucleation), satisfying (a) explicit atoms, (b) free-energy methods, and (c) method advance plus application.",
+    "key_authors": []
+  },
+  {
+    "id": "5166a7c106bf",
+    "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+    "authors": [
+      "Jack Yang"
+    ],
+    "abstract": "arXiv:2612.38193v1 Announce Type: cross \nAbstract: Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+    "url": "https://arxiv.org/abs/2612.38193",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Curated ab initio molecular dynamics database of water-oxide interfaces with multiple functionals plus analysis: (a) explicit atoms, (b) AIMD/DFT, (c) data resource for MLIP development — all satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "f472e03aaeef",
+    "title": "A Metadynamics-Based Framework for Free Energy Surface Mapping of Multiparticle Diffusion in Crystals",
+    "authors": [
+      "Shunya Yamada",
+      "Kazuaki Toyoura"
+    ],
+    "abstract": "arXiv:2605.23360v3 Announce Type: replace \nAbstract: We propose two metadynamics (MetaD)-based methodologies for efficiently mapping free energy surfaces (FESs) of multiple interacting carriers diffusing in crystalline solids. Our approaches circumvent the challenges of high-dimensional collective variables (CVs) by employing replica state exchange MetaD and parallel bias MetaD, both of which decompose the high-dimensional CVs into multiple lower-dimensional ones. As a benchmark, we investigate two-dimensional lithium (Li) diffusion in LixTiS2 across a wide range of Li concentrations. The Li jump frequencies estimated from the obtained FESs exhibit concentration- and temperature-dependent trends consistent with previous kinetic Monte Carlo simulations and nuclear magnetic resonance measurements. Our approaches provide a promising framework for capturing the slow dynamics of diffusive carriers that are typically inaccessible to conventional molecular dynamics simulations.",
+    "url": "https://arxiv.org/abs/2605.23360",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Two metadynamics variants, replica state exchange and parallel bias MetaD, map high-dimensional free-energy surfaces for Li diffusion in LixTiS2; it satisfies all: (a) explicit crystal and diffusing Li atoms, (b) free-energy enhanced sampling, and (c) method advance plus application.",
+    "key_authors": []
+  },
+  {
+    "id": "4d3784888cf6",
+    "title": "AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome",
+    "authors": [
+      "Peralta-Garcia, A.",
+      "del Val-Garcia, I.",
+      "Korda, A.",
+      "Medel-Lacruz, B.",
+      "Varela, M. J.",
+      "Acitores-Rich, N.",
+      "Garcia-Recio, A.",
+      "Caprai, C.",
+      "Dieguez-Eceolaza, M.",
+      "Aranda-Garcia, D.",
+      "Talarico, C.",
+      "Beccari, A. R.",
+      "Sanz, F.",
+      "Di Pizio, A.",
+      "Hilger, D.",
+      "Elgeti, M.",
+      "Brea, J.",
+      "Loza, M. I.",
+      "Garcia-Nafria, J.",
+      "Giorgino, T.",
+      "Selent, J."
+    ],
+    "abstract": "G protein-coupled receptors (GPCRs) are highly dynamic proteins that populate interconverting conformational ensembles with direct implications for ligand binding and signal transduction. A comprehensive dynamic view of the human 3D GPCRome is essential for advancing pharmacology and therapeutic development. However, current structural knowledge is dominated largely by static experimental snapshots that provide only a limited representation of the GPCR conformational landscape. Here, we introduce AI-GPCRmd, a large-scale integrative framework for mapping GPCR dynamics by seeding molecular dynamics simulations from AI-generated multistate structural models. Applying AI-GPCRmd to the human druggable GPCRome (402 receptors, including 92 orphan GPCRs) yields over 12 million snapshots spanning inactive, intermediate and active-like conformations. This resource expands accessible GPCR conformational space by four orders of magnitude, opening previously uncharted conformational territory. We validate the approach by determining a cryo-EM structure of the orphan receptor GPR32, showing that AI-seeded simulations recapitulate key experimental features while revealing additional conformational space. Moreover, conformational sampling across the druggable GPCRome reveals pronounced plasticity of therapeutically relevant binding sites, including the emergence of cryptic subpockets and state-dependent pockets. We demonstrate that targeting this expanded and previously unseen ('dark') pocket space retrieves ligand chemotypes with nanomolar affinity that are missed when screening against experimental structures alone. To support GPCR pharmacology and ligand discovery, all data and tools are freely available through AI-GPCRmd (https://www.gpcrmd.org/ai-gpcrmd/).",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1",
+    "pdf_url": null,
+    "source": "bioRxiv",
+    "categories": [
+      "biophysics"
+    ],
+    "published": "2026-12-23",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Large-scale all-atom molecular dynamics (AI-seeded MD) of 402 GPCRs producing 12M conformational snapshots validated against cryo-EM; explicitly satisfies (a), (b) and (c) as an MD application.",
+    "key_authors": []
+  },
+  {
+    "id": "eb555017d9a8",
+    "title": "Comparing reaction free energy profiles via data-efficient adaptation of general-purpose interatomic potentials",
+    "authors": [
+      "Pedro J. Buigues",
+      "Umberto Raucci",
+      "Luigi Bonati"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014523/v2",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 2,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Data-efficient adaptation (fine-tuning) of general-purpose ML interatomic potentials to compute and compare reaction free-energy profiles——core MLIP development plus free-energy methodology, clearly satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "3c592a18401e",
+    "title": "Interfacial Water, Oxygen Coverage, and Sulfonic Acid Contact Govern Pt Detachment at Nafion/Pt(111) Interfaces: Insights from a Fine-Tuned Machine-Learned Potential",
+    "authors": [
+      "Hinsch Jack",
+      "Tomoki Inari",
+      "Zhe Zhu",
+      "Kazushi Fujimoto"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014831/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Fine-tuned machine-learned potential applied to Pt/Nafion interfacial water and detachment satisfies (a) explicit atomistic interface, (b) MLIP-driven simulation, and (c) interfacial mechanism application.",
+    "key_authors": []
+  },
+  {
+    "id": "5bdaa59e6e0e",
+    "title": "Which atoms hold the ligand? PEG diamine on Bi–Pt nanoparticles for radiotherapy, from DFT and the fine-tuned MACE-MH-1 machine-learning foundation potential",
+    "authors": [
+      "Raphaël Vangheluwe",
+      "Carine Clavaguéra",
+      "Dominik Domin",
+      "Nguyen-Thi Van-Oanh"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014875/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-24",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Explicitly combines DFT with a fine-tuned MACE-MH-1 machine-learned interatomic potential to study adsorbate binding on Bi-Pt nanoparticles, satisfying (a), (b) and (c) as both MLIP application and atomistic simulation.",
+    "key_authors": []
+  },
+  {
+    "id": "57dfe50832ca",
+    "title": "Charge-density-wave phase transitions in monolayer $1T\\text{−}\\mathrm{Ta}{\\mathrm{S}}_{2}$ from universal machine learning molecular dynamics",
+    "authors": [
+      "Valentina Nesterova",
+      "Tribhuwan Pandey",
+      "Tom Berlijn",
+      "Fariborz Kargar",
+      "Lucas Lindsay",
+      "Konstantin Klyukin"
+    ],
+    "abstract": "Author(s): Valentina Nesterova, Tribhuwan Pandey, Tom Berlijn, Fariborz Kargar, Lucas Lindsay, and Konstantin Klyukin\nCharge-density-wave (CDW) phases in 1T transition metal dichalcogenides arise from strong electron-phonon coupling and accompanying lattice instabilities. Capturing their temperature-dependent structural evolution using conventional first-principles molecular dynamics (MD) remains challenging becaus…\n[Phys. Rev. Materials 10, 124004] Published Wed Dec 23, 2026",
+    "url": "http://link.aps.org/doi/10.1103/jw3d-3l9q",
+    "pdf_url": null,
+    "source": "Phys. Rev. Materials",
+    "categories": [],
+    "published": "2026-12-23T10:00:00+00:00",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Universal machine-learning interatomic potential molecular dynamics of monolayer 1T-TaS2 CDW transitions satisfies (a) explicit atoms, (b) MLIP-driven MD, and (c) application.",
+    "key_authors": []
+  },
+  {
+    "id": "4e0c31c203d5",
+    "title": "Deciphering the free-energy landscape of protonation-dependent substrate release in the D-galactonate transporter",
+    "authors": [],
+    "abstract": "Substrate transport by proton-coupled transporters emerges from the interplay between protonation events and protein conformational dynamics. Here, we characterize this coupling by reconstructing the multidimensional free-energy landscape governing substrate release from the D-galactonate transporter DgoT using well-tempered funnel metadynamics. We bias both substrate dissociation and intracellular gate opening, allowing us to capture their coupling explicitly. The resulting two-dimensional free energy surfaces reveal different release mechanisms depending on the substrate protonation state. Deprotonated galactonate remains thermodynamically stabilized in the binding site, requires gate opening before dissociation, and encounters a substantially larger free-energy barrier for the transition from the binding region to the intracellular gate. In contrast, protonated galactonate undergoes thermodynamically favorable release with an essentially barrierless transition toward the gate and can dissociate over a broad range of gate conformations. These results support a transport mechanism in which substrate protonation promotes release by reshaping both the thermodynamic landscape and the preferred dissociation pathway. Therefore, while qualitatively similar results were obtained by calculating the free energy as a function of only one collective variable (substrate dissociation), explicitly accounting for coupled conformational coordinates is essential for accurately describing transporter free-energy landscapes and illustrates the power of multidimensional enhanced-sampling approaches for elucidating complex biomolecular transport mechanisms.",
+    "url": "https://pubs.aip.org/aip/jcp/article/165/24/245101/3410992/Deciphering-the-free-energy-landscape-of",
+    "pdf_url": null,
+    "source": "J. Chem. Phys.",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Well-tempered funnel metadynamics on an explicit-atom membrane transporter reconstructs a multidimensional free-energy landscape, squarely satisfying (a) atomistic representation, (b) free-energy sampling, and (c) mechanistic application.",
+    "key_authors": []
+  },
+  {
+    "id": "7e91a5f54707",
+    "title": "From atomistic properties to strength predictions: Benchmarking pre-trained GRACE interatomic potentials for fcc Ni, CoNi, and CoNiV",
+    "authors": [],
+    "abstract": "Publication date: 20 January 2027\nSource: Computational Materials Science, Volume 278\nAuthor(s): Aras Uğurlu, Yuji Ikeda, Guillaume Laplanche, Ralf Drautz, Orçun Koray Çelebi, Fritz Körmann",
+    "url": "https://www.sciencedirect.com/science/article/pii/S092702562600844X?dgcid=rss_sd_all",
+    "pdf_url": null,
+    "source": "Comp. Mat. Sci.",
+    "categories": [],
+    "published": null,
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "This benchmarks GRACE machine-learned interatomic potentials for fcc Ni, CoNi, and CoNiV, satisfying (a)-(c) as MLIP benchmarking and atomistic application.",
+    "key_authors": []
+  },
+  {
+    "id": "9b3049e14e46",
+    "title": "Time-budget-dependent roughness relaxation and defect kinetics of Si(100) surfaces revealed by large-scale machine-learning molecular dynamics",
+    "authors": [],
+    "abstract": "Publication date: 20 January 2027\nSource: Computational Materials Science, Volume 278\nAuthor(s): Jie Wen, Yingqiang Xu, Wenfeng Li, Haibin Wu, Duanyang Liu",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008499?dgcid=rss_sd_all",
+    "pdf_url": null,
+    "source": "Comp. Mat. Sci.",
+    "categories": [],
+    "published": null,
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "This performs large-scale machine-learning molecular dynamics of Si(100) surface roughness and defect kinetics, satisfying (a)-(c) as MLIP-driven atomistic simulation.",
+    "key_authors": []
+  },
+  {
+    "id": "2d6b112363d3",
+    "title": "Phase diagram construction using universal machine learning interatomic potentials",
+    "authors": [],
+    "abstract": "Publication date: 20 January 2027\nSource: Computational Materials Science, Volume 278\nAuthor(s): Kareem Abdelmaqsoud, Karim Gadelrab",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008670?dgcid=rss_sd_all",
+    "pdf_url": null,
+    "source": "Comp. Mat. Sci.",
+    "categories": [],
+    "published": null,
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "Builds phase diagrams with universal machine-learned interatomic potentials, i.e. explicit-atom energetics from a potential (a satisfied) via MLIP training/applied simulation (b satisfied), advancing/validating an MLIP-based thermodynamic simulation method (c satisfied).",
+    "key_authors": []
+  },
+  {
+    "id": "d47dc0af110b",
+    "title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
+    "authors": [
+      "Partha Sarathi Dutta",
+      "Aditya Koneru",
+      "Adil Muhammed",
+      "Sukriti Manna",
+      "Henry Chan",
+      "Troy Loeffler",
+      "Kiran Sasikumar",
+      "Subramanian KRS Sankaranarayanan"
+    ],
+    "abstract": "arXiv:2612.38284v1 Announce Type: new \nAbstract: Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling. Understanding the structure and dynamics of antimonene polymorphs is of broad interest for diverse applications, including sensing, optoelectronics and energy storage. But despite the potential applications, there is scarcity of interatomic potentials to describe its nanoscale interactions and simulate its behavior in molecular dynamics (MD) studies. Here, in this study, we employed a hierarchical multi-reward reinforcement learning approach based on continuous action Monte Carlo tree search (c-MCTS) to find the optimal Tersoff potential parameters for modeling antimonene. These parameters were fitted to an ab-intio derived training data set comprising of crystal lattice structure, cohesive energy, equation of state, elastic constants, and phonon dispersion curves of two polymorphs of antimonene: $\\beta$-antimonene and $\\alpha$-antimonene, which served as the training dataset. The performance of our potentials was evaluated by predicting the thermal conductivity and its temperature dependence, with comparisons made to reference DFT calculations to assess their accuracy. We also conducted mechanical fracture simulations along the armchair (AC) and zigzag (ZZ) directions, analyzing the temperature-dependent variations in fracture behavior. Using our c-MCTS workflow, we identify two best performing Tersoff potential candidates and perform a detailed analysis of their pairwise interactions, angular terms, and bond order terms to understand the differences in their performance and property predictions. This study establishes a foundation for reliable interatomic potentials for antimonene, facilitating the simulation of its various mechanical and thermal applications.",
+    "url": "https://arxiv.org/abs/2612.38284",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "The paper develops a Tersoff bond-order force field fitted to ab initio data via reinforcement learning and uses it in MD for thermal transport and fracture, satisfying (a)–(c) as force-field development plus MD application.",
+    "key_authors": []
+  },
+  {
+    "id": "b013d00f5dd2",
+    "title": "Path Integral Molecular Dynamics and Instanton Theory Simulations of the Effect of Walsh → π∗ on the Norcaradiene Equilibrium above and below the Crossover Temperature",
+    "authors": [
+      "Wilson Chan"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014224/v2",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-22",
+    "version": 2,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Path-integral molecular dynamics and instanton-theory simulations of the norcaradiene/cycloheptatriene equilibrium across the crossover temperature; explicitly satisfies (a), (b) and (c) as an ab initio/PIMD simulation study.",
+    "key_authors": []
+  },
+  {
+    "id": "a24d60be56fd",
+    "title": "GenPaCH: MLIP-Driven Crystal Structure Prediction with Generation-based Parent Selection and a Contact-Based Descriptor",
+    "authors": [
+      "Norito Kawanaka",
+      "Vic Austen",
+      "Kazuhiro J. Fujimoto",
+      "Takeshi Yanai"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014829/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "MLIP-driven crystal structure prediction with generative parent selection explicitly satisfies (a) atomic structures, (b) MLIP use/development, and (c) CSP application.",
+    "key_authors": []
+  },
+  {
+    "id": "f213655d510f",
+    "title": "A Generalized Framework Based on Enveloping Distribution Sampling for Calculating Geometrical Free‐Energy Differences",
+    "authors": [
+      "Domen Pregeljc",
+      "Sereina Riniker"
+    ],
+    "abstract": "Journal of Computational Chemistry, Volume 48, Issue 1, January 5, 2027.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/jcc.70607?af=R",
+    "pdf_url": null,
+    "source": "J. Comp. Chem.",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 01:49:17 -0800",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Develops a generalized enveloping-distribution-sampling framework for geometrical free-energy differences, a core free-energy method advance on explicit atomic systems, satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "1daa72348ada",
+    "title": "Kinetics-optimized enhanced sampling using mean first passage times",
+    "authors": [],
+    "abstract": "Molecular dynamics (MD) simulations have become essential in many areas of atomistic modeling, from drug discovery to materials science. They provide critical atomic-level insights into key dynamical events experiments cannot easily capture. Unfortunately, their impact often falls short, as the timescales of the important processes are inaccessible using standard MD. Enhanced sampling methods provide avenues to access such crucial rare events, for example, key slow conformational changes of biomolecules. However, the bias in enhanced sampling simulations is rarely optimized, and even if it is, the optimization criterion is based on the thermodynamics or Hamiltonian of the system but does not directly consider molecular kinetics. Here, we introduce a novel enhanced sampling algorithm that adaptively optimizes the bias based on the kinetics of the system for the first time. We identify the optimal bias that minimizes a key physical observable, the mean first passage time from a starting state to a target state. Our algorithm makes use of the relation between biased and unbiased kinetics obtained from discretized Markov state models, as established in the dynamic histogram analysis method. We demonstrate the applicability of our method for analytical potential-based model examples, NaCl dissociation in explicit water, and phosphate unbinding in Ras GTPase. Our algorithm has excellent performance compared with state-of-the-art enhanced sampling methods in terms of the timescales required to reach the final state. Our findings provide a novel, kinetics-driven enhanced sampling strategy that uses a target-directed approach to facilitate mapping rare events, with the potential for breakthrough applications in drug discovery and materials science.",
+    "url": "https://pubs.aip.org/aip/jcp/article/165/24/244108/3410983/Kinetics-optimized-enhanced-sampling-using-mean",
+    "pdf_url": null,
+    "source": "J. Chem. Phys.",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Introduces a kinetics-optimized enhanced sampling algorithm validated with explicit-water NaCl dissociation and Ras GTPase phosphate unbinding MD, satisfying (a) explicit atoms, (b) enhanced sampling, and (c) method advance.",
+    "key_authors": []
+  },
+  {
+    "id": "e76514189f34",
+    "title": "Ab initio study of collective dynamics in molten CuCl",
+    "authors": [
+      "T. Bryk",
+      "A. P. Seitsonen"
+    ],
+    "abstract": "arXiv:2612.38893v1 Announce Type: new \nAbstract: We report ab initio simulations and analysis of collective dynamics in molten CuCl at 773 K. Static and dynamic properties are compared from simulations with two different treatments of the exchange-correlation effects in the density functional theory-Kohn-Sham equations: by the generalized gradient approximation PBE and by a hybrid functional with screened exact exchange HSE06. Electron density of states shows practically a vanishing electronic gap with the PBE, while application of the hybrid exchange-correlation functional results in a small gap of $\\sim 0.2$ eV. Dispersion of acoustic and optic branches of collective excitations were obtained and compared for both approximations for exchange-correlation effects from analysis of time correlation functions using the approach of generalized collective modes.",
+    "url": "https://arxiv.org/abs/2612.38893",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.other"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.87,
+    "relevance_reason": "Ab initio molecular dynamics of molten CuCl with PBE and HSE06 exchange-correlation functionals, analyzing velocity time-correlation functions and collective modes — (a), (b) and (c) are all clearly satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "c415f951589a",
+    "title": "Molecular insights into the physics of poly(amidoamine)-dendrimer-based supercapacitors",
+    "authors": [
+      "Tarun Maity",
+      "Mounika Gosika",
+      "Tod A. Pascal",
+      "Prabal K. Maiti"
+    ],
+    "abstract": "arXiv:2210.12414v1 Announce Type: cross \nAbstract: Increasing the energy density in electric double layer capacitors (EDLCs), also known as supercapacitors, remains an active area of research. Specifically, there is a need to design and discover electrode and electrolyte materials with enhanced electrochemical storage capacity. Here, using fully atomistic molecular dynamics (MD) simulations, we investigate the performance of hyper-branched 'poly(amidoamine) (PAMAM)' dendrimer as an electrolyte and an electrode coating material in a graphene based supercapacitor. We investigate the performance of the capacitor using two different modeling approaches, namely the constant charge method (CCM) and the constant potential method (CPM). These simulations facilitated the direct calculation of the charge density, electrostatic potential and field, and hence the differential capacitance. We found that the presence of the dendrimer in the electrodes and the electrolyte increased the capacitance by about 65.25 % and 99.15 % respectively, compared to the bare graphene electrode based aqueous EDLCs. Further analysis revealed that these increases were due to the enhanced electrostatic screening and reorganization of the double layer structure of the dendrimer based electrolyte.",
+    "url": "https://arxiv.org/abs/2210.12414",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.stat-mech",
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Fully atomistic MD simulations of PAMAM dendrimer/graphene supercapacitors with constant-charge and constant-potential electrode methods directly compute double-layer structure and differential capacitance, satisfying (a), (b) classical MD, and (c) application to a real material system.",
+    "key_authors": []
+  },
+  {
+    "id": "66b5a3a783c9",
+    "title": "Does twist angle affect the properties of water confined inside twisted bilayer graphene?",
+    "authors": [
+      "Jeet Majumdar",
+      "Subhadeep Dasgupta",
+      "Soham Mandal",
+      "Mohd Moid",
+      "Manish Jain",
+      "Prabal K. Maiti"
+    ],
+    "abstract": "arXiv:2212.12278v1 Announce Type: cross \nAbstract: Graphene nanoslit pore is used for nanofluidic devices like water desalination, ion-selective channels, ionic transistors, sensing, molecular sieving, blue energy harvesting, and protein sequencing. It is a strenuous task to prepare nanofluidic devices because a small misalignment leads to a significant alteration in various properties of the devices. Here we focus on the rotational misalignment between two parallel graphene sheets. Using molecular dynamics simulation, we probe the structure and dynamics of monolayer water confined inside graphene nanochannels for a range of commensurate twist angles. With SPC/E and TIP4P/2005 water model, our simulations reveal the independence of equilibrium number density $(n \\sim 13 nm^{-2})$ for SPC/E and $(n \\sim 11.5 nm^{-2})$ for TIP4P/2005) across twists. Based on the respective densities of water models, the structure and dielectric constant are invariant of twist angles. The confined water structure at this shows square ice ordering for SPC/E water only. TIP4P/2005 shows ordering at the vicinity of a critical density $(n \\sim 12.5 nm^{-2})$. The average perpendicular dielectric constant of the confined water remains anomalously low ($\\sim 2$ for SPC/E and $\\sim 6$ for TIP4P/2005) for studied twist angles. We find that the friction coefficient of confined water molecules varies for small twist angles while becoming independent for twists greater than $5.1^{o}$. Our results indicate that small angular misalignment will not impair the dielectric properties of monolayer water within graphene slit-pore but can significantly influence its dynamics.",
+    "url": "https://arxiv.org/abs/2212.12278",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Classical MD with SPC/E and TIP4P/2005 water models probes structure, dielectric constant, and friction of water confined in twisted bilayer graphene nanochannels, satisfying (a) explicit atoms, (b) MD with classical force fields, and (c) application yielding physical insight.",
+    "key_authors": []
+  },
+  {
+    "id": "cb0351bd642e",
+    "title": "Freezing in flat monolayers of soft spherocylinders",
+    "authors": [
+      "Jaydeep Mandal",
+      "Henricus H. Wensink",
+      "Prabal K. Maiti"
+    ],
+    "abstract": "arXiv:2501.11952v1 Announce Type: cross \nAbstract: Lamellar or smectic phases often have an intricate intralamellar structure that remains scarcely understood from a microscopic viewpoint. In this work, we use molecular dynamics simulations to study the effect of volume exclusion and electrostatic repulsion on the phase transitions of a flat membrane of soft spherocylinders. With increasing rod packing, we identify nematic and solid phases and find that the nematic-crystal phase transition happens at a uniform packing fraction ($\\eta_c \\approx 0.82$), independent of the spherocylinder aspect ratio. This value is considerably higher than the well-known critical freezing transition of a hard disk fluid ($\\eta_c \\approx 0.7$) to which one could naively map a system of near-parallel rods with co-planar mass centers. We attribute this difference to a non-vanishing residual orientational entropy per rod. Our findings are corroborated by a simple theory based on a simple microscopic density functional theory of freezing of a two-dimensional rod fluid. Introduction of electrostatic interactions between the rods reduces the lateral compressibility of the monolayer fluid but keeps the positional order unhindered, which in turn maintains the packing fraction at the nematic-crystal transition. The strength of the orientational fluctuations of the individual rods in our membranes exhibits a density scaling that differs from 3D bulk smectics. Our findings contribute to a qualitative understanding of liquid crystal phase stability in strong planar confinement and engage with recent experimental explorations involving nanorods on 2D substrates.",
+    "url": "https://arxiv.org/abs/2501.11952",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.stat-mech",
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Explicit particle-resolved molecular dynamics of soft spherocylinders computing phase behaviour and orientational fluctuations: (a) explicit beads, (b) MD, (c) advances/applies simulation to understand 2D freezing — all satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "1f1480b9b10b",
+    "title": "Revisiting special quasirandom structures and small sets of ordered structures",
+    "authors": [
+      "Gus L. W. Hart",
+      "David Reith"
+    ],
+    "abstract": "arXiv:2612.37977v1 Announce Type: new \nAbstract: Special quasirandom structures (SQSs) model a random alloy with one small ordered cell. Small sets of ordered structures (SSOSs) model it with a few cells, each with a weight. Both are usually chosen by matching cluster correlations, because computing the energies of many candidate cells with density functional theory (DFT) has been too expensive. Universal machine-learned interatomic potentials (uMLIPs) now agree with DFT about as closely as two DFT databases agree with each other, and they are much cheaper. With two uMLIPs we computed the energies of about 70,000 ordered cells for each of 164 binary alloys and 1,100 alloys of three to five species (nearly 90 million cells in all), and fitted a cluster expansion to each alloy. We choose each SQS by its error in the energy over many alloys on the same lattice. For an alloy not used in the choice, a small SQS chosen this way has a typical error of 0.02 to 0.13 standard deviations of the alloy's formation energies, at compositions from $x = 1/8$ to $7/8$. It is at least as accurate as an SQS of the same size chosen by any of the correlation-based criteria we tried. Equal weights on a suitable set of correlation shells do as well on FCC and BCC, but the right set is not known in advance, and on HCP every set we tried is worse. For three to five species an SSOS is usually more accurate than one SQS, at a higher cost. We provide a library of recommended SQSs and SSOSs, with the error to expect for an untested alloy.",
+    "url": "https://arxiv.org/abs/2612.37977",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Universal MLIPs are used to evaluate energies of ~90 million explicitly enumerated ordered alloy cells and fit cluster expansions to select SQSs/SSOSs, satisfying (a) explicit atomic cells, (b) MLIP application/benchmarking and configurational energetics, and (c) advancing alloy structure modeling, with direct benchmarking against DFT-scale accuracy.",
+    "key_authors": []
+  },
+  {
+    "id": "846943dcfb23",
+    "title": "Symbolic collective variables for enhanced sampling",
+    "authors": [
+      "Rangsiman Ketkaew",
+      "Sachin Jog",
+      "Gonzalo Guillén-Gosálbez",
+      "Sandra Luber"
+    ],
+    "abstract": "npj Computational Materials, Published online: 23 December 2026; doi:10.1038/s41524-026-02423-0\nSymbolic collective variables for enhanced sampling",
+    "url": "https://www.nature.com/articles/s41524-026-02423-0",
+    "pdf_url": null,
+    "source": "npj Computational Materials",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Development of symbolic collective variables for enhanced sampling of molecular dynamics, directly advancing a free-energy/enhanced-sampling method and thus satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "f51222697fbc",
+    "title": "Global potential energy surface of the HNSi/HSiN system and quasi-classical and quantum dynamics of the Si + NH → H + SiN reaction",
+    "authors": [],
+    "abstract": "A global potential energy surface for the ground singlet state (X̃1A′) of Si–N–H is reported. It is based on 7792 MRCI(Q) energies extrapolated to the complete basis set limit, fitted with a root-mean-square deviation of 0.69 kcal mol−1 to an Aguado–Paniagua many-body expansion supplemented by switched asymptotic terms. These terms describe the N(S4) + SiH(a4Σ−) asymptote of the singlet N + SiH channel and the crossing between SiN(X2Σ+) and SiN(A2Π) in the H + SiN channel. The variational HNSi fundamentals agree with experiment within 8 cm−1, and the relative energies of the HNSi and HSiN isomers and of the isomerization transition state agree with CCSD(T) focal-point values within 1 kcal mol−1. Quasi-classical trajectories for Si + NH(v = 0, j = 0) → H + SiN at translational energies of 0.05–15 kcal mol−1 show a barrierless, capture-like reaction through an HNSi complex that lives 2–3 ps up to 5 kcal mol−1. The products are scattered symmetrically forward and backward, the SiN rotational distributions agree with phase-space theory, and SiN is formed vibrationally hotter than this statistical prediction at low energies. At 300 K, the rate constant, corrected for zero-point leakage (intermediate vibrational energy quantum mechanical threshold), is 4.5 × 10−11 cm3 s−1 and hardly changes when NH is rotationally thermalized. Quantum reactive scattering calculations for J = 0 show dense resonances; averaged over energy, they agree with the quasi-classical probabilities at small impact parameters, yet they give a broad, nearly statistical SiN vibrational distribution instead of an inverted one.",
+    "url": "https://pubs.aip.org/aip/jcp/article/165/24/244301/3410995/Global-potential-energy-surface-of-the-HNSi-HSiN",
+    "pdf_url": null,
+    "source": "J. Chem. Phys.",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "Builds a global MRCI-based potential energy surface and runs quasi-classical trajectories and quantum reactive scattering for Si+NH, satisfying (a) explicit atoms, (b) ab initio PES + trajectory dynamics, and (c) an application/method advance.",
+    "key_authors": []
+  },
+  {
+    "id": "cba94961c7d9",
+    "title": "Phase behaviour and defect structure of soft rods on a sphere",
+    "authors": [
+      "Jaydeep Mandal",
+      "Hartmut L\\\"owen",
+      "Prabal K. Maiti"
+    ],
+    "abstract": "arXiv:2510.27201v1 Announce Type: cross \nAbstract: Using particle-resolved molecular-dynamics simulations, we compute the phase diagram for soft repulsive spherocylinders confined on the surface of a sphere. While crystal (K), smectic (Sm), and isotropic (I) phases exhibit a stability region for any aspect ratio of the spherocylinders, a nematic phase emerges only beyond a critical aspect ratio lying between 6.0 and 7.0. As required by the topology of the confining sphere, the ordered phases exhibit a total orientational defect charge of +2. In detail, the crystal and smectic phases exhibit two +1 defects at the poles, whereas the nematic phase features four +1/2 defects which are connected along a great circle. For aspect ratios above the critical value, lowering the packing fraction drives a sequence of transitions: the crystal melts into a smectic phase, which then transforms into a nematic through the splitting of the +1 defects into pairs of +1/2 defects that progressively move apart, thereby increasing their angular separation. Eventually, at very low densities, orientational fluctuations stabilize an isotropic phase. Our simulations data can be experimentally verified in Pickering emulsions and are relevant to understand the morphogenesis in epithelial tissues.",
+    "url": "https://arxiv.org/abs/2510.27201",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.stat-mech",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Particle-resolved MD simulations of soft repulsive spherocylinders on a sphere to map the phase diagram and defect structure: (a) explicit particles, (b) MD, (c) system-level application — all satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "8612de1e2a0e",
+    "title": "All-Electron Single-Atom Reference Correction for Absolute Transition Energies in Fixed-Reference PAW-XCH Calculations",
+    "authors": [
+      "Yinan Wang",
+      "Teruyasu Mizoguchi"
+    ],
+    "abstract": "arXiv:2608.09216v3 Announce Type: replace \nAbstract: Core-loss transition energies combine an atomic core reference with a material-dependent response that governs chemical shifts. Because the Vienna Ab initio Simulation Package (VASP) uses one fixed projector-augmented-wave (PAW) dataset for both ground and core-excited occupations, its raw axis retains the ground-state atomic zero and omits the all-electron reference change accompanying core-hole formation. We restore this missing contribution by combining a self-consistent spherical all-electron single-atom reference, the VASP one-center core-reference shift, and a residual correction containing the isolated full core-hole shift and a Makov-Payne image-charge correction. Incorporating a spin-polarized core hole via broken-symmetry and triplet supercells and spin-resolved atoms, together with a self-consistent r^2 SCAN all-electron atomic correction, places solid-state K edges onto an absolute energy axis without empirical alignment. These additions remove the large systematic overestimate of spin-unpolarized PBE and bring representative K-edge energies into close agreement with experiment. Independent benchmarks against CASTEP, WIEN2k, and PySCF validate the atomic solver and the complete workflow across atoms and small molecules. For a fixed element, edge, and core-hole scheme, the atomic terms cancel and chemical shifts reduce to the singlet supercell double difference. At the Al and Si L_2,3 edges, GW-type datasets overcome the missing d channel of standard datasets and recover the experimental peak sequence under a scalar L_2 reference, though with larger residual offsets than at the K edges.",
+    "url": "https://arxiv.org/abs/2608.09216",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "All-electron single-atom reference correction plus PAW-XCH supercell/core-hole DFT workflow for absolute core-loss transition energies; it satisfies all: (a) explicit atoms and periodic supercells, (b) DFT/PAW electronic-structure method development, and (c) methodological advance.",
+    "key_authors": []
+  },
+  {
+    "id": "76ee97087c5f",
+    "title": "Spindrift: Learning quantum degeneracy from thermal purity in restricted path integral Monte Carlo",
+    "authors": [
+      "Jarvist Moore Frost"
+    ],
+    "abstract": "arXiv:2607.29590v3 Announce Type: replace \nAbstract: Restricted path integral Monte Carlo (RPIMC) sidesteps the exponential Fermion sign problem by confining worldlines within nodal regions of a trial density matrix, thereby recovering polynomial scaling at the cost of a fixed-node error. Here we introduce \\textsc{Spindrift}: a neural variational density matrix method that learns the many-body density matrix on the fly, minimising a pointwise regularised Bloch residual over sampled RPIMC paths. At infinite temperature, kinetic energy dominates and the heat kernel is exact; from this anchor we cool the model along an imaginary-time curriculum to learn quantum correlations as successive thermal corrections. A permutation-equivariant continuous normalising flow supplies quasiparticle backflow to a heat-kernel Slater determinant, modulated by a symmetric Jastrow factor. Exact Fermionic antisymmetry and $R \\leftrightarrow R'$ symmetry are guaranteed throughout training. In two-dimensional spin-polarised quantum dots, \\textsc{Spindrift} matches available PIMC benchmarks at high temperature and up to the $N = 10$, $\\beta = 1$ sign wall. Pushing into deep degeneracy (down to $\\beta = 8$) where direct sampling fails, it variationally outperforms harmonic-oscillator trial nodes, tracks zero-temperature FermiNet ground states, and resolves concentric Wigner-shell crystallisation. Because the network weights are independent of $N$, a model trained solely on $N = 6$ transfers zero-shot to $N = 10$. Without architectural change, the method extends cleanly to open shells, double-well and quartic confinements, and three-dimensional traps.",
+    "url": "https://arxiv.org/abs/2607.29590",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.dis-nn"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Restricted path-integral Monte Carlo with a learned variational density matrix (normalizing flow + Jastrow) on explicit electron coordinates in quantum dots — genuine path-integral quantum simulation method development and application, satisfying (a), (b) and (c).",
+    "key_authors": []
+  },
+  {
+    "id": "dcbc966da896",
+    "title": "RGST-ΔSCF: Response-Guided Construction and Tracking of Excitation-energy-Resolved states along surface Reaction Pathways",
+    "authors": [
+      "Mengru Li",
+      "Hao Wang",
+      "Hui Yin"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15008182/v4",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 4,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Title indicates a ΔSCF/response-guided DFT method for excited states along surface reaction pathways, satisfying (a) explicit atoms, (b) DFT/pathway methodology, and (c) method advancement.",
+    "key_authors": []
+  },
+  {
+    "id": "c0074f4769c8",
+    "title": "Molecular dynamics analysis of damage evolution in SiC ceramic nanogrinding under indenters with irregular geometries",
+    "authors": [],
+    "abstract": "We used molecular dynamics to compare damage during 6H-SiC nanogrinding with spherical, cylindrical and quadrangular prismatic diamond indenters. The Vashishta potential describes interactions within SiC, and the Erhart–Albe parameterisation of the Tersoff potential describes interactions within the diamond and at the indenter–workpiece interface. The force histories showed initial contact, rapid loading and stable grinding. For the spherical, cylindrical and prismatic indenters, respectively, the mean tangential forces were 684.80, 694.36 and 725.01 nN, and the mean normal forces were 582.53, 432.38 and 809.53 nN. The corresponding ratios of mean tangential to mean normal force were 1.176, 1.606 and 0.896. The cylindrical indenter had the largest ratio, primarily because it had the lowest mean normal force. The spherical indenter produced a grinding zone with a rounded end. The prismatic indenter produced the highest reported mean equivalent stress in the defect region, 28.46 GPa. These differences link indenter geometry to the distribution of load and damage under the simulated conditions.",
+    "url": "https://pubs.rsc.org/cp/article/doi/10.1039/d6cp02678h/1395850/Molecular-dynamics-analysis-of-damage-evolution-in",
+    "pdf_url": null,
+    "source": "PCCP",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Classical molecular dynamics of 6H-SiC nanogrinding using the Vashishta and Tersoff potentials with explicit atoms, satisfying (a), (b) and (c) as an MD application study.",
+    "key_authors": []
+  },
+  {
+    "id": "529610f60f27",
+    "title": "All-electron reconstruction for multireference calculations in plane-wave DFT",
+    "authors": [
+      "Luca Righetti",
+      "Nicola Marzari"
+    ],
+    "abstract": "arXiv:2612.38986v1 Announce Type: cross \nAbstract: Quantum embedding methods provide an effective framework for describing strongly correlated localized states, such as defects in solids. A key requirement of these approaches is the construction of an accurate local many-body Hamiltonian. In this work, we develop a general framework for constructing all-electron Hamiltonians in a localized Wannier-like basis directly from plane-wave density-functional theory calculations within the projector augmented-wave (PAW) formalism. We provide both the one-body and two-body matrix elements required for multireference calculations and demonstrate the importance of the all-electron reconstruction provided by PAW for obtaining quantitatively reliable local Coulomb interactions. As a validation, we perform multireference calculations for the excitation energies of atoms and diatomic molecules, comparing the results with all-electron complete active space configuration interaction calculations in a Gaussian basis. The excitation energies obtained from the PAW Hamiltonian agree with the all-electron references to within a few tens of meV, an order of magnitude better than those obtained from norm conserving pseudopotentials. These results establish the present formalism as a robust foundation for constructing all-electron Hamiltonians for future quantum embedding calculations in extended systems.",
+    "url": "https://arxiv.org/abs/2612.38986",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "DFT/PAW-based construction of all-electron local many-body Hamiltonians for quantum embedding and multireference calculations: (a) explicit atomistic electronic structure, (b) DFT method development + embedding theory, (c) methodological advance — satisfied.",
+    "key_authors": []
+  },
+  {
+    "id": "162b04bb9ace",
+    "title": "jQMC: A JAX-based ab initio quantum Monte Carlo package designed for GPU-accelerated computing",
+    "authors": [
+      "Kousuke Nakano",
+      "Michele Casula"
+    ],
+    "abstract": "arXiv:2607.13781v2 Announce Type: replace \nAbstract: We present jQMC, a Python-based computational package for {\\it ab initio} Quantum Monte Carlo (QMC) simulations, designed for modern GPU-accelerated computing environments. jQMC implements two well-established QMC algorithms: Variational Monte Carlo (VMC) and the lattice-regularized variant of Diffusion Monte Carlo (LRDMC). The employed wave function is a Jastrow factor combined with the antisymmetrized geminal power with spin-singlet and spin-triplet pairings, which contains the single Slater determinant as its special lowest-rank case. The wave function can be initialized from external Hartree-Fock/Density Functional Theory calculations through the TREX-IO library (a common wave-function format across electronic-structure packages) and optimized by stochastic reconfiguration and linear-method energy minimization. One of the prominent features of jQMC is its use of JAX, which enables automatic differentiation for wave function optimization and atomic force calculations, and allows the main QMC algorithms to be Just-In-Time (JIT) compiled and portable across CPU and GPU. jQMC is vectorized over walkers at the top level of the QMC algorithms, providing efficient intra-GPU~(CPU) vectorization. The multi-GPU~(CPU) parallelization is also supported through MPI and JAX sharding. To assess the practical performance of this implementation, we benchmarked jQMC performance on NVIDIA GPUs (A100 and H100) and analyzed CUDA kernels. For the test cases analyzed here, with system sizes up to 160 electrons, the current version of jQMC is faster than TurboRVB, a Fortran90 code implementing the same algorithms and wave functions, once jQMC is run on GPUs. In terms of wall-time, the gain can reach an order of magnitude for VMC, while it is more moderate for LRDMC.",
+    "url": "https://arxiv.org/abs/2607.13781",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "jQMC is an ab initio VMC/LRDMC package computing energies and atomic forces for explicit atomic systems with GPU acceleration, clearly satisfying (a), (b) and (c) as atomistic simulation method/software development.",
+    "key_authors": []
+  },
+  {
+    "id": "d0fb9fb3569e",
+    "title": "Analytically Compiled Fast Force Fields for Molecular Dynamics",
+    "authors": [
+      "Boyu Wu"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014808/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Analytically compiled fast force fields for molecular dynamics is classical force-field/MD implementation development on explicit atomic systems, directly satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "7833166ad843",
+    "title": "Facet Selective Adsorption and Mobility of Anthracene Based Nanocars on Gold Surfaces",
+    "authors": [
+      "Kush Kumar",
+      "Miteshkumar Moirangthem",
+      "Santosh Kumar Meena"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15008484/v2",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 2,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "Adsorption and mobility of anthracene-based nanocars on Au facets implies atomistic MD/DFT on explicit surfaces, satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "343b6996a9a8",
+    "title": "Biophysical Gating and Molecular Dynamics for RNA Folding",
+    "authors": [
+      "Jiaqi Wang"
+    ],
+    "abstract": "",
+    "url": "https://doi.org/10.26434/chemrxiv.15014839/v1",
+    "pdf_url": null,
+    "source": "ChemRxiv",
+    "categories": [],
+    "published": "2026-12-23",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "RNA folding with molecular dynamics and biophysical gating satisfies (a) explicit atomistic RNA/ions, (b) MD, and (c) application to folding.",
+    "key_authors": []
+  },
+  {
+    "id": "cd69ff650514",
+    "title": "First-principles prediction of ambient-pressure high-temperature superconductivity in cubic Li 3 MH 8  hydrides",
+    "authors": [],
+    "abstract": "Hydrogen-rich compounds are promising candidates for high-temperature superconductivity, but most of the reported hydride superconductors require high external pressures. Here, we investigate the structural stability, electronic properties, chemical bonding, lattice dynamics, and superconductivity of cubic Li3MH8 under ambient pressure using first-principles calculations and density functional perturbation theory. The results indicate that Li3MH8 (M = Al, Ir, and Rh) compounds adopt the Pm3̄m structure and satisfy the mechanical and dynamical stability criteria. AIMD simulations further suggest that these structures exhibit relatively stable behavior over the investigated 5 ps timescale at 300 K. They are metallic, with the electronic states near the Fermi level primarily derived from H and M atoms. Weakly dispersive bands and van Hove-like features create favorable conditions for electron–phonon interactions. Bader charge, electron localization function, and crystal orbital Hamilton population analyses reveal predominantly ionic Li–H interactions, significant M–H bonding, and negligible H–H interactions. All three compounds exhibit strong electron–phonon coupling under ambient pressure. The calculated electron–phonon coupling constants (λ) are 1.7, 1.4, and 1.8 for Li3AlH8, Li3IrH8, and Li3RhH8. Using the full Allen–Dynes equation with μ* ranging from 0.10 to 0.14, the corresponding superconducting transition temperatures are estimated to be 44–51 K, 64–74 K, and 77–88 K, respectively. Li3RhH8 exhibits the highest critical temperature due to the strongest electron–phonon coupling combined with a relatively high logarithmic average phonon frequency. These results identify Li3RhH8 as a promising ambient-pressure hydrogen-rich superconductor.",
+    "url": "https://pubs.rsc.org/cp/article/doi/10.1039/d6cp03992h/1395766/First-principles-prediction-of-ambient-pressure",
+    "pdf_url": null,
+    "source": "PCCP",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "version": null,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "First-principles DFT/DFPT study of hydride superconductors including phonons, electron-phonon coupling and AIMD stability runs on explicit atomic structures, satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "3d7edc728a7e",
+    "title": "Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks",
+    "authors": [
+      "Francisco A. Delesma",
+      "Moritz Leucke",
+      "Patrick Rinke",
+      "Dorothea Golze"
+    ],
+    "abstract": "arXiv:2612.39362v1 Announce Type: new \nAbstract: Canonical implementations of the random phase approximation (RPA) in electronic structure theory scale as $\\mathcal{O}(N^4)$ with system size $N$, limiting practical calculations to a few hundred atoms. In this work, we present a low-scaling RPA implementation for finite systems within the numeric atom-centered orbital framework based on the space-time method and the real-space resolution of the identity (RI-RS). To generate the real-space grids required by the RI-RS approximation, we introduce a new automated framework based on active-learning that produces compact and transferable grids for any localized basis set. The accuracy of the implementation is assessed using the Thiel test set, comprising 28 small organic molecules, as well as large finite clusters up to a few hundred atoms in size. The low-scaling RPA energies agree with the canonical reference with mean absolute errors below 0.025~meV per electron for total energies and below 1.30~meV for atomization energies. The computational performance is evaluated on one-, two-, and three-dimensional finite model systems of more than 1000 atoms using triple-$\\zeta$ quality basis sets, confirming the expected $\\mathcal{O}(N^3)$ scaling in all cases. Strong scaling is demonstrated up to $\\sim$50,000 CPU cores, and GPU acceleration is assessed on a state-of-the-art exascale supercomputer. Using non-periodic bilayer models of the covalent organic framework COF-1, we provide low-scaling RPA reference energies for interlayer interactions and stacking energetics against which dispersion-corrected density functional theory methods are assessed.",
+    "url": "https://arxiv.org/abs/2612.39362",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "A low-scaling RPA (post-Hartree-Fock) implementation with automated RI real-space grids is benchmarked on Thiel molecules and applied to >1000-atom COF models, satisfying (a) explicit atoms, (b) post-HF/electronic-structure method development, and (c) method advance with energetic validation.",
+    "key_authors": []
+  },
+  {
+    "id": "f79cd0d134d1",
+    "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl$_2$",
+    "authors": [
+      "Juan M. Florez",
+      "Luis Alvarez-Thon",
+      "Cristian Mill\\'an",
+      "Sanber Vizcaya",
+      "Eric Su\\'arez Morell"
+    ],
+    "abstract": "arXiv:2612.39506v1 Announce Type: new \nAbstract: Bulk NbOCl$_2$ is a polar and chiral van der Waals ferroelectric whose handedness is selected by its in-plane polarization, and which coexists at room temperature with a centrosymmetric antipolar phase. How this chirality is expressed in the angular momentum of its phonons, and what controls it, remain open. We use first-principles harmonic lattice dynamics with two exchange-correlation and dispersion schemes to calculate this angular momentum along the polar axis. We find that (i) at the midpoint of the polar line it requires the coupling between layers, since it vanishes when the interlayer force constants are removed, and a constrained 3% compression of the stack increases its three low-frequency sums by 50-70%; (ii) its sign follows the product of two independent binary structural variables, the polarization and the stacking sense of the Nb-Nb pairs, while a four-layer cell mixing both senses lies only 0.06-0.07 meV per formula unit above the uniform stack and is polar but, in its ideal symmetry, achiral; (iii) the sums over groups of branches separated by gaps, $\\sim10^{-2}\\hbar$, are the first-order response of a nonchiral lattice to the inversion-odd part of the force constants and agree between the two schemes at the midpoint, whereas single modes carry on average a few percent of the capacity of those groups, near $\\hbar$, and reach a few tenths of $\\hbar$ only near crossings ($0.34\\hbar$ at a commensurate point); (iv) the angular momentum redistributed across the gap at 200 cm$^{-1}$ is approximately proportional to the polarization along the sampled path; and (v) in the antipolar phase it is hidden, and the double chain with the handedness of the polar crystal carries sums of only 9-25% of the polar ones, with the opposite sign below 200 cm$^{-1}$. In a linear superposition model this is consistent with a substantial contribution induced on each polar unit by its neighbors.",
+    "url": "https://arxiv.org/abs/2612.39506",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "First-principles (DFT) harmonic lattice dynamics of explicit NbOCl2 crystal cells, computing interlayer force constants and phonon angular momentum; (a) and (b) are satisfied via DFT force-constant calculations and (c) via interpretation of chiral phonons in a real material.",
+    "key_authors": []
+  },
+  {
+    "id": "4bcf99392159",
+    "title": "Thermodynamic Geometry of Harmonically Trapped Interacting Particles: Persistence of Single-Particle Optimal Protocol Structure Towards the Many-Body Limit",
+    "authors": [
+      "Hana Mir",
+      "Michael DeWeese"
+    ],
+    "abstract": "arXiv:2612.38312v1 Announce Type: new \nAbstract: We study the thermodynamic geometry of many Lennard-Jones interacting overdamped Brownian particles in a two-dimensional harmonic trap, with control parameters trap stiffness $k$ and inverse temperature $\\beta$. Using molecular dynamics simulations, we compute the friction tensor, which defines a cost metric over the space of control parameters, for a population of interacting particles in the liquid phase. We find that the friction tensor remains nearly degenerate for all particle numbers, $N$, studied. We show that breaking this degeneracy would require a substantially higher interaction strength or a much lower temperature, which would place the system outside the accessible liquid regime. We also find that the thermodynamically active direction ({\\em i.e.}, the direction of travel that results in the greatest dissipation) in $(k,\\beta)$ space is determined by the trap geometry rather than the interactions, and is essentially $N$-independent. Our results imply that optimal finite-time protocols for harmonically trapped Lennard-Jones particles in the liquid phase are well approximated by the single-particle result for the $N$ values considered, and could persist in larger systems.",
+    "url": "https://arxiv.org/abs/2612.38312",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.stat-mech"
+    ],
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-24",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "Classical molecular dynamics of Lennard-Jones particles in a harmonic trap computing friction tensors in thermodynamic-geometry space — explicit atoms with a pairwise potential, MD methodology and a physical result, satisfying (a), (b) and (c).",
+    "key_authors": []
+  }
+]
