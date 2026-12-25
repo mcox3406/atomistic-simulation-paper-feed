@@ -1,0 +1,428 @@
+[
+  {
+    "id": "6bd39bd9ff5c",
+    "title": "Data-Centric Reward Model Debiasing via Annotation Auditing",
+    "authors": [
+      "Lijinghua Zhang",
+      "Sixing Lu",
+      "Ge Li",
+      "Tian Xie",
+      "Hengrui Cai",
+      "Rui Song"
+    ],
+    "abstract": "arXiv:2612.40318v1 Announce Type: cross \nAbstract: Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting. Such biases can propagate into learned rewards and contribute to reward hacking. While multi-aspect feedback offers finer-grained supervision and has been shown to improve reward-model robustness, it does not by itself eliminate biases in the annotation process. We further exploit the structure of multi-aspect feedback to audit annotation faithfulness using \\textbf{Annotation Predictive Contrast} (AP-Contrast), the reduction in label prediction loss achieved by conditioning on the evaluation rubric. We calibrate and convert these contrasts into normalized weights for reward-model training. Extensive experiments show that reweighting weakens associations between learned rewards and multiple superficial response attributes, with aspect-dependent reductions that suggest sensitivity to the evaluation criterion. The resulting reward models also show improved robustness to misleading response cues while maintaining or improving general judging accuracy.",
+    "url": "https://arxiv.org/abs/2612.40318",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Tian Xie",
+    "key_authors": [
+      "Tian Xie"
+    ]
+  },
+  {
+    "id": "4aa97b031aca",
+    "title": "Synthesis and Structure of Sc(II) N‐Heterocyclic Carbene and Carbene Carbonyl Complexes",
+    "authors": [
+      "Jonah P. Stiel",
+      "Eric Ma",
+      "Vivian J. Yuen",
+      "Thomas N. Pennella",
+      "Ellie K. Byun",
+      "Joseph W. Ziller",
+      "Filipp Furche",
+      "William J. Evans"
+    ],
+    "abstract": "Angewandte Chemie International Edition, EarlyView.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6921386?af=R",
+    "pdf_url": null,
+    "source": "Angew. Chem.",
+    "categories": [],
+    "published": "Wed, 23 Dec 2026 19:12:32 -0800",
+    "version": null,
+    "added_date": "2026-12-25",
+    "category": "Atomistic Applications",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: Filipp Furche",
+    "key_authors": [
+      "Filipp Furche"
+    ]
+  },
+  {
+    "id": "f153b6f1af80",
+    "title": "Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition",
+    "authors": [
+      "Justin Provazza",
+      "Peder Lyngby",
+      "Alireza Marefat Khah",
+      "Christoffer Egeberg",
+      "Alexis Hocken",
+      "Joshua Goings",
+      "Luning Zhao",
+      "Martin Roetteler",
+      "S{\\o}ren Smidstrup",
+      "Chi Chen"
+    ],
+    "abstract": "arXiv:2612.40116v1 Announce Type: new \nAbstract: Machine-learned force fields enable atomistic simulation at scale but inherit accuracy limitations from their training data. Quantum simulation can contribute high accuracy labels for challenging electronic structure cases. However, QPU throughput may limit its ability to cover the configuration space required for reactive molecular simulation. Here, we triage configurations for targeted reference calculations and use a multifidelity machine learning framework to combine sparse high fidelity energies, including QC-AFQMC energies obtained with trial states prepared on a QPU, with dense DFT energies and forces. We integrate the multifidelity model with QuantumATK to allow high-throughput exploration of reaction networks based on molecular dynamics simulations. As a case in point, we explore methyl and hydrogen transfer steps in a trimethylaluminum (TMA)-ozone reaction network that is relevant to alumina atomic layer deposition. Relative to a model trained on DFT data, the hybrid multifidelity model lowers the methyl transfer barrier by 1.49 kcal/mol and raises the hydrogen transfer barrier by 7.23 kcal/mol at a finite temperature of 500 K. By integrating QPU reference generation with GPU computing for model training and atomistic simulation, the workflow connects sparse quantum simulation data to predictions that require tens of billions of energy and force evaluations for the explored reaction steps.",
+    "url": "https://arxiv.org/abs/2612.40116",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph",
+      "quant-ph"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 0.9,
+    "relevance_reason": "Multifidelity machine-learned force field combining sparse QPU QC-AFQMC labels with dense DFT energies/forces, integrated in QuantumATK for finite-temperature MD of TMA-ozone ALD reaction networks: (a) satisfied (explicit atoms), (b) satisfied (MLIP development + MD), (c) satisfied (barrier predictions for a real reaction network).",
+    "key_authors": []
+  },
+  {
+    "id": "b42867b03a5c",
+    "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
+    "authors": [
+      "Suman Chabri",
+      "Gautam Anand"
+    ],
+    "abstract": "arXiv:2612.40392v1 Announce Type: new \nAbstract: The vast configurational space of high-entropy alloys makes it difficult to identify energetically favorable atomic arrangements and determine how local chemical ordering affects alloy stability. Machine-learned interatomic potentials (MLIPs) reduce the cost of evaluating configurational energies relative to first-principles calculations, but efficient sampling remains essential. We combine a tabulated Gaussian approximation potential (tabGAP) with a diversity-aware Genetic Algorithm-Based Atomistic Sampling Protocol (GAASP) to explore the potential energy landscape of the refractory MoNbTaVW high-entropy alloy. Within a prescribed energy window, GAASP ranks configurations by novelty to promote diversity while maintaining selection pressure toward lower energies. Under equal computational budgets, diversity-aware GAASP reaches low-energy configurations faster and identifies more symmetry-inequivalent low-energy structures than either energy-only GAASP or random sampling. We also examine how the sampling strategy affects the performance of variational autoencoders (VAEs) trained on the resulting datasets. Direct relaxation with tabGAP confirms that the VAE trained on diversity-aware GAASP data generates more previously unseen low-energy configurations at the prescribed composition than VAEs trained on the other datasets. These configurations expand coverage of previously identified low-energy regions, although none falls below the minimum energy found during evolutionary sampling. These results show that diversity-aware sampling improves both the efficiency of low-energy structure searches and the utility of the resulting datasets for generative modeling of chemically disordered alloys.",
+    "url": "https://arxiv.org/abs/2612.40392",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Materials Discovery & High-Throughput",
+    "relevance_score": 0.9,
+    "relevance_reason": "Combines a tabGAP MLIP with genetic and VAE sampling plus relaxation of explicit alloy configurations, satisfying (a), (b), and (c) through MLIP-driven atomistic structure search.",
+    "key_authors": []
+  },
+  {
+    "id": "9497930e6a70",
+    "title": "Lattice-preserving polarization rotation in $\\beta''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+    "authors": [
+      "Rong-Hao Shi"
+    ],
+    "abstract": "arXiv:2612.41092v1 Announce Type: new \nAbstract: A direct current along the layers of ferroelectric $\\beta''$-In$_2$Se$_3$ rotates its polarization, creates sliding faults and finally turns the crystal amorphous. Which part of the crystal yields first, and whether the lattice is damaged at that stage, remains unclear. We study this first step with density functional theory and with molecular dynamics based on a machine-learning potential validated for this phase. We apply an in-plane electric field or slide the layers past each other, and we compare the free crystal with one whose central Se atoms are held in place. The uniform polar state assigned to the experiment is a saddle point between two states with alternately tilted polarization. When these atoms are held, the energy dissipated in each sliding period disappears, and the barrier for sliding along $\\langle 11\\bar{2}0\\rangle$ rises. Under both drives, the central Se atoms move first and the polarization rotates, while the In lattice remains ordered at and above the drives that turn the polarization. Locking the central Se atoms to the neighboring In planes removes most of the work done by the field, and the lattice still remains ordered. In a defect-free crystal under uniform drive, polarization rotation in $\\beta''$-In$_2$Se$_3$ therefore precedes damage to the lattice and leaves the lattice intact.",
+    "url": "https://arxiv.org/abs/2612.41092",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.mes-hall"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.9,
+    "relevance_reason": "DFT plus machine-learned-interatomic-potential molecular dynamics of beta''-In2Se3 under electric field and interlayer sliding; explicitly satisfies (a), (b) and (c) as an MLIP-driven atomistic simulation study.",
+    "key_authors": []
+  },
+  {
+    "id": "3cb89092fb58",
+    "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+    "authors": [
+      "Neel Misciasci",
+      "Lars van Dorf",
+      "Andreas Triantafyllopoulos",
+      "Ioannis Kouroudis"
+    ],
+    "abstract": "arXiv:2612.41086v1 Announce Type: new \nAbstract: Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction. A key limitation, however, is poor extrapolation beyond the training distribution. Most models are trained for a single task on a single dataset, while the few truly general models are highly complex and require vast training datasets. This strategy works for well-established materials but breaks down for novel ones, where data are scarce and behaviour may differ substantially from known systems. Here we present DAIMON (Domain Adapted Invariant Molecular Observables Network), a data-efficient framework that uses domain adaptation to learn domain-invariant molecular representations, enabling generalization to unseen molecules. We demonstrate DAIMON on two distinct tasks: charge transfer integral prediction and molecular energy and force prediction. In both, DAIMON significantly outperforms the equivalent unadapted network. Notably, the unadapted MACE baseline fails to generalize to unseen molecules, whereas DAIMON reduces its energy errors on them by up to an order of magnitude. This is of high significance because machine-learned interatomic potentials (MLIPs) are central to materials discovery, yet typically must be retrained for each new material family",
+    "url": "https://arxiv.org/abs/2612.41086",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 0.88,
+    "relevance_reason": "DAIMON develops domain-adapted transfer learning for machine-learned interatomic potentials, improving MACE energy and force predictions on unseen molecules; (a)-(c) are satisfied via explicit atomistic representations and MLIP training/benchmarking.",
+    "key_authors": []
+  },
+  {
+    "id": "cbfbb41c2d0b",
+    "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
+    "authors": [
+      "Rann Shikler",
+      "Menahem Krief",
+      "Yinon Ashkenazy"
+    ],
+    "abstract": "arXiv:2612.40667v1 Announce Type: new \nAbstract: Finite-temperature elastic constants connect an interatomic potential to the mechanical response of a crystalline alloy. They also probe the curvature of the potential-energy surface, where recent benchmarks find the largest errors of machine-learned potentials. The standard method strains the crystal several times and fits the stress or energy response. We instead obtain the full elasticity tensor from a single equilibrium trajectory of the unstrained crystal. An open-source molecular-dynamics code implements this estimator for embedded-atom-method (EAM) alloys in the NVT and NPT ensembles, using time-reversible, measure-preserving Nos\\'e-Hoover-chain integrators. The recommended workflow fixes the zero-pressure volume in an NPT run and then computes the full tensor in NVT. For any number of components, the EAM pressure tensor, Born elastic constants, and configurational temperature are given in closed form. The implementation is verified against LAMMPS for binary Cu-Zn and ternary Ni-Al-Co alloys. The estimator is exact for a given potential and free of strained configurations and fitting. The computational cost scales approximately linearly with system size. On $\\alpha$-brass, the calculated elastic moduli reproduce the measured composition and temperature trends for 0-30 at.% Zn between 5 and 300 K, and agree with zero-temperature reference values for ordered Cu-Zn structures. Replica studies place the statistical scatter of the NVT estimator at a few tenths of a percent at 300 K and at most about 2% at 30 at.% Zn and 800 K, well below the $\\sim$10% deviation from experiment; the comparison is therefore limited by the potential, not by sampling. Paired kinetic and configurational temperatures provide a runtime consistency check on the forces.",
+    "url": "https://arxiv.org/abs/2612.40667",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Molecular Dynamics & Sampling",
+    "relevance_score": 0.88,
+    "relevance_reason": "Develops and validates an MD estimator for EAM alloy elastic constants from explicit-atom trajectories, satisfying (a), (b), and (c) via classical force-field/MD methodology.",
+    "key_authors": []
+  },
+  {
+    "id": "adacecd9bc92",
+    "title": "Generative AI-Driven Discovery of Metal Phosphide Semiconductors for Photovoltaics and Thermoelectrics",
+    "authors": [
+      "Benhao Zhu",
+      "Muhammad Faizan",
+      "Zewei Li",
+      "Wenshuo Li",
+      "Feifei Ren",
+      "Jiahao Xie",
+      "Lijun Zhang"
+    ],
+    "abstract": "arXiv:2606.10251v2 Announce Type: replace \nAbstract: Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. Because DPA3 atomic descriptors naturally distinguish phosphorus bonding motifs, searching the descriptor neighborhood of known semiconductors recovers 21 additional stable semiconductors missed by the initial phonon screen and improves semiconductor yields in targeted generation. Functional screening alongside known phases identifies 31 photovoltaic and 18 thermoelectric candidates, including eight new structures each, such as direct-gap RbZnP, layered ACdP (A = K, Rb, Cs), Sr$_3$AlP$_3$, multi-valley n-type NaMg$_4$P$_3$, and low-thermal-conductivity p-type KPAu$_2$. Electronic-structure analysis traces their optical absorption and carrier transport to the asymmetric band edges of electron-balanced metal-phosphorus frameworks, providing concrete targets for synthesis.",
+    "url": "https://arxiv.org/abs/2606.10251",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-25",
+    "category": "Materials Discovery & High-Throughput",
+    "relevance_score": 0.88,
+    "relevance_reason": "Generative crystal search (prototype substitution + MatterGen) coupled to a fine-tuned DPA3 machine-learned interatomic potential for relaxation/phonon stability and DFT validation, satisfying (a), (b) and (c) as MLIP-driven structure prediction and property screening.",
+    "key_authors": []
+  },
+  {
+    "id": "8ab141378b05",
+    "title": "Volume relaxation through non-affine modifier reorganization in sodium silicate glasses",
+    "authors": [
+      "Masahiro Shimizu",
+      "Yuya Hamada",
+      "Kazutaka Hayashi",
+      "Satoshi Yoshida",
+      "Shingo Urata"
+    ],
+    "abstract": "arXiv:2612.40578v1 Announce Type: new \nAbstract: We investigated cooling-rate-dependent volume relaxation in NS2 (Na2O-2SiO2) and NS3 (Na2O-3SiO2) sodium silicate glasses using molecular dynamics simulations. Glass volume decreased as the cooling rate was reduced from 10 to 0.02 K/ps. Na- and non-bridging-oxygen (NBO)-centered Voronoi regions accounted for 98.2% of the total contraction in NS2 and 85.0% in NS3. Here, CN(A-B) denotes the average number of B atoms coordinated to an A atom. CN(NBO-Na) was associated with the combined Na- and NBO-centered volume (R^2 = 0.738 for NS2 and 0.838 for NS3). Including CN(BO-Na) increased R^2 to 0.820 and 0.904, respectively. After isotropic scaling to a common reference volume, Na-Na and NBO-NBO correlations showed cooling-rate-dependent changes. In NS3, the affine-referenced cumulative Na-Na neighbor count at 8 angstrom was 1.51% higher at 0.02 than at 10 K/ps, with a 95% bootstrap confidence interval excluding zero. These results indicate modifier reorganization beyond uniform contraction.",
+    "url": "https://arxiv.org/abs/2612.40578",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.87,
+    "relevance_reason": "Classical MD simulations of explicit sodium silicate glass atoms satisfy (a), (b), and (c), investigating cooling-rate-dependent volume relaxation.",
+    "key_authors": []
+  },
+  {
+    "id": "e4c82ce932b9",
+    "title": "Anomalous subsurface vacancy stabilization dictated by geometry-electronic decoupling on metal surfaces",
+    "authors": [
+      "Yiming Tan",
+      "Dedong Wan",
+      "Pai Li"
+    ],
+    "abstract": "Author(s): Yiming Tan, Dedong Wan, and Pai Li\nVacancy formation energetics fundamentally govern the structural integrity and catalytic behavior of metal surfaces. Contrary to conventional coordination-dependent broken-bond models, we identify an anomalous thermodynamic inversion on close-packed surfaces across Ir, Pt, and Au with a face-centere…\n[Phys. Rev. B 114, 324105] Published Thu Dec 24, 2026",
+    "url": "http://link.aps.org/doi/10.1103/bprm-j2qx",
+    "pdf_url": null,
+    "source": "Phys. Rev. B",
+    "categories": [],
+    "published": "2026-12-24T10:00:00+00:00",
+    "version": null,
+    "added_date": "2026-12-25",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.85,
+    "relevance_reason": "DFT vacancy-formation energetics on explicit Ir/Pt/Au surface slabs satisfies (a) explicit atoms, (b) DFT, and (c) application to surface defect thermodynamics.",
+    "key_authors": []
+  },
+  {
+    "id": "755ee091b264",
+    "title": "Magnetic Structures Database for Two-Dimensional Materials: Symmetry-Aided Magnetic Structure Generation and High-Throughput Calculations",
+    "authors": [
+      "Dingwen Zhang",
+      "Hanjing Zhou",
+      "Yuxuan Mu",
+      "Erjun Kan",
+      "Chun-Gang Duan",
+      "Di Wang",
+      "Huimei Liu",
+      "Xin-Gao Gong",
+      "Xiangang Wan"
+    ],
+    "abstract": "arXiv:2612.40647v1 Announce Type: new \nAbstract: Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices. Many of these phenomena and functionalities depend on microscopic magnetic structures and the resulting magnetic symmetries, yet such structures have been experimentally established for only a few dozen 2D materials, hindering the systematic discovery of functional magnets. To address this limitation, we construct a magnetic structures database for 2D materials using our recently developed candidate generation method based on Landau phase-transition theory and irreducible representation analysis. The method uses maximal magnetic subgroups and the high-symmetry-direction approximation, achieving 90% coverage of experimental magnetic structures in a three-dimensional benchmark of four high-symmetry crystal systems. We apply this method to 19,815 crystal structures selected from five major 2D materials databases (C2DB, MC2D, 2DMatPedia, JARVIS, and BiDB), generating $\\sim 30$ candidate magnetic structures per material on average. Through high-throughput first-principles calculations at three Hubbard $U$ values ($U=0$, $U_{\\mathrm{lr}}/2$ and $U_{\\mathrm{lr}}$), with $U_{\\mathrm{lr}}$ determined for each material using the linear-response approach, we identify 5,855 magnetic materials and construct the Magnetic Structures Database for Two-Dimensional Materials (MSD2D). The database enables systematic searches for functional materials. We identify 526 magnetic topological materials, including 175 Chern insulator candidates, 16 of which have band gaps $>20$ meV. We also identify 507 unconventional magnets, including 171 altermagnets and 296 odd-parity magnets. These results establish MSD2D as a platform for investigating 2D magnetism and discovering functional magnetic materials.",
+    "url": "https://arxiv.org/abs/2612.40647",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Materials Discovery & High-Throughput",
+    "relevance_score": 0.82,
+    "relevance_reason": "Symmetry-based magnetic-structure generation followed by high-throughput DFT+U calculations on explicit 2D crystal structures satisfies (a), (b), and (c) as DFT-driven atomistic materials search.",
+    "key_authors": []
+  },
+  {
+    "id": "464552e2626b",
+    "title": "Democratizing Atomistic Simulation Workflows for the AI Era with the Quantum Accelerator",
+    "authors": [
+      "Andrew S. Rosen",
+      "Naisargi Goyal",
+      "Brad Ayers",
+      "Vineet Bansal",
+      "Julia H. Baratta",
+      "Samuel M. Blau",
+      "Yuan Chiang",
+      "Sihoon Choi",
+      "Orion Archer Cohen",
+      "Blake Dallmann",
+      "Tom Demeyere",
+      "Will Engler",
+      "Yue-Wen Fang",
+      "Isabella Furrick",
+      "Eliu Huerta",
+      "Honghui Kim",
+      "Hironori Kondo",
+      "Anup Kumar",
+      "Jaehong Kwon",
+      "Osman Mamun",
+      "Charles B. Musgrave III",
+      "Hananeh Oliaei",
+      "Aryan Saha",
+      "Davide Sarpa",
+      "Benjamin X. Shi",
+      "Yuliang Shi",
+      "Xing Wang",
+      "Robert B. Wexler"
+    ],
+    "abstract": "arXiv:2609.33823v2 Announce Type: replace \nAbstract: We present the Quantum Accelerator (QuAcc), an open-source workflow library for atomistic simulations with an emphasis on quantum-mechanical calculations. QuAcc provides predefined workflow recipes spanning first-principles electronic-structure methods, semiempirical and tight-binding approaches, classical potentials, and foundation machine-learned interatomic potentials (MLIPs). A central design feature of QuAcc is its separation of domain-specific scientific logic from the workflow engine used to orchestrate and execute calculations. Workflows are written as ordinary Python functions and can be executed with multiple supported workflow engines without modifying the underlying source code, lowering the barrier to developing and contributing new workflows. QuAcc also streamlines the evaluation of foundation MLIPs by providing a unified platform for generating ab initio reference calculations consistent with the model of interest, mitigating methodological drift when assessing model performance. Together, these features make QuAcc a flexible and accessible framework for atomistic simulation workflows that have become central to the current era of machine learning and artificial intelligence.",
+    "url": "https://arxiv.org/abs/2609.33823",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-25",
+    "category": "Electronic Structure",
+    "relevance_score": 0.8,
+    "relevance_reason": "QuAcc is an atomistic simulation workflow library spanning DFT, semiempirical/tight-binding, classical potentials, and foundation MLIPs, directly satisfying (a)-(c) by advancing and standardizing atomistic simulation methodology and MLIP benchmarking practice.",
+    "key_authors": []
+  },
+  {
+    "id": "6551d59e84c7",
+    "title": "Finite-temperature optical spectra of polar insulators from the Bethe-Salpeter equation",
+    "authors": [
+      "Alexey Tal",
+      "Henrique Miranda",
+      "Pedro Melo",
+      "Merzuk Kaltak",
+      "Georg Kresse"
+    ],
+    "abstract": "Author(s): Alexey Tal, Henrique Miranda, Pedro Melo, Merzuk Kaltak, and Georg Kresse\nThe Bethe-Salpeter equation (BSE) is a powerful formalism for incorporating electron-hole interactions into the calculation of optical absorption spectra of solids. However, standard BSE approaches neglect atomic vibrations, which shift and broaden the spectral features even at zero temperature. In …\n[Phys. Rev. B 114, 345128] Published Thu Dec 24, 2026",
+    "url": "http://link.aps.org/doi/10.1103/3p13-338l",
+    "pdf_url": null,
+    "source": "Phys. Rev. B",
+    "categories": [],
+    "published": "2026-12-24T10:00:00+00:00",
+    "version": null,
+    "added_date": "2026-12-25",
+    "category": "Electronic Structure",
+    "relevance_score": 0.8,
+    "relevance_reason": "Finite-temperature BSE method for polar insulators including atomic vibrations provides explicit crystal/vibrational atomistic treatment (a)-(b) and a GW/BSE electronic-structure method advance (c).",
+    "key_authors": []
+  },
+  {
+    "id": "0518a1584e7d",
+    "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+    "authors": [
+      "Jiaqi Wan",
+      "Zhennan Zhang",
+      "Haoting Zhang",
+      "Junjie Wang",
+      "Jian Sun"
+    ],
+    "abstract": "arXiv:2612.33361v2 Announce Type: replace \nAbstract: Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework decoupling crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules connected by feature-wise linear modulation (FiLM) and cross-attention, enabling targeted single-module upgrades across tasks. Bottleneck analysis shows that lattice prediction is the primary factor limiting structure recovery; replacing the lattice head with conditional flow matching yields StageCrystal-Flow (68.10 M parameters, roughly one-third the size of 200 M-scale baselines), exceeding an 82% 20-candidate match rate on MP-20 with markedly lower geometric error. For 3.0 eV wide-band-gap design, a 41.89 M configuration achieves a 6.3% yield of stability-, novelty-, and first-principles-verified candidates.",
+    "url": "https://arxiv.org/abs/2612.33361",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2026-12-25",
+    "category": "Generative & Geometric ML for Atoms",
+    "relevance_score": 0.8,
+    "relevance_reason": "Staged flow-matching crystal generator producing explicit lattice and fractional coordinates with first-principles verification of stability, and CSP benchmarking on MP-20, so it satisfies (a)-(c) as a generative 3D-atomic model tied to energetic validation.",
+    "key_authors": []
+  },
+  {
+    "id": "2a2b48c54d4b",
+    "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+    "authors": [
+      "Hanchen Deng",
+      "Wanxing Lin"
+    ],
+    "abstract": "arXiv:2612.39795v1 Announce Type: new \nAbstract: Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $\\Gamma$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-facing carbon. In the next lower mode, the atoms move in phase and the N-facing carbon dominates. The harmonic mode separation increases from 19.348 meV in $\\alpha$ to 25.223 meV in $\\beta$. Self-consistent phonon calculations predict a 0.813 meV softening of the upper mode in $\\beta$-C$_2$NP from 0 to 1000 K. In 300 K MLMD simulations, seven of eight $\\alpha$-C$_2$NP trajectories retain their initial neighbours within 2.30 angstroms over 20 ps. For P/As, P/Sb and As/Sb outer layers, the unstrained gap is larger in $\\alpha$ for carbon and in $\\beta$ for silicon. Biaxial tension reverses the gap ordering at 4 to 5 percent strain in C$_2$PSb and 5 to 6 percent in Si$_2$PSb, with both stackings still gapped. This work not only links stacking to site-selective carbon vibrations and electronic gaps but also suggests how vibrational and tunnelling spectroscopy could distinguish the two stackings.",
+    "url": "https://arxiv.org/abs/2612.39795",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.8,
+    "relevance_reason": "First-principles DFT calculations (stacking, phonons, self-consistent phonons) plus machine-learning molecular dynamics of Janus carbon pnictide monolayers: (a) satisfied (explicit 2D atomic lattices), (b) satisfied (DFT, phonons, MLMD), (c) satisfied as an applied atomistic study of stacking/strain effects on vibrations and band gaps.",
+    "key_authors": []
+  },
+  {
+    "id": "77ef4581ad3a",
+    "title": "Bulk chirality index from the first-moment sum rule of natural circular dichroism",
+    "authors": [
+      "Asier Zabalo",
+      "Fernando G\\'omez-Ortiz",
+      "Eric Bousquet"
+    ],
+    "abstract": "arXiv:2612.40734v1 Announce Type: new \nAbstract: We present a bulk chirality index that is formally defined as the pseudoscalar part of the first-order-in-$\\mathbf{q}$ contribution to the second cumulant of the current density, where $\\mathbf{q}$ is the wave vector. It is a time-reversal-even ground-state property that changes sign under improper symmetry operations and is related, through the fluctuation-dissipation theorem, to the frequency-weighted integral of the natural circular dichroism. In periodic crystals and within the Kohn-Sham approximation, it is expressed exclusively in terms of ground-state wave functions and their momentum-space gradients, together with those of the Hamiltonian, and contains both orbital and spin contributions. The orbital part is a purely two-body object that vanishes in one-electron systems. The spin part contains a one-body term, related to the electron chirality $\\langle \\boldsymbol{\\sigma}\\cdot\\mathbf{p}\\rangle$ used elsewhere, and a two-body term, both of which vanish in nonmagnetic systems unless spin-orbit coupling is present. In the molecular limit, it reduces to the chirality index of Hansen and Caldwell, i.e., the correlation between the total velocity and the total angular momentum of the system. We have implemented this chirality index within the Kohn-Sham approximation in a custom version of the open-source \\textsc{abinit} package and applied it to several molecules and crystals, including trigonal selenium, for which the spin contribution is opposite in sign and about 1\\% of the total.",
+    "url": "https://arxiv.org/abs/2612.40734",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2026-12-25",
+    "category": "Electronic Structure",
+    "relevance_score": 0.75,
+    "relevance_reason": "Implements a Kohn-Sham DFT chirality-index method in abinit for molecules and crystals, satisfying (a) and (b) and advancing a DFT electronic-structure method (c), though it is not dynamics or thermodynamic simulation.",
+    "key_authors": []
+  }
+]
