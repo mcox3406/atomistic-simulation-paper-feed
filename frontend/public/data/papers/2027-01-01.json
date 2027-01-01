@@ -1,0 +1,452 @@
+[
+  {
+    "id": "e6540347ecd6",
+    "title": "Approximate label symmetries improve data efficiency",
+    "authors": [
+      "Scott Y. H. Kim",
+      "Mathis Lechaume-Robert",
+      "O. Anatole von Lilienfeld"
+    ],
+    "abstract": "arXiv:2605.28238v3 Announce Type: replace \nAbstract: Enforcing feature symmetries in machine learning (ML) models is a common strategy to mitigate data scarcity. For the first time, we show that exact as well as approximate label symmetries can also improve data efficiency. We illustrate the idea for the 3dxz orbital density of the electron in the hydrogen atom, for the three vibrational normal modes of the water molecule, and for its full 3D potential energy hypersurface. Resulting ML models of electron density and potential energies exhibit superior learning curves, demonstrating improved generalization efficiency. We observe that learning curves similarly improve even when label symmetries are not exact - up to the convergence floors set by the degree to which the symmetry is approximate. Further improvements are obtained for approximate label symmetries in the molecular potential energy surface, using a Hessian-based correction that suppresses the leading order term in the error. For larger training sets, models without symmetry become more accurate, so the gain from an approximate label symmetry is limited to small training sets.",
+    "url": "https://arxiv.org/abs/2605.28238",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "physics.chem-ph"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 3,
+    "added_date": "2027-01-01",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 1.0,
+    "relevance_reason": "Key author: O. Anatole von Lilienfeld",
+    "key_authors": [
+      "O. Anatole von Lilienfeld"
+    ]
+  },
+  {
+    "id": "c267b88b2616",
+    "title": "Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials",
+    "authors": [
+      "Ruixiang Lin",
+      "Bojun Xiao",
+      "Guang-Jie Xia"
+    ],
+    "abstract": "arXiv:2612.50794v1 Announce Type: new \nAbstract: Equivariant machine-learning interatomic potentials (MLIPs) are usually more accurate and transferable but slower than invariant MLIPs. One key reason for their lower efficiency is that redundant entries in full Cartesian arrays of size $3^\\ell$ increase runtime and GPU memory use, while spherical models retain costly Clebsch--Gordan tensor products. Here, we introduce intrinsic irreducible Cartesian tensor carriers (ICTC), which store rank-$\\ell$ irreducible Cartesian tensors in $2\\ell+1$ components instead of $3^\\ell$, retaining all symmetry-allowed couplings, including pseudotensor couplings. The construction also extends to planar $O(2)$ and spin-coupled $SU(2)\\times C_2$ carriers. An exact basis change converts MACE models to ICTC, preserving energies and forces. For efficient training and inference, we develop High Performance Extreme (HPX), which combines joint mixed adjoints with differentiable radial tables for training from scratch and fine-tuning. HPX can export fine-tuned models as native MACE checkpoints. On one $40$ GB A100 GPU, HPX achieves median speedups of $5.17\\times$ for inference and $2.80\\times$ for training over cuEquivariance-accelerated MACE, with over 90% lower median peak memory. In matched fine-tuning steps, HPX processes around $2\\times$ as many configurations per second. On four $40$ GB A100 GPUs, HPX simulates lithium transport in $1.16$-million-atom Li$_7$P$_3$S$_{11}$ for $100$ ps and completes timesteps for $275$ million atoms using host-assisted paging.",
+    "url": "https://arxiv.org/abs/2612.50794",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 0.92,
+    "relevance_reason": "Develops an efficient equivariant ML interatomic potential representation (ICTC/HPX) for explicit atomistic systems and demonstrates large-scale Li-ion transport simulation, clearly satisfying (a)-(c).",
+    "key_authors": []
+  },
+  {
+    "id": "aba1dc0daa00",
+    "title": "Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations",
+    "authors": [
+      "Zeyu Wang",
+      "Masato Ohnishi",
+      "Masatoshi Hanai",
+      "Wei Nong",
+      "Martin Hoffmann Petersen",
+      "Toyotaro Suzumura",
+      "Kedar Hippalgaonkar",
+      "Junichiro Shiomi"
+    ],
+    "abstract": "arXiv:2612.49902v1 Announce Type: new \nAbstract: We develop auto-kappa-MLIP, an automated workflow that integrates universal machine-learning interatomic potentials (uMLIPs) into anharmonic lattice dynamics calculations, enabling efficient and systematic lattice thermal conductivity ($\\kappa_L$) calculations for diverse crystalline materials. Taking DFT with the Perdew-Burke-Ernzerhof (PBE) functional as the reference, we compute the phonon transport properties of 293 materials with two representative uMLIPs, NequIP-OAM-XL and MACE-MPA-0. The $\\kappa_L$ calculated with NequIP-OAM-XL shows no systematic bias relative to DFT with PBE functional, with 94% of the materials within 50% error and a mean absolute symmetric relative error (SRME) of 0.17, but only half of the materials are within 10% error, whereas MACE-MPA-0 gives a larger SRME of 0.37. Accurate calculation of $\\kappa_L$ with uMLIPs therefore remains a challenge. A shell-by-shell comparison of the NequIP-OAM-XL force constants shows that the nearest-neighbour second-order (IFC2) and third-order (IFC3) interatomic force constants are both reproduced within about 4.5%. With increasing interaction distance, however, the IFC3 error grows much faster than the IFC2 error. A mode-resolved analysis on strongly anharmonic materials BiLaPd, AuCs and PbTe shows that NequIP-OAM-XL reproduces the phonon dispersions and the scattering phase space well, and that the $\\kappa_L$ error originates from the scattering strength. Replacing only the IFC3 while keeping the IFC2 from DFT calculation changes $\\kappa_L$ of these three materials by 14-20%. Our results provide quantitative guidance for the use of uMLIPs in thermal transport studies and indicate that future training should constrain both the harmonic dispersion and the third-order force constants.",
+    "url": "https://arxiv.org/abs/2612.49902",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 0.9,
+    "relevance_reason": "Benchmarks universal machine-learning interatomic potentials against DFT for anharmonic lattice thermal conductivity, clearly satisfying (a) explicit atoms, (b) MLIP development/benchmarking, and (c) methodological reliability assessment.",
+    "key_authors": []
+  },
+  {
+    "id": "a9554cf69f94",
+    "title": "Tersoff-NN: Hybrid machine-learned bond-order extension of the Tersoff potential",
+    "authors": [],
+    "abstract": "Publication date: 20 January 2027\nSource: Computational Materials Science, Volume 278\nAuthor(s): Yusuke Nishimura, Sho Kubota, Kotaro Takematsu, Kentaro Hirai, Takanobu Watanabe",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0927025626008803?dgcid=rss_sd_all",
+    "pdf_url": null,
+    "source": "Comp. Mat. Sci.",
+    "categories": [],
+    "published": null,
+    "version": null,
+    "added_date": "2027-01-01",
+    "category": "MLIPs & Foundation Models",
+    "relevance_score": 0.9,
+    "relevance_reason": "A hybrid machine-learned bond-order extension of the Tersoff potential, which is classical/ML interatomic potential development and satisfies (a)–(c).",
+    "key_authors": []
+  },
+  {
+    "id": "fda5b430eb3b",
+    "title": "No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces",
+    "authors": [
+      "Davide Tisi",
+      "Renata Sechi",
+      "Adem R. N. Aouichaoui",
+      "Klaus B. M{\\o}ller",
+      "Heine A. Hansen",
+      "Arghya Bhowmik",
+      "Ivano E. Castelli"
+    ],
+    "abstract": "arXiv:2612.50715v1 Announce Type: cross \nAbstract: Ab initio molecular dynamics (AIMD) simulations at constant electrode potential describe electrified solid-liquid interfaces from first principles; however, their computational demand limits trajectory lengths to tens of picoseconds. In this work, we accelerate AIMD simulations of charged interfaces with reversible multiple time stepping. The electrode charge in the AIMD simulations fluctuates around an average value following the fluctuation-dissipation theorem (FDT), and it is screened by the solvated jellium (SJ) method (FDT-SJM). A universal machine-learned interatomic potential (PET-MAD), used without any fine-tuning and unaware of the electrode charge and potential, provides the fast force evaluation at a 0.5 fs inner step. The FDT-SJM first-principles calculation is performed only every outer step $\\Delta$, it performs the slow force correction and the electrode potential, and the excess charge is propagated with the FDT equation. The Au(111)/water interface was studied at -0.84 and 0.76 V versus the standard hydrogen electrode (SHE) with AIMD; the MTS simulations with PET-MAD with the same setup, spacing the same range of potentials, with outer steps of 3 fs speed up the calculations up to 5x over AIMD. The PET-MAD mean charge and the water density, orientation and O--O pair correlation agree within the spread of independent runs, and the double-layer capacitance agrees with published AIMD literature for Au(111). We also derive an energy-balance diagnostic appropriate for constant-charge SJM forces with stochastic charge updates and use it, together with fixed-charge microcanonical tests, to define an acceptance criterion for $\\Delta$.",
+    "url": "https://arxiv.org/abs/2612.50715",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Molecular Dynamics & Sampling",
+    "relevance_score": 0.9,
+    "relevance_reason": "Accelerates ab initio molecular dynamics of an electrified Au(111)/water interface using reversible multiple time stepping with a universal MLIP (PET-MAD) evaluated on explicit atoms, squarely satisfying (a), (b) (MLIP-driven AIMD), and (c) (method advance plus new interface physics).",
+    "key_authors": []
+  },
+  {
+    "id": "388ede6d1557",
+    "title": "Vacancy relays suppress backward hopping in ion-conducting glasses",
+    "authors": [
+      "Zhimin Chen",
+      "James A. Dawson"
+    ],
+    "abstract": "arXiv:2612.49376v1 Announce Type: new \nAbstract: Ions in disordered solids often hop back to the sites they have just vacated, which limits their net displacement. Whether these returns are governed by the response of neighbouring ions or by a static landscape of energy barriers is an open question. Here we show, by repeatedly simulating three glassy lithium electrolytes from identical atomic coordinates, that an ion is about half as likely to return when a neighbour refills its site. For the same ion leaving the same site, refilling lowers its return probability by about 24 percentage points, so static disorder alone cannot explain backward motion. When refilling is prevented, the return probability is comparable to that for vacant sites. The refilling ion is almost always a nearest neighbour, and vacancies are relayed along strings of ions. Fewer than 5% of ions belong to strings, yet they contribute about two-fifths of the squared collective displacement. Displacements add in strings that form open chains and cancel in closed loops. In glassy Li$_6$PS$_5$Cl, the fraction of string members in closed loops grows from below 1% to about 30% on cooling, and we therefore predict that the Haven ratio will rise, from about 0.8 to about 1.2.",
+    "url": "https://arxiv.org/abs/2612.49376",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Repeatedly simulates three glassy lithium electrolytes from explicit atomic coordinates to analyze back-hopping, vacancy relays and collective displacement statistics, satisfying (a), (b) (atomistic MD of ionic conductors), and (c) (mechanistic insight plus a prediction for the Haven ratio).",
+    "key_authors": []
+  },
+  {
+    "id": "447212bf4fc8",
+    "title": "Temperature-dependent Phonons and the Gr\\\"uneisen Parameter of Tantalum",
+    "authors": [
+      "Bimal K C",
+      "Jorge A. Munoz",
+      "Ramon Ravelo"
+    ],
+    "abstract": "arXiv:2612.49585v1 Announce Type: new \nAbstract: In the widely used quasiharmonic approximation (QHA), phonon frequencies depend on temperature only implicitly through thermal volume changes, an assumption generally considered reliable well below melting. Using body-centered-cubic (bcc) tantalum as a prototypical refractory metal, we show that phonon anharmonicity is already significant at room temperature, directly governing the Gr\\\"uneisen parameter. Extracting temperature-dependent effective force constants from ab initio molecular dynamics at 300 K via harmonic ensemble lattice dynamics (HELD) yields a vibrational Gr\\\"uneisen parameter (1.71) much closer to experiment (1.64) and well below 0 K QHA predictions. Microscopically, thermal renormalization causes the lower transverse acoustic branch (TA2) near the N point to stiffen with increasing volume, generating large negative mode Gr\\\"uneisen parameters that lower the average. These results highlight the importance of anharmonic phonon renormalization for finite-temperature modeling of bcc transition metals and for accurately predicting the thermal properties and equation of state of tantalum, even under ambient conditions.",
+    "url": "https://arxiv.org/abs/2612.49585",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Extracts temperature-dependent force constants from ab initio molecular dynamics of bcc Ta via HELD, so (a) explicit atoms and (b) AIMD/lattice dynamics are satisfied and (c) it advances finite-temperature anharmonic phonon modeling.",
+    "key_authors": []
+  },
+  {
+    "id": "60c7673034d4",
+    "title": "Relativistic dynamics of the sliding ferroelectric domain wall",
+    "authors": [
+      "Yubai Shi",
+      "Changming Ke",
+      "Ri He"
+    ],
+    "abstract": "arXiv:2612.49917v1 Announce Type: new \nAbstract: The speed of light sets the ultimate speed limit for particles, whereas the speed of sound in solids is expected to impose an analogous limit on the ferroelectric domain wall (DW) motion. However, conventional ferroelectric DW is difficult to reach the limit regime due to the damping caused by large Peierls barriers. Sliding ferroelectrics are characterized by ultralow damping dynamics of DW. Here, we demonstrate that DW velocity can reach the limit in sliding ferroelectrics. Using large scale atomistic simulations with first-principles accuracy, we investigate DW dynamics in sliding ferroelectrics h-BN, g-GaN, 3R-MoS$_2$, 3R-WSe$_2$, and $\\gamma$-InSe. As driven by the external field, their limiting velocities match the speed of sound in the corresponding acoustic phonon modes, and the DWs exhibit obvious relativistic motion with Lorentz-like contraction. Furthermore, the electric field and temperature dependent DW motions of h-BN and g-GaN are governed by the relativistic-corrected superlubric motion model, with the cooling-promoted motion, while the others show temperature-insensitive behavior. The results establish a connection between phonon propagation and the limiting velocities of sliding ferroelectric DWs, providing key insights into the fundamental limits of ferroelectric DW dynamics.",
+    "url": "https://arxiv.org/abs/2612.49917",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.88,
+    "relevance_reason": "Runs large-scale atomistic simulations with first-principles accuracy for sliding ferroelectric domain-wall dynamics, satisfying (a) explicit atoms, (b) atomistic MD/lattice dynamics, and (c) application to domain-wall motion.",
+    "key_authors": []
+  },
+  {
+    "id": "2883133633ee",
+    "title": "Estimating the equation of state of supercooled liquid water from the scattering intensity of nanodroplets",
+    "authors": [
+      "Shahrazad M. A. Malek",
+      "Ahmad M. Almudallal",
+      "Francesco Sciortino",
+      "Peter H. Poole",
+      "Ivan Saika-Voivod"
+    ],
+    "abstract": "arXiv:2612.49317v1 Announce Type: new \nAbstract: Scattering measurements provide direct access to the structure of supercooled water, but relating reciprocal-space observables to the thermodynamic properties of nanodroplets is challenging. Here, we analyze molecular dynamics simulations of TIP4P/2005 water nanodroplets containing $N=100$ to 2880 molecules over the temperature range $T=180$ to $300$ K and test if we can reconstruct the equation of state (EOS) from either the oxygen-oxygen structure factor $S_{\\rm OO}(q)$ or the total scattered intensity, $I(q)$. The position of the first minimum of either $S_{\\rm OO}(q)$ or $I(q)$ can be used to determine an effective droplet radius, $R_1$, and corresponding uniform density, $\\rho_1$. The variation of $\\rho_1$ with $T$ exhibits water's density-maximum anomaly, although $\\rho_1$ is systematically larger than the core densities obtained from real-space droplet density profiles, which develop significant gradients at low $T$. Using $R_1$ in the curvature-corrected Young-Laplace relation yields internal droplet pressures that, when plotted against the core density, yield an EOS that agrees quantitatively with the EOS obtained previously using pressure-tensor calculations. We further show that the position of the first sharp diffraction peak is a proxy for density that can be used to reconstruct essential features of the EOS without the requirement of knowing $N$. Both approaches recover the low-density-liquid to high-density-liquid transition observed in water nanodroplets modeled with the WAIL potential at 210 K. These results demonstrate that the small- and wide-angle regions of $I(q)$ together provide experimentally accessible structural information from which the thermodynamic behavior of supercooled water nanodroplets can be inferred.",
+    "url": "https://arxiv.org/abs/2612.49317",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.stat-mech",
+      "cond-mat.dis-nn",
+      "cond-mat.soft"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Molecular Dynamics & Sampling",
+    "relevance_score": 0.82,
+    "relevance_reason": "Classical MD simulations of explicit TIP4P/2005 water nanodroplets satisfy (a) and (b), and the work applies them to reconstruct the equation of state, satisfying (c).",
+    "key_authors": []
+  },
+  {
+    "id": "ebc79ed7c1b8",
+    "title": "GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics",
+    "authors": [
+      "Lingzhi Chen",
+      "Xin Xu"
+    ],
+    "abstract": "arXiv:2612.50112v1 Announce Type: new \nAbstract: Ab initio molecular dynamics (AIMD) reveals atomic-scale motion at a computational cost that limits accessible timescales. Generative models offer a way to learn dynamics directly from trajectories, but accurately reproducing the coordinated motion of interacting atoms over successive generation steps remains challenging. We introduce GeoTempo, an SE(3)-equivariant autoregressive flow matching framework that combines equivariant many-body interactions with joint causal spatiotemporal encoding to capture how local atomic environments evolve together. During generation, node-wise equivariant attention (NEA) uses the evolving configuration to combine current spatial features with each node's own history encoded over a bounded rolling window. On both MD17 and MD22, GeoTempo reduces macro-average ADE and FDE by over 60% relative to LaM-SLidE and GSE-Flow, respectively, and it achieves competitive performance on CMU MoCap. In crystalline $\\beta$-Li$_3$PS$_4$, its 20 ps rollouts reproduce key local structural features and lithium-transport statistics observed in AIMD.",
+    "url": "https://arxiv.org/abs/2612.50112",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Generative & Geometric ML for Atoms",
+    "relevance_score": 0.82,
+    "relevance_reason": "SE(3)-equivariant autoregressive flow matching trained on AIMD trajectories (MD17/MD22) and validated by 20 ps rollouts reproducing AIMD Li-ion transport in beta-Li3PS4 — satisfies (a) explicit atoms, (b) learned generative dynamics tied to atomistic trajectories, (c) method advance for MD emulation.",
+    "key_authors": []
+  },
+  {
+    "id": "288de4f1e834",
+    "title": "Harmonic control of anharmonic thermal transport in cubic boron arsenide",
+    "authors": [
+      "Shouhang Li",
+      "Junlei Zhao"
+    ],
+    "abstract": "arXiv:2612.49935v1 Announce Type: new \nAbstract: Heat removal constrains the sustained performance of advanced logic chips and high-power transistors. Cubic boron arsenide (c-BAs) has ultrahigh lattice thermal conductivity, with spatially resolved measurements reaching approximately 1600 W m$^{-1}$ K$^{-1}$ at room temperature. This value exceeds the approximately 1200 W m$^{-1}$ K$^{-1}$ predicted for a defect-free crystal using a computationally intensive treatment of four-phonon scattering. This discrepancy is unexpected because defects in real crystals ordinarily reduce thermal conductivity by scattering phonons. Here we show that the harmonic phonon spectrum controls the strength of anharmonic scattering in c-BAs even when the available scattering phase space changes little. By accurately describing the harmonic dynamics, the ab initio model more closely reproduces the measured optical phonon frequencies and predicts weaker scattering, and hence a higher room-temperature thermal conductivity of 1649 W m$^{-1}$ K$^{-1}$, providing a microscopic explanation for experimental values near its upper limits. The frequency shifts alter phonon populations and reduce the inverse-frequency weights of allowed collisions. A model with an overly soft harmonic spectrum can therefore reproduce the scattering restrictions that favour heat conduction while overestimating the strength of the collisions that limit it.",
+    "url": "https://arxiv.org/abs/2612.49935",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.82,
+    "relevance_reason": "Uses an ab initio anharmonic lattice-dynamics model of cubic boron arsenide to explain thermal conductivity, satisfying (a) explicit atoms, (b) DFT-based phonon/scattering calculations, and (c) application to thermal transport.",
+    "key_authors": []
+  },
+  {
+    "id": "b2e2be324553",
+    "title": "PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties",
+    "authors": [
+      "Sundeep Kapila",
+      "Bhaskaran Muralidharan"
+    ],
+    "abstract": "arXiv:2612.51106v1 Announce Type: new \nAbstract: PRAYOGA is an open-source web platform that takes a material from a density functional theory (DFT) calculation to its phonons and to Berry-phase and transport properties, a chain of codes whose separate inputs, conventions and failure modes make results hard to reproduce and to teach. It runs on a shared server or on the user's own hardware: Quantum ESPRESSO band structures, relaxations and phonons (by density functional perturbation theory or by finite displacements with phonopy), tight-binding models from Slater-Koster fits or Wannier90, and Berry curvature, Chern numbers, anomalous and spin Hall conductivities and Boltzmann transport on interchangeable engines (native, WannierBerri, postw90). Three plain recipe files record every input, so a result can be rerun and checked against stored values. Engines agree to 0.4% or better on the same model; the two phonon methods agree to within 2 cm^-1 once the supercell contains the path's points, and both match experiment for Si and MgO, as DFPT does for Ni and for most modes of Fe. The cross-checks show where method choices change an answer. Classes, assignments and illustrative projects support teaching.",
+    "url": "https://arxiv.org/abs/2612.51106",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Electronic Structure",
+    "relevance_score": 0.78,
+    "relevance_reason": "Open-source platform that runs DFT relaxations, phonons, tight-binding/Wannier, Berry-phase, and transport calculations on explicit materials, satisfying (a)-(c) as an atomistic-simulation workflow and reproducibility tool.",
+    "key_authors": []
+  },
+  {
+    "id": "82b82d37fc84",
+    "title": "A generative algorithm for atomically heterogeneous materials",
+    "authors": [
+      "Kamil Iwanowski",
+      "Michele Simoncelli"
+    ],
+    "abstract": "arXiv:2612.51200v1 Announce Type: new \nAbstract: Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equilibrium ensemble, provided the LAE energies are functions of these descriptors. We build on this theorem to evolve the distribution of atomic configurations toward the maximum-entropy ensemble consistent with prescribed LAE descriptor and site-energy distributions, without requiring a pretrained generative model. To demonstrate our approach, we generate atomic structures of alumina layers with density gradients that are relevant for quantum information science and predict the structure of liquid carbon between 4500 and 8000 K from a single simulation at 6000 K. Overall, our approach paves the way for achieving greater control in the design of atomically inhomogeneous materials.",
+    "url": "https://arxiv.org/abs/2612.51200",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.dis-nn"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Generative & Geometric ML for Atoms",
+    "relevance_score": 0.78,
+    "relevance_reason": "Introduces an LAE-descriptor/site-energy-driven generative algorithm that constructs explicit 3D atomic configurations for alumina and liquid carbon, satisfying (a) explicit atoms and (b)-(c) atomistic structure generation tied to energetic consistency.",
+    "key_authors": []
+  },
+  {
+    "id": "841f2f257252",
+    "title": "Electrical generation of phonon angular momentum in a chiral conductor",
+    "authors": [
+      "Swagata Acharya",
+      "Mark van Schilfgaarde"
+    ],
+    "abstract": "arXiv:2612.49749v1 Announce Type: new \nAbstract: A temperature gradient was recently shown to produce a mechanical torque in chiral tellurium that reverses with both heat flow and handedness, and was attributed to phonon angular momentum. Here we show that a d.c. current at uniform temperature can likewise drive angular momentum into the tellurium lattice. Current favours one direction of phonon travel, and ionic circulation turns this imbalance into an internal torque. Combining first-principles electronic structure and electron-phonon coupling with machine-learned anharmonic lattice dynamics, we calculate this torque mode by mode without fitting phonon lifetimes or populations. Two acoustic branches have opposite preferred directions of travel but the same sense of circulation, so their torques add without phase coherence. At the wavevector we examine in detail, warming from low to room temperature reduces the angular momentum stored in each acoustic pair yet nearly doubles the torque it transfers at fixed bias. Detecting the effect calls for local thermometry, because Peltier heating can mimic both current and handedness reversals.",
+    "url": "https://arxiv.org/abs/2612.49749",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Combines first-principles electron-phonon coupling with machine-learned anharmonic lattice dynamics of chiral tellurium, satisfying (a) explicit atoms, (b) atomistic lattice-dynamics methodology, and (c) application to phonon angular momentum/torque.",
+    "key_authors": []
+  },
+  {
+    "id": "c92aa19a1de8",
+    "title": "Strong anharmonic effects of four-phonon scattering on thermal conductivity of 3R-MoS2",
+    "authors": [
+      "Guoxiang Deng",
+      "Guangzhao Qin",
+      "Han Xie"
+    ],
+    "abstract": "arXiv:2612.49634v1 Announce Type: cross \nAbstract: 3R-MoS2 has attracted considerable attention as a promising layered semiconductor for electronic and optoelectronic applications. However, the influence of four-phonon scattering on its thermal conductivity remains unclear. In this letter, we use first-principles calculations to investigate lattice thermal transport in bulk 3R-MoS2. With both three- and four-phonon scattering included, the in-plane and cross-plane thermal conductivities at 300 K are 52.18 and 1.79 W m-1 K-1, respectively. In the three-phonon calculation, phonons below about 2 THz account for 86.7% of the cross-plane thermal conductivity but only 37.5% of the in-plane thermal conductivity. Four-phonon scattering reduces their contribution by more than 95% in both directions. The ratio of in-plane to cross-plane thermal conductivity thus increases from 11.95 for three-phonon scattering alone to 29.21. Our work may help to elucidate the thermal transport mechanism in 3R-MoS2.",
+    "url": "https://arxiv.org/abs/2612.49634",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mes-hall",
+      "cond-mat.mtrl-sci"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Uses first-principles DFT-based phonon and thermal-transport calculations on explicit 3R-MoS2, satisfying (a) explicit atoms, (b) DFT/atomistic force-constant methodology, and (c) applied materials study.",
+    "key_authors": []
+  },
+  {
+    "id": "6fa636201384",
+    "title": "Interlayer coupling controls angular spectral reconstruction in twisted graphene",
+    "authors": [
+      "Vladislav Efremkin",
+      "Thomas D. K\\\"uhne",
+      "Emil Prodan"
+    ],
+    "abstract": "arXiv:2612.50721v1 Announce Type: cross \nAbstract: Reducing the separation between two graphene layers can make the electronic spectrum more sensitive to small rotations and less sensitive to larger ones. We use spin-polarized density functional theory to study a finite graphene patch above a periodic sheet of 5000 carbon atoms. We measure the first Wasserstein distance between the lower sheet's normalized $p_z$ spectra at different twist angles. Aligning the spectral centroids isolates changes in shape within 4 eV below the Fermi level. As the layer separation decreases from 2.55 to 2.20 Angstrom, the median distance over all 903 angle pairs falls by only 2.5%. This small change masks a 59% increase for rotations of $3^\\circ$ and a 23% decrease for rotations of $15^\\circ$. Widening the window to 7 eV removes the reversal but preserves the stronger enhancement at small rotations. In a tight-binding model of two honeycomb disks with fixed boundaries, stronger interlayer hopping instead enhances the response nearly uniformly across well-sampled rotation increments.",
+    "url": "https://arxiv.org/abs/2612.50721",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.mes-hall",
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 1,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Performs spin-polarized DFT calculations on explicit twisted graphene patches with tight-binding comparison, satisfying (a) explicit atoms, (b) DFT, and (c) atomistic application.",
+    "key_authors": []
+  },
+  {
+    "id": "576549166700",
+    "title": "Lattice-stabilized high negative charge states of interstitial impurities in ${\\mathrm{HfO}}_{2}$",
+    "authors": [
+      "Isaac J. Mackley",
+      "Jack Strand",
+      "David Z. Gao",
+      "Alexander L. Shluger"
+    ],
+    "abstract": "Author(s): Isaac J. Mackley, Jack Strand, David Z. Gao, and Alexander L. Shluger\nThe charge states accessible to an impurity defect are usually understood in terms of a compromise between the electron affinity of the impurity and the electrostatic and elastic response of the host. For species with negative or weakly positive gas-phase electron affinities, this compromise is expe…\n[Phys. Rev. B 114, 324106] Published Mon Dec 28, 2026",
+    "url": "http://link.aps.org/doi/10.1103/hwfn-868d",
+    "pdf_url": null,
+    "source": "Phys. Rev. B",
+    "categories": [],
+    "published": "2026-12-28T10:00:00+00:00",
+    "version": null,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.78,
+    "relevance_reason": "Performs DFT defect calculations on explicit HfO2 supercells to study interstitial impurity charge states, clearly satisfying (a) atomistic representation, (b) DFT, and (c) material-system application.",
+    "key_authors": []
+  },
+  {
+    "id": "b29ec80d273e",
+    "title": "Objective Nonadiabatic Quantum Dynamics",
+    "authors": [
+      "Shivam Sharma",
+      "Richard James"
+    ],
+    "abstract": "arXiv:2611.36422v2 Announce Type: replace-cross \nAbstract: Far-from-equilibrium behavior in driven matter emerges from the coupled evolution of electronic excitations, nuclear motion and macroscopic deformation. Describing this interplay across quantum, atomistic and macroscopic scales in spatially extended materials remain challenging. The conventional symmetry reductions are based on static transformations and are not dynamically compatible with a time-dependent macroscopic motion. We introduce objective non-adiabatic quantum dynamics (OQD), an exact symmetry reduction of non-adiabatic quantum dynamics (NAQD) for systems undergoing prescribed macroscopic motion. Only the finite number of nuclei and electrons are explicitly propagated, while all other nuclei and electrons filling all of space satisfy exactly the equations of NAQD. The construction employs discrete groups of isometries, consisting of orthogonal transformations and translations with affine time-dependence, and exploits frame indifference and permutation invariance of identical nuclei. We derive the accompanying group transformation of the many-body wavefunction and prove that a group-equivariant electronic state remains equivariant under time evolution. We further show that this invariant structure is inherited by time-dependent Hartree-Fock. For simulation, we adopt a Lagrangian approach, where the deformation enters through a metric kinetic operator and transformed potentials. We implement the resulting equations using real-space finite difference discretization of time-dependent density functional theory (TDDFT). At the slower rate the electrons remain close to the instantaneous Born-Oppenheimer (BO) ground state, whereas the faster rate leaves five times as many electrons outside the BO occupied manifold. The higher rate also gives a higher ionic temperature and more dissociated molecules. In both cases we observe an insulator-to-metal transition",
+    "url": "https://arxiv.org/abs/2611.36422",
+    "pdf_url": null,
+    "source": "arXiv",
+    "categories": [
+      "cond-mat.other",
+      "physics.chem-ph",
+      "physics.comp-ph",
+      "quant-ph"
+    ],
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+    "version": 2,
+    "added_date": "2027-01-01",
+    "category": "Electronic Structure",
+    "relevance_score": 0.75,
+    "relevance_reason": "Derives an exact symmetry reduction of non-adiabatic quantum dynamics propagating explicit nuclei and electrons (including time-dependent Hartree-Fock) with a Lagrangian metric-kinetic implementation, satisfying (a), (b) (ab initio quantum dynamics method development), and (c).",
+    "key_authors": []
+  },
+  {
+    "id": "793de00bf47f",
+    "title": "<i>Ab initio</i> investigation of pressure effects in the spin-liquid candidate Y-kapellasite",
+    "authors": [
+      "Federico Abbruciati",
+      "Aleksandar Razpopov",
+      "João Elias F. S. Rodrigues",
+      "Gaston Garbarino",
+      "Matthieu Le Tacon",
+      "Pascal Puphal",
+      "Roser Valenti",
+      "Björn Wehinger"
+    ],
+    "abstract": "Author(s): Federico Abbruciati, Aleksandar Razpopov, João Elias F. S. Rodrigues, Gaston Garbarino, Matthieu Le Tacon, Pascal Puphal, Roser Valenti, and Björn Wehinger\nMotivated by recent experiments showing pressure-induced suppression of magnetic order and the emergence of a dynamical ground state in the anisotropic kagome antiferromagnet Y-kapellasite ${\\mathrm{Y}}_{3}{\\mathrm{Cu}}_{9}$${(\\mathrm{OH})}_{19}{\\mathrm{Cl}}_{8}$, we perform ab initio density functi…\n[Phys. Rev. B 114, 334426] Published Tue Dec 29, 2026",
+    "url": "http://link.aps.org/doi/10.1103/jlpj-npq2",
+    "pdf_url": null,
+    "source": "Phys. Rev. B",
+    "categories": [],
+    "published": "2026-12-29T10:00:00+00:00",
+    "version": null,
+    "added_date": "2027-01-01",
+    "category": "Atomistic Applications",
+    "relevance_score": 0.75,
+    "relevance_reason": "Uses ab initio DFT calculations on explicit Y-kapellasite crystal structures to study pressure effects, satisfying (a) atomistic representation, (b) DFT methodology, and (c) application to a material system.",
+    "key_authors": []
+  }
+]
